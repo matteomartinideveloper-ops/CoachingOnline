@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 36" fill="none" class="brand-coc-icon" aria-label="Logo Coaching Online Ciclismo - C O C">
+  <!-- Rear Wheel as 'C' -->
+  <path d="M 19 19 A 10 10 0 1 0 19 33" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+  <!-- Front Wheel as 'C' -->
+  <path d="M 47 19 A 10 10 0 1 0 47 33" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+  <!-- Center 'O' as Chainring / BB in Orange -->
+  <circle cx="26" cy="26" r="5.5" stroke="#ff5500" stroke-width="2.4" fill="none"/>
+  <circle cx="26" cy="26" r="1.8" fill="#ff5500"/>
+  <!-- Frame Diamond Geometry -->
+  <line x1="13" y1="26" x2="26" y2="26" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="13" y1="26" x2="21" y2="10" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="26" y1="26" x2="20.5" y2="7" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="6" x2="24" y2="6" stroke="#ff5500" stroke-width="2" stroke-linecap="round"/>
+  <line x1="26" y1="26" x2="36" y2="10" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="21" y1="10" x2="36" y2="10" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="36" y1="10" x2="41" y2="26" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <!-- Handlebars / Stem -->
+  <path d="M 36 10 L 38 6 L 42 6 C 44 6 44.5 7.5 44 9 L 42 11" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

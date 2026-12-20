@@ -1,0 +1,970 @@
+/* ==========================================================================
+   CATALOGO TUTTI I CORSI v3 - MINIMALISM & SWISS STYLE (DANIEL ROCCHI)
+   Sport & Athletic Performance Design System (UI/UX Pro Max Intelligence)
+   ========================================================================== */
+
+:root {
+  /* Sport Performance Slate Surfaces */
+  --bg: #0c0f16;
+  --bg-alt: #121622;
+  --panel: #171c28;
+  --panel-light: #202636;
+  --panel-card: #161a25;
+  --panel-inner: #0e121b;
+  --panel-elevated: #22293a;
+
+  /* High-Contrast Swiss Typography */
+  --text: #f0f3f8;
+  --text-head: #ffffff;
+  --text-dim: #c8d0e0;
+  --muted: #949eb2;
+  --muted-light: #5d677a;
+
+  /* Performance Kinetic Sport Accents */
+  --orange: #ff5500;
+  --orange-hover: #ff6a1a;
+  --orange-light: rgba(255, 85, 0, 0.12);
+  --orange-border: rgba(255, 85, 0, 0.45);
+
+  /* Swiss Hairline Grid Borders */
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.15);
+
+  /* Functional Shadow Profiles */
+  --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
+  --card-shadow-hover: 0 8px 32px rgba(0, 0, 0, 0.65);
+
+  /* Typographic Pairing */
+  --font-head: "Barlow Condensed", -apple-system, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Breadcrumbs & Catalog Hero */
+.catalog-hero {
+  padding: 55px 6.5% 42px;
+  background: radial-gradient(ellipse at 85% 25%, rgba(255, 85, 0, 0.12) 0%, transparent 55%), linear-gradient(135deg, #0c0f16, #141824);
+  border-bottom: 1px solid var(--line);
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.breadcrumbs a {
+  color: #c4c8d4;
+  transition: color 0.2s;
+}
+
+.breadcrumbs a:hover {
+  color: var(--orange);
+}
+
+.breadcrumbs span {
+  color: var(--orange);
+}
+
+.catalog-hero h1 {
+  font-size: clamp(48px, 6vw, 84px);
+  margin-bottom: 16px;
+  line-height: 0.95;
+  color: #ffffff;
+}
+
+.catalog-hero p.catalog-lead {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--text-dim);
+  max-width: 680px;
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   COMPACT STICKY FILTER TOOLBAR (DANIEL ROCCHI)
+   Architettura compatta a 2 righe: Toolbar strumenti + Carousel Pills
+   ========================================================================== */
+.filter-section {
+  position: sticky;
+  top: 72px;
+  z-index: 100;
+  background: rgba(31, 33, 40, 0.96);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+  padding: 12px 6.5% 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+/* Row 1: Unified Controls Toolbar */
+.filter-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.search-wrapper {
+  position: relative;
+  flex: 1 1 260px;
+  min-width: 200px;
+}
+
+.search-input {
+  width: 100%;
+  background: #191b20;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: 8px 36px 8px 36px;
+  font-size: 13px;
+  font-family: var(--font-body);
+  color: #fff;
+  border-radius: 6px;
+  outline: none;
+  transition: all 0.2s ease;
+  height: 38px;
+}
+
+.search-input:focus {
+  border-color: var(--orange);
+  background: #1f2128;
+  box-shadow: 0 0 0 3px rgba(255, 91, 36, 0.2);
+}
+
+.search-icon {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.search-clear {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.12);
+  border: none;
+  color: #fff;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  font-size: 11px;
+  line-height: 1;
+}
+
+.filter-selects-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-select {
+  background: #191b20;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #e2e5ec;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-body);
+  padding: 0 28px 0 12px;
+  height: 38px;
+  border-radius: 6px;
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='%23ff5b24' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  transition: border-color 0.2s ease;
+}
+
+.filter-select:hover,
+.filter-select:focus {
+  border-color: var(--orange);
+}
+
+.filter-counter-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.filter-counter-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+
+.filter-count-badge {
+  background: rgba(255, 91, 36, 0.16);
+  border: 1px solid rgba(255, 91, 36, 0.35);
+  color: var(--orange);
+  font-weight: 800;
+  font-size: 13px;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.reset-btn {
+  background: #282a35;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #fff;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reset-btn:hover {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #fff;
+}
+
+/* Row 2: Category Filter Pills Track - Single-Line Smooth Track */
+.filter-pills-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.filter-pills-row::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-pill {
+  background: #252833;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  color: #cbd0dd;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  padding: 8px 16px;
+  min-height: 38px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.filter-pill:hover {
+  border-color: var(--orange);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.filter-pill.active {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #ffffff;
+  box-shadow: 0 3px 12px rgba(255, 91, 36, 0.4);
+}
+
+/* ==========================================================================
+   CATALOG GRID & CARDS
+   ========================================================================== */
+.catalog-content-section {
+  padding: 40px 6.5% 80px;
+  background: var(--bg);
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.course-card {
+  position: relative;
+  background: var(--panel-card);
+  border: 1px solid var(--line);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: auto;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 91, 36, 0.65);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.course-card.card-featured {
+  border-top: 3px solid var(--orange);
+  background: radial-gradient(circle at 90% 10%, rgba(255, 91, 36, 0.14), transparent 40%), #2c2e39;
+}
+
+/* Card Thumbnail - 16:9 widescreen ratio with centered subjects */
+.course-card-thumb {
+  position: relative;
+  width: calc(100% + 48px);
+  margin: -24px -24px 16px -24px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel-inner);
+}
+
+.course-card.card-featured .course-card-thumb {
+  border-bottom-color: rgba(255, 91, 36, 0.4);
+}
+
+.course-card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.course-card:hover .course-card-thumb img {
+  transform: scale(1.05);
+}
+
+.course-card-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.05) 45%, rgba(0, 0, 0, 0.7) 100%);
+  pointer-events: none;
+}
+
+.course-thumb-top-row {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  z-index: 2;
+}
+
+.course-thumb-discipline {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  padding: 4px 10px;
+  border-radius: 2px;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.course-thumb-discipline.disc-strada {
+  background: rgba(234, 88, 12, 0.95);
+  color: #fff;
+  border: 1px solid #ff7844;
+}
+
+.course-thumb-discipline.disc-mtb {
+  background: rgba(22, 163, 74, 0.95);
+  color: #fff;
+  border: 1px solid #4ade80;
+}
+
+.course-thumb-discipline.disc-gravel {
+  background: rgba(202, 138, 4, 0.95);
+  color: #fff;
+  border: 1px solid #fde047;
+}
+
+.course-thumb-discipline.disc-bundle {
+  background: linear-gradient(135deg, #ff5b24, #ef4444);
+  color: #fff;
+  border: 1px solid #ff7844;
+}
+
+.course-thumb-discipline.disc-indoor {
+  background: rgba(8, 145, 178, 0.95);
+  color: #fff;
+  border: 1px solid #22d3ee;
+}
+
+.course-thumb-discipline.disc-functional {
+  background: rgba(194, 65, 12, 0.95);
+  color: #fff;
+  border: 1px solid #fb923c;
+}
+
+.course-thumb-discipline.disc-biomeccanica {
+  background: rgba(37, 99, 235, 0.95);
+  color: #fff;
+  border: 1px solid #60a5fa;
+}
+
+.course-thumb-env {
+  font-size: 7.5px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 3px 8px;
+  background: rgba(18, 20, 26, 0.88);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #e2e2e6;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+
+.course-card-thumb-badge {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  padding: 3px 9px;
+  background: rgba(14, 15, 18, 0.92);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 91, 36, 0.6);
+  color: #fff;
+  border-radius: 2px;
+  z-index: 2;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.course-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.course-category-tag {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  padding: 3px 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--line-strong);
+  color: #dcdfe8;
+}
+
+.course-category-tag.tag-strada {
+  color: #ff8b5e;
+  border-color: rgba(255, 91, 36, 0.4);
+  background: rgba(255, 91, 36, 0.15);
+}
+
+.course-category-tag.tag-mtb {
+  color: #4ade80;
+  border-color: rgba(74, 222, 128, 0.4);
+  background: rgba(74, 222, 128, 0.15);
+}
+
+.course-category-tag.tag-gravel {
+  color: #facc15;
+  border-color: rgba(250, 204, 21, 0.4);
+  background: rgba(250, 204, 21, 0.15);
+}
+
+.course-category-tag.tag-bundle {
+  color: #ffffff;
+  border-color: var(--orange);
+  background: var(--orange);
+  font-weight: 800;
+}
+
+.course-duration-tag {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+
+.course-card h3 {
+  font-size: 26px;
+  margin-bottom: 8px;
+  line-height: 1.05;
+  color: #fff;
+}
+
+.course-subtitle {
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: var(--text-dim);
+  margin-bottom: 14px;
+}
+
+.course-card .course-subtitle,
+.course-card .course-old-price,
+.course-card .course-env-pill,
+.course-card .course-features {
+  display: none !important;
+}
+
+.course-env-pill {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 4px 8px;
+  background: #1c1e24;
+  border: 1px solid var(--line);
+  color: #d2d6e0;
+  margin-bottom: 14px;
+  display: inline-block;
+}
+
+.course-env-pill span {
+  color: var(--orange);
+}
+
+.course-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 18px;
+  border-top: 1px solid var(--line);
+}
+
+.course-features li {
+  font-size: 11px;
+  color: #e2e5ee;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.course-features li:before {
+  content: "•";
+  color: var(--orange);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.course-price-wrap,
+.course-card-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.course-price-col {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex-shrink: 0;
+}
+
+.course-price-label {
+  font-size: 9.5px;
+  letter-spacing: 1px;
+  font-weight: 800;
+  color: var(--muted);
+  margin-bottom: 2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.course-old-price {
+  font-size: 11px;
+  color: #888d9a;
+  text-decoration: line-through;
+  margin-right: 6px;
+}
+
+.course-price-val-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1;
+}
+
+.course-current-price {
+  font-family: var(--font-head);
+  font-size: 28px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1;
+}
+
+.course-card.card-featured .course-current-price,
+.course-current-price.is-promo {
+  color: var(--orange);
+}
+
+.course-price-unit {
+  font-size: 10px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: 2px;
+  white-space: nowrap;
+}
+
+.course-card-actions {
+  display: flex;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.course-card-actions .button {
+  min-height: 42px;
+  padding: 0 16px;
+  font-size: 11px;
+  letter-spacing: 0.6px;
+  font-weight: 800;
+  white-space: nowrap;
+  gap: 8px;
+}
+
+/* Empty State */
+.catalog-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 80px 20px;
+  background: var(--panel);
+  border: 1px dashed var(--line);
+}
+
+.catalog-empty h3 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.catalog-empty p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+/* Redirect Block */
+/* Redirect Block - Concise & Ultra High-Focus */
+.packages-catalog-redirect {
+  margin-top: 36px;
+  background: radial-gradient(circle at 92% 50%, rgba(255, 85, 0, 0.18), transparent 55%), #1c202b;
+  border: 1px solid rgba(255, 85, 0, 0.35);
+  border-radius: 8px;
+  padding: 26px 36px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+}
+
+.redirect-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  position: relative;
+  z-index: 2;
+}
+
+.redirect-text {
+  flex: 1;
+}
+
+.redirect-text h3 {
+  font-size: clamp(24px, 2.6vw, 36px);
+  margin: 0 0 6px;
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  line-height: 1.1;
+}
+
+.redirect-text p {
+  font-size: 14px;
+  color: #c5c9d6;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.redirect-catalog-btn {
+  min-height: 52px;
+  padding: 0 32px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  white-space: nowrap;
+  animation: btnGlowPulse 2.2s infinite cubic-bezier(0.25, 0.8, 0.25, 1);
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.redirect-catalog-btn:hover {
+  animation: btnGlowPulseHover 1.2s infinite ease-out;
+  transform: translateY(-2px);
+  background: #ff661a;
+}
+
+@media (max-width: 860px) {
+  .packages-catalog-redirect {
+    padding: 22px 24px;
+  }
+  .redirect-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+  .redirect-catalog-btn {
+    width: 100%;
+  }
+}
+
+/* Modal */
+.course-modal-dialog {
+  max-width: 680px;
+  background: #282a35;
+  border: 1px solid rgba(255, 91, 36, 0.5);
+  padding: 34px 38px;
+  color: var(--text);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65);
+}
+
+.course-modal-dialog h3 {
+  font-size: 38px;
+  margin: 6px 0 10px;
+  line-height: 1;
+  color: #fff;
+}
+
+.course-modal-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center center;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  border: 1px solid var(--line);
+  display: block;
+}
+
+.course-modal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.course-modal-desc {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--text-dim);
+  margin-bottom: 22px;
+}
+
+.course-modal-box {
+  background: #1c1e24;
+  border: 1px solid var(--line);
+  padding: 16px 20px;
+  margin-bottom: 24px;
+}
+
+.course-modal-box h5 {
+  font-size: 10px;
+  letter-spacing: 1.4px;
+  color: var(--orange);
+  margin: 0 0 10px;
+  font-weight: 800;
+}
+
+.course-modal-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.course-modal-box li {
+  font-size: 12px;
+  color: #e2e5ee;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  gap: 10px;
+}
+
+.course-modal-box li:before {
+  content: "•";
+  color: var(--orange);
+}
+
+.course-modal-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden !important;
+  }
+  .catalog-hero {
+    padding: 32px 4% 24px !important;
+  }
+  .catalog-hero h1 {
+    font-size: clamp(28px, 8vw, 42px) !important;
+    line-height: 1.05 !important;
+  }
+  .filter-section {
+    top: 64px;
+    padding: 10px 4%;
+  }
+  .filter-toolbar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    align-items: center;
+  }
+  .search-wrapper {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    margin: 0;
+  }
+  .filter-counter-box {
+    display: contents;
+  }
+  .filter-counter-label,
+  .filter-count-badge {
+    display: none !important;
+  }
+  .reset-btn {
+    grid-column: 2;
+    grid-row: 1;
+    height: 38px;
+    width: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+  }
+  .filter-selects-group {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    width: 100%;
+  }
+  .filter-selects-group select:last-child {
+    grid-column: span 2;
+  }
+  .catalog-content-section {
+    padding: 24px 4% 60px !important;
+  }
+  .catalog-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  /* Semplificazione Card Mobile (Mostra solo: Immagine, Tipo, Titolo, Prezzo e Bottone) */
+  .course-card {
+    min-height: auto !important;
+    padding: 16px 16px 18px 16px !important;
+  }
+  .course-card-thumb {
+    width: calc(100% + 32px) !important;
+    margin: -16px -16px 14px -16px !important;
+  }
+  .course-card .course-duration-tag,
+  .course-card .course-subtitle,
+  .course-card .course-env-pill,
+  .course-card .course-features {
+    display: none !important;
+  }
+  .course-card h3 {
+    font-size: 24px !important;
+    margin-bottom: 16px !important;
+  }
+  .course-price-wrap,
+  .course-card-footer {
+    margin-top: auto !important;
+    padding-top: 14px !important;
+    border-top: 1px solid var(--line) !important;
+    margin-bottom: 0 !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+  .course-card-actions {
+    display: flex !important;
+    flex-shrink: 0 !important;
+  }
+  .course-card-actions .button,
+  .course-card-actions .button-primary {
+    min-height: 38px !important;
+    padding: 0 10px !important;
+    font-size: 10px !important;
+    gap: 6px !important;
+    letter-spacing: 0.5px !important;
+    white-space: nowrap !important;
+  }
+  .redirect-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* UI/UX Pro Max - High Contrast Catalog Actions & Tabular Figures */
+.course-card-actions .button-primary,
+.course-modal-footer .button-primary {
+  color: #0b0e14 !important;
+  font-weight: 800 !important;
+}
+
+.course-card-price strong,
+.course-card-price-promo,
+.filter-counter-label strong {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}

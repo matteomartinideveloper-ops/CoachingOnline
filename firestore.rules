@@ -1,0 +1,242 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures
+// for the Coaching Online Ciclismo Athlete Area & Coach Admin app:
+//
+// Collection: admins
+// Document ID: {uid} (Firebase Auth UID of an admin/coach)
+// Managed exclusively via Firebase Console or Admin SDK.
+//
+// Collection: users
+// Document ID: {uid} (Firebase Auth UID)
+// Fields:
+//   - email: string (required, valid email, max 254 chars) - athlete email (PII)
+//   - displayName: string (required, max 100 chars) - athlete display name
+//   - role: string (required, 'athlete' | 'admin') - user role (athlete cannot self-assign 'admin')
+//   - planStatus: string (required, 'active' | 'inactive' | 'expired') - coaching plan status
+//   - planName: string | null (optional, max 100 chars) - active coaching package name
+//   - planExpiresAt: timestamp | null (optional) - plan expiration date
+//   - dailyMessageLimit: int | null (optional, 0..200) - per-athlete daily AI coach message override
+//   - notes: string | null (optional, max 5000 chars) - coach notes about the athlete
+//   - coachNotes: string | null (optional, max 5000 chars) - internal coach notes
+//   - phone: string | null (optional, max 40 chars) - athlete phone (PII)
+//   - lastActiveAt: timestamp | null (optional) - last activity timestamp
+//   - createdAt: timestamp (required on create, immutable on update) - account creation timestamp
+//   - updatedAt: timestamp (required on create/update) - last update timestamp
+//
+// Subcollection: users/{uid}/messages
+// Document ID: {messageId}
+// Written exclusively by Cloud Functions via Admin SDK.
+// Readable and deletable by the owning athlete or an admin.
+//
+// Subcollection: users/{uid}/usage
+// Document ID: {dateKey} (e.g., YYYY-MM-DD)
+// Written exclusively by Cloud Functions via Admin SDK.
+// Readable by the owning athlete or an admin.
+//
+// Collection: settings
+// Document ID: {docId} (specifically 'coach_ai')
+// Fields:
+//   - knowledgeBase: string (required, max 20000 chars) - AI coach cycling knowledge base
+//   - defaultDailyLimit: int (required, 1..200) - default daily AI message limit per athlete
+//   - coachTone: string | null (optional, max 500 chars) - AI coach communication tone
+//   - model: string | null (optional, 1..100 chars) - Gemini model identifier
+//   - systemPrompt: string | null (optional, max 10000 chars) - custom system prompt instructions
+//   - updatedAt: timestamp | null (optional) - last settings update timestamp
+//   - updatedBy: string | null (optional, max 128 chars) - admin UID who last updated settings
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the user is authenticated
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated user is the owner of the userId path
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    // Check if the authenticated user is an admin via custom claim or admins collection
+    function isAdmin() {
+      return isSignedIn() && (
+        ('admin' in request.auth.token && request.auth.token.admin == true) ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    // Check that the incoming document contains only allowed fields
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Check that the incoming document contains all required fields
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    // Validate email format and length
+    function isValidEmail(email) {
+      return email is string &&
+        email.size() >= 3 &&
+        email.size() <= 254 &&
+        email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
+    }
+
+    // Validate an optional nullable string field with min/max length
+    function isValidOptionalString(data, field, minLen, maxLen) {
+      return !(field in data) ||
+        data[field] == null ||
+        (data[field] is string &&
+         data[field].size() >= minLen &&
+         data[field].size() <= maxLen);
+    }
+
+    // Validate an optional nullable timestamp field
+    function isValidOptionalTimestamp(data, field) {
+      return !(field in data) ||
+        data[field] == null ||
+        data[field] is timestamp;
+    }
+
+    // Validate an optional nullable integer field within [minVal, maxVal]
+    function isValidOptionalInt(data, field, minVal, maxVal) {
+      return !(field in data) ||
+        data[field] == null ||
+        (data[field] is int &&
+         data[field] >= minVal &&
+         data[field] <= maxVal);
+    }
+
+    // ===============================================================
+    // Domain Validators (Used in BOTH create and update rules)
+    // ===============================================================
+
+    // Strict validator for athlete self-registration on signup
+    function isValidAthleteSelfCreate(data) {
+      return hasOnlyAllowedFields([
+          'email', 'displayName', 'role', 'planStatus', 'createdAt', 'updatedAt'
+        ]) &&
+        hasRequiredFields([
+          'email', 'displayName', 'role', 'planStatus', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidEmail(data.email) &&
+        data.displayName is string && data.displayName.size() <= 100 &&
+        data.role == 'athlete' &&
+        data.planStatus == 'inactive' &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    // Strict validator for athlete self-profile update (displayName & updatedAt only)
+    function isValidAthleteSelfUpdate(data) {
+      return request.resource.data.diff(resource.data).affectedKeys()
+          .hasOnly(['displayName', 'updatedAt']) &&
+        data.displayName is string && data.displayName.size() <= 100 &&
+        (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    // Validator for admin create/update of user documents
+    function isValidUserByAdmin(data) {
+      return hasOnlyAllowedFields([
+          'email', 'displayName', 'role', 'planStatus', 'planName',
+          'planExpiresAt', 'dailyMessageLimit', 'notes', 'coachNotes',
+          'phone', 'lastActiveAt', 'createdAt', 'updatedAt'
+        ]) &&
+        hasRequiredFields(['email', 'displayName', 'role', 'planStatus']) &&
+        isValidEmail(data.email) &&
+        data.displayName is string && data.displayName.size() <= 100 &&
+        data.role in ['athlete', 'admin'] &&
+        data.planStatus in ['active', 'inactive', 'expired'] &&
+        isValidOptionalString(data, 'planName', 0, 100) &&
+        isValidOptionalTimestamp(data, 'planExpiresAt') &&
+        isValidOptionalInt(data, 'dailyMessageLimit', 0, 200) &&
+        isValidOptionalString(data, 'notes', 0, 5000) &&
+        isValidOptionalString(data, 'coachNotes', 0, 5000) &&
+        isValidOptionalString(data, 'phone', 0, 40) &&
+        isValidOptionalTimestamp(data, 'lastActiveAt') &&
+        isValidOptionalTimestamp(data, 'createdAt') &&
+        isValidOptionalTimestamp(data, 'updatedAt');
+    }
+
+    // Validator for settings documents (e.g., settings/coach_ai)
+    function isValidSettingsDoc(data) {
+      return hasOnlyAllowedFields([
+          'knowledgeBase', 'defaultDailyLimit', 'coachTone', 'model',
+          'systemPrompt', 'updatedAt', 'updatedBy'
+        ]) &&
+        hasRequiredFields(['knowledgeBase', 'defaultDailyLimit']) &&
+        data.knowledgeBase is string && data.knowledgeBase.size() <= 20000 &&
+        data.defaultDailyLimit is int &&
+        data.defaultDailyLimit >= 1 &&
+        data.defaultDailyLimit <= 200 &&
+        isValidOptionalString(data, 'coachTone', 0, 500) &&
+        isValidOptionalString(data, 'model', 1, 100) &&
+        isValidOptionalString(data, 'systemPrompt', 0, 10000) &&
+        isValidOptionalTimestamp(data, 'updatedAt') &&
+        isValidOptionalString(data, 'updatedBy', 0, 128);
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // Admins registry: client can only check own admin status; all mutations via Console/Admin SDK
+    match /admins/{uid} {
+      allow get: if isOwner(uid);
+      allow list, create, update, delete: if false;
+    }
+
+    // Users collection (contains PII: email, phone)
+    match /users/{uid} {
+      allow get: if isOwner(uid) || isAdmin();
+      allow list: if isAdmin();
+
+      allow create: if (isAdmin() && isValidUserByAdmin(request.resource.data)) ||
+        (isOwner(uid) && isValidAthleteSelfCreate(request.resource.data));
+
+      allow update: if (isAdmin() &&
+          isValidUserByAdmin(request.resource.data) &&
+          (!('createdAt' in resource.data) || request.resource.data.createdAt == resource.data.createdAt)) ||
+        (isOwner(uid) && isValidAthleteSelfUpdate(request.resource.data));
+
+      allow delete: if isAdmin();
+
+      // Chat messages subcollection (created/updated only by Cloud Functions via Admin SDK)
+      match /messages/{messageId} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create, update: if false;
+        allow delete: if isOwner(uid) || isAdmin();
+      }
+
+      // Daily usage counters subcollection (written only by Cloud Functions via Admin SDK)
+      match /usage/{dateKey} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow write: if false;
+      }
+    }
+
+    // Global coach AI settings (e.g., settings/coach_ai)
+    match /settings/{docId} {
+      allow read: if isAdmin();
+      allow create, update: if isAdmin() && isValidSettingsDoc(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    // Default deny catch-all for any unmatched paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

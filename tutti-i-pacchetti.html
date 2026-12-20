@@ -1,0 +1,2407 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f2127">
+  <meta name="description" content="Tutti i corsi e pacchetti di allenamento per ciclismo: Strada, Nove Colli, Maratona Dolomiti, MTB, Sellaronda Hero, Gravel, Rulli Indoor e Functional Training con Daniel Rocchi.">
+  <title>Tutti i Corsi e Pacchetti di Allenamento | Coaching Online Ciclismo — Daniel Rocchi</title>
+  <link rel="icon" type="image/png" href="image/logo-dragon-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalog.css">
+  <script src="i18n.js"></script>
+  <script src="courses-config.js"></script>
+  <script src="courses-i18n.js"></script>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Coaching Online Ciclismo home">
+      <div class="brand-logo-wrap">
+        <img class="brand-dragon-logo" src="image/logo-dragon-mark.png" alt="Logo Coaching Online Ciclismo" width="54" height="54">
+      </div>
+      <div class="brand-text">
+        <span class="brand-title" data-i18n="brand_title">COACHING ONLINE</span>
+        <span class="brand-sub" data-i18n="brand_sub">CICLISMO</span>
+      </div>
+    </a>
+    <div class="header-actions">
+      <div class="lang-selector" id="lang-selector">
+        <button class="lang-btn" id="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Seleziona lingua">
+          <span class="lang-flag-icon" id="lang-current-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="6" height="12" fill="#009246"/><rect x="6" width="6" height="12" fill="#ffffff"/><rect x="12" width="6" height="12" fill="#ce2b37"/></svg></span>
+          <span class="lang-current-code" id="lang-current-code">IT</span>
+          <svg class="lang-arrow" viewBox="0 0 8 5" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <ul class="lang-dropdown" id="lang-dropdown" role="listbox" aria-label="Lingue disponibili">
+          <li role="option" data-lang="it" class="is-selected"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="6" height="12" fill="#009246"/><rect x="6" width="6" height="12" fill="#ffffff"/><rect x="12" width="6" height="12" fill="#ce2b37"/></svg></span> <span class="opt-name">Italiano</span> <span class="opt-code">IT</span></li>
+          <li role="option" data-lang="en"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><clipPath id="uk-flag-clip"><rect width="18" height="12" rx="1.5"/></clipPath><g clip-path="url(#uk-flag-clip)"><rect width="18" height="12" fill="#012169"/><path d="M0,0 L18,12 M18,0 L0,12" stroke="#ffffff" stroke-width="2.6"/><path d="M0,0 L18,12 M18,0 L0,12" stroke="#C8102E" stroke-width="1.3"/><path d="M9,0 V12 M0,6 H18" stroke="#ffffff" stroke-width="4.2"/><path d="M9,0 V12 M0,6 H18" stroke="#C8102E" stroke-width="2.4"/></g></svg></span> <span class="opt-name">English</span> <span class="opt-code">EN</span></li>
+          <li role="option" data-lang="de"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="18" height="4" fill="#000000"/><rect y="4" width="18" height="4" fill="#DD0000"/><rect y="8" width="18" height="4" fill="#FFCE00"/></svg></span> <span class="opt-name">Deutsch</span> <span class="opt-code">DE</span></li>
+          <li role="option" data-lang="fr"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="6" height="12" fill="#002395"/><rect x="6" width="6" height="12" fill="#ffffff"/><rect x="12" width="6" height="12" fill="#ED2939"/></svg></span> <span class="opt-name">Français</span> <span class="opt-code">FR</span></li>
+        </ul>
+      </div>
+      <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false">☰</button>
+    </div>
+    <nav class="main-nav" aria-label="Navigazione principale">
+      <a href="index.html" data-i18n="nav_back_home">← Torna alla Home</a>
+      <a href="index.html#servizi" data-i18n="nav_services">Servizi</a>
+      <a href="index.html#calcolatore-ftp" data-i18n="nav_calc">Calcolo Zone FTP</a>
+      <a href="tutti-i-pacchetti.html" class="nav-catalog-link"><span data-i18n="nav_catalog">Tutti i Corsi</span> <span>✳</span></a>
+      <a href="faq.html" data-i18n="nav_faq">FAQ</a>
+      <a href="index.html#coach" data-i18n="nav_coach">Il coach</a>
+      <a href="area-atleta.html" data-i18n="nav_portal">Area Riservata</a>
+      <a class="nav-cta" href="index.html#calcolatore-ftp"><span data-i18n="nav_free_week">Settimana Gratis</span> <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Catalog Hero -->
+    <section class="catalog-hero">
+      <div class="breadcrumbs">
+        <a href="index.html">HOME</a>
+        <span>/</span>
+        <span style="color:#fff" data-i18n="cat_breadcrumb_all">TUTTI I CORSI & PACCHETTI</span>
+      </div>
+      <p class="eyebrow"><span class="pulse"></span> <span data-i18n="cat_hero_eyebrow">CATALOGO COMPLETO · DANIEL ROCCHI CYCLING PERFORMANCE</span></p>
+      <h1 data-i18n="cat_hero_title">TROVA IL TUO PERCORSO.<br><span>SCEGLI IL TUO PROSSIMO TRAGUARDO.</span></h1>
+      <p class="catalog-lead">Dalla preparazione specifica per la <strong>Nove Colli</strong> o <strong>Sellaronda Hero MTB</strong>, alle sfide <strong>Gravel</strong>, <strong>Rulli Indoor</strong> e abbonamenti con <strong>Functional Core Training</strong>. Utilizza i filtri sottostanti per trovare subito il piano ideale per le tue ore disponibili e i tuoi obiettivi.</p>
+    </section>
+
+    <!-- Compact Sticky Filter Toolbar -->
+    <section class="filter-section" id="filtri">
+      <!-- Toolbar Row 1: Search + Selects + Counter + Reset -->
+      <div class="filter-toolbar">
+        <div class="search-wrapper">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="catalog-search" class="search-input" placeholder="Cerca gara, obiettivo o parola chiave (es. Nove Colli, Sellaronda, Gravel, Rulli...)" data-i18n-placeholder="cat_search_placeholder" aria-label="Cerca percorsi">
+          <button type="button" id="catalog-search-clear" class="search-clear" aria-label="Cancella ricerca">✕</button>
+        </div>
+
+        <div class="filter-selects-group">
+          <select id="filter-format" class="filter-select" aria-label="Filtra per formato">
+            <option value="all" data-i18n="cat_opt_all_formats">Formato: Tutti</option>
+            <option value="box" data-i18n="cat_opt_format_box">Box Settimane</option>
+            <option value="mensile" data-i18n="cat_opt_format_monthly">Mensile Continuo</option>
+            <option value="bundle" data-i18n="cat_opt_format_bundle">Bundle Promo</option>
+          </select>
+
+          <select id="filter-level" class="filter-select" aria-label="Filtra per livello">
+            <option value="all" data-i18n="cat_opt_all_levels">Livello: Tutti</option>
+            <option value="principiante" data-i18n="cat_opt_beginner">Principiante</option>
+            <option value="intermedio" data-i18n="cat_opt_level_intermediate">Intermedio</option>
+            <option value="avanzato" data-i18n="cat_opt_level_advanced">Avanzato</option>
+          </select>
+
+          <select id="filter-env" class="filter-select" aria-label="Filtra per ambiente di lavoro">
+            <option value="all" data-i18n="cat_opt_all_envs">Ambiente: Tutti</option>
+            <option value="ibrido" data-i18n="cat_opt_env_hybrid">Ibrido (Rulli + Strada)</option>
+            <option value="indoor" data-i18n="cat_opt_env_indoor">Solo Indoor</option>
+            <option value="outdoor" data-i18n="cat_opt_env_outdoor">Solo Outdoor</option>
+            <option value="functional" data-i18n="cat_opt_env_functional">Palestra / Core</option>
+          </select>
+        </div>
+
+        <div class="filter-counter-box">
+          <span class="filter-counter-label" data-i18n="cat_counter_label">TROVATI:</span>
+          <span class="filter-count-badge" id="results-count">29</span>
+          <button type="button" id="reset-all-filters" class="reset-btn" title="Azzera tutti i filtri">↺</button>
+        </div>
+      </div>
+
+      <!-- Toolbar Row 2: Category Filter Pills Track -->
+      <div class="filter-pills-row" role="tablist" aria-label="Filtra per disciplina">
+        <button type="button" class="filter-pill active" data-category="all" data-i18n="cat_pill_all">TUTTI</button>
+        <button type="button" class="filter-pill" data-category="strada" data-i18n="cat_pill_strada">🚴 STRADA & GF</button>
+        <button type="button" class="filter-pill" data-category="mtb" data-i18n="cat_pill_mtb">🚵 MTB & MARATHON</button>
+        <button type="button" class="filter-pill" data-category="gravel" data-i18n="cat_pill_gravel">🌾 GRAVEL</button>
+        <button type="button" class="filter-pill" data-category="indoor" data-i18n="cat_pill_indoor">⚡ RULLI INDOOR</button>
+        <button type="button" class="filter-pill" data-category="functional" data-i18n="cat_pill_functional">🏋️ FUNCTIONAL</button>
+        <button type="button" class="filter-pill" data-category="abbonamento" data-i18n="cat_pill_monthly">🔄 CONTINUI</button>
+        <button type="button" class="filter-pill" data-category="bundle" data-i18n="cat_pill_bundle">⭐ BUNDLE</button>
+      </div>
+    </section>
+
+    <!-- Catalog Grid Section -->
+    <section class="catalog-content-section">
+      <div class="catalog-grid" id="catalog-grid">
+        
+      <article class="course-card card-featured"
+        data-id="BX-STR-01"
+        data-category="strada"
+        data-format="box"
+        data-level="avanzato"
+        data-env="ibrido"
+        data-event="nove colli 200km"
+        data-title="road to nove colli full"
+        data-text="road to nove colli full preparazione specifica per dominare i 200 km e 3.800m di dislivello con il barbotto al picco della forma. nove colli 200km costruzione fondo z2 ed estensione sweetspot z4 simulazione salite barbotto, ciola e gorolo 2 test ftp inclusi (inizio + metà preparazione) protocollo di scarico e tapering nelle ultime 2 settimane">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Road to Nove Colli Full" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-strada">
+              <span>🚴</span> STRADA
+            </span>
+            <span class="course-thumb-env">Ibrido (Rulli + Strada)</span>
+          </div>
+          <span class="course-card-thumb-badge">NOVE COLLI 200KM</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-strada">STRADA</span>
+          <span class="course-duration-tag">BOX 12 SETTIMANE</span>
+        </div>
+
+        <h3>Road to Nove Colli Full</h3>
+        <p class="course-subtitle">Preparazione specifica per dominare i 200 km e 3.800m di dislivello con il Barbotto al picco della forma.</p>
+
+        <div class="course-env-pill">⚡ Ibrido (Rulli + Strada) · <span>Intermedio / Avanzato</span></div>
+
+        <ul class="course-features">
+          <li>Costruzione fondo Z2 ed estensione sweetspot Z4</li><li>Simulazione salite Barbotto, Ciola e Gorolo</li><li>2 Test FTP inclusi (Inizio + Metà preparazione)</li><li>Protocollo di scarico e tapering nelle ultime 2 settimane</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">240.00€</span> <span class="course-current-price is-promo">189.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-STR-01">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-STR-02"
+        data-category="strada"
+        data-format="box"
+        data-level="intermedio"
+        data-env="ibrido"
+        data-event="nove colli 130km"
+        data-title="nove colli express / mediofondo"
+        data-text="nove colli express / mediofondo percorso intensivo mirato a massimizzare la resa sui 130 km per chi ha meno settimane a disposizione. nove colli 130km richiamo potenza aerobica e soglia anaerobica gestione alimentazione e idratazione pre e durante gara tabelle compatte da 4-5 ore settimanali test ftp iniziale per calibrare le zone di gara">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Nove Colli Express / Mediofondo" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-strada">
+              <span>🚴</span> STRADA
+            </span>
+            <span class="course-thumb-env">Ibrido (Rulli + Strada)</span>
+          </div>
+          <span class="course-card-thumb-badge">NOVE COLLI 130KM</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-strada">STRADA</span>
+          <span class="course-duration-tag">BOX 8 SETTIMANE</span>
+        </div>
+
+        <h3>Nove Colli Express / Mediofondo</h3>
+        <p class="course-subtitle">Percorso intensivo mirato a massimizzare la resa sui 130 km per chi ha meno settimane a disposizione.</p>
+
+        <div class="course-env-pill">⚡ Ibrido (Rulli + Strada) · <span>Tutti i livelli</span></div>
+
+        <ul class="course-features">
+          <li>Richiamo potenza aerobica e soglia anaerobica</li><li>Gestione alimentazione e idratazione pre e durante gara</li><li>Tabelle compatte da 4-5 ore settimanali</li><li>Test FTP iniziale per calibrare le zone di gara</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">160.00€</span> <span class="course-current-price is-promo">129.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-STR-02">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card card-featured"
+        data-id="BX-STR-03"
+        data-category="strada"
+        data-format="box"
+        data-level="avanzato"
+        data-env="ibrido"
+        data-event="maratona dolomiti"
+        data-title="maratona dles dolomites alpine"
+        data-text="maratona dles dolomites alpine campolongo, pordoi, sella, gardena, giau e valparola: programma ad alta quota e grandi dislivelli. maratona dolomiti ottimizzazione rapporto peso/potenza (w/kg) lavori a bassa cadenza (sfr) per pendenze oltre il 12% 2 test ftp ufficiali + simulazione lunghi alpini pacing strategico per non saltare sul passo giau">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Maratona dles Dolomites Alpine" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-strada">
+              <span>🚴</span> STRADA
+            </span>
+            <span class="course-thumb-env">Ibrido (Rulli + Strada)</span>
+          </div>
+          <span class="course-card-thumb-badge">MARATONA DOLOMITI</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-strada">STRADA</span>
+          <span class="course-duration-tag">BOX 16 SETTIMANE</span>
+        </div>
+
+        <h3>Maratona dles Dolomites Alpine</h3>
+        <p class="course-subtitle">Campolongo, Pordoi, Sella, Gardena, Giau e Valparola: programma ad alta quota e grandi dislivelli.</p>
+
+        <div class="course-env-pill">⚡ Ibrido (Rulli + Strada) · <span>Avanzato / Granfondista</span></div>
+
+        <ul class="course-features">
+          <li>Ottimizzazione rapporto peso/potenza (W/kg)</li><li>Lavori a bassa cadenza (SFR) per pendenze oltre il 12%</li><li>2 Test FTP ufficiali + simulazione lunghi alpini</li><li>Pacing strategico per non saltare sul Passo Giau</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">320.00€</span> <span class="course-current-price is-promo">249.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-STR-03">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-STR-04"
+        data-category="strada"
+        data-format="box"
+        data-level="intermedio"
+        data-env="ibrido"
+        data-event="strade bianche siena"
+        data-title="granfondo strade bianche"
+        data-text="granfondo strade bianche dalla terra di siena a piazza del campo: strappi al 16% (santa caterina), forza esplosiva e sterrato compatto. strade bianche siena intervalli z5/z6 per superare i muri ripidi toscani rilanci veloci e tenuta di pedalata su ghiaia battuta test ftp e zone di frequenza cardiaca calibrate consigli tecnici su pressione gomme e assetto bici">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Granfondo Strade Bianche" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-strada">
+              <span>⏱️</span> CRONO & TRIATHLON
+            </span>
+            <span class="course-thumb-env">Ibrido (Rulli + Strada)</span>
+          </div>
+          <span class="course-card-thumb-badge">STRADE BIANCHE SIENA</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-strada">STRADA</span>
+          <span class="course-duration-tag">BOX 8 SETTIMANE</span>
+        </div>
+
+        <h3>Granfondo Strade Bianche</h3>
+        <p class="course-subtitle">Dalla terra di Siena a Piazza del Campo: strappi al 16% (Santa Caterina), forza esplosiva e sterrato compatto.</p>
+
+        <div class="course-env-pill">⚡ Ibrido (Rulli + Strada) · <span>Tutti i livelli</span></div>
+
+        <ul class="course-features">
+          <li>Intervalli Z5/Z6 per superare i muri ripidi toscani</li><li>Rilanci veloci e tenuta di pedalata su ghiaia battuta</li><li>Test FTP e zone di frequenza cardiaca calibrate</li><li>Consigli tecnici su pressione gomme e assetto bici</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">160.00€</span> <span class="course-current-price is-promo">129.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-STR-04">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-STR-05"
+        data-category="strada"
+        data-format="box"
+        data-level="intermedio"
+        data-env="ibrido"
+        data-event="stelvio & grandi passi"
+        data-title="stelvio & grandi passi climbing"
+        data-text="stelvio & grandi passi climbing preparati a scalare i giganti delle alpi (stelvio, gavia, mortirolo) con continuità di spinta e zero crisi. stelvio & grandi passi progressione tempo di salita da 45 a 120 minuti continui efficienza di pedalata tra 70 e 85 rpm su pendenze costanti strategia nutrizionale per salite oltre i 2000 metri test ftp e profilo w/kg prima e dopo">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Stelvio & Grandi Passi Climbing" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-strada">
+              <span>🚴</span> STRADA
+            </span>
+            <span class="course-thumb-env">Ibrido (Rulli + Salita)</span>
+          </div>
+          <span class="course-card-thumb-badge">STELVIO & GRANDI PASSI</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-strada">STRADA</span>
+          <span class="course-duration-tag">BOX 8 SETTIMANE</span>
+        </div>
+
+        <h3>Stelvio & Grandi Passi Climbing</h3>
+        <p class="course-subtitle">Preparati a scalare i giganti delle Alpi (Stelvio, Gavia, Mortirolo) con continuità di spinta e zero crisi.</p>
+
+        <div class="course-env-pill">⚡ Ibrido (Rulli + Salita) · <span>Intermedio / Scalatore</span></div>
+
+        <ul class="course-features">
+          <li>Progressione tempo di salita da 45 a 120 minuti continui</li><li>Efficienza di pedalata tra 70 e 85 RPM su pendenze costanti</li><li>Strategia nutrizionale per salite oltre i 2000 metri</li><li>Test FTP e profilo W/kg prima e dopo</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">160.00€</span> <span class="course-current-price is-promo">119.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-STR-05">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-STR-06"
+        data-category="strada"
+        data-format="box"
+        data-level="avanzato"
+        data-env="indoor"
+        data-event="gare circuito / criterium"
+        data-title="criterium & circuito explosive"
+        data-text="criterium & circuito explosive scatti fuorisella, partenze a tutta e rilanci ad ogni curva: eleva la tua capacità anaerobica z6/z7. gare circuito / criterium micro-intervalli 30/30, 40/20 e partenze da fermo recupero lattato rapido per resistere alle fughe file allenamento esportabili per smart trainer test potenza su 5 secondi, 1 minuto e 5 minuti">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Criterium & Circuito Explosive" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-strada">
+              <span>🚴</span> STRADA
+            </span>
+            <span class="course-thumb-env">Rulli ERG + Strada</span>
+          </div>
+          <span class="course-card-thumb-badge">GARE CIRCUITO / CRITERIUM</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-strada">STRADA</span>
+          <span class="course-duration-tag">BOX 6 SETTIMANE</span>
+        </div>
+
+        <h3>Criterium & Circuito Explosive</h3>
+        <p class="course-subtitle">Scatti fuorisella, partenze a tutta e rilanci ad ogni curva: eleva la tua capacità anaerobica Z6/Z7.</p>
+
+        <div class="course-env-pill">🏠 Rulli ERG + Strada · <span>Agonista / Master</span></div>
+
+        <ul class="course-features">
+          <li>Micro-intervalli 30/30, 40/20 e partenze da fermo</li><li>Recupero lattato rapido per resistere alle fughe</li><li>File allenamento esportabili per Smart Trainer</li><li>Test potenza su 5 secondi, 1 minuto e 5 minuti</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">120.00€</span> <span class="course-current-price is-promo">89.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-STR-06">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-STR-07"
+        data-category="strada"
+        data-format="box"
+        data-level="avanzato"
+        data-env="indoor"
+        data-event="cronometro & triathlon 70.3"
+        data-title="cronometro & triathlon bike split"
+        data-text="cronometro & triathlon bike split costanza chirurgica di watt in posizione aero: abbassa i minuti nella frazione ciclistica senza bruciare le gambe. cronometro & triathlon 70.3 pacing millimetrico al watt in soglia anaerobica adattamento fisiologico alla posizione crono prolungata test di stima cda e stabilità di spinta tabelle specifiche per frazione bici medio o olimpico">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Cronometro & Triathlon Bike Split" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-strada">
+              <span>🚴</span> STRADA
+            </span>
+            <span class="course-thumb-env">Solo Rulli ERG Mode</span>
+          </div>
+          <span class="course-card-thumb-badge">CRONOMETRO & TRIATHLON 70.3</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-strada">STRADA</span>
+          <span class="course-duration-tag">BOX 8 SETTIMANE</span>
+        </div>
+
+        <h3>Cronometro & Triathlon Bike Split</h3>
+        <p class="course-subtitle">Costanza chirurgica di watt in posizione aero: abbassa i minuti nella frazione ciclistica senza bruciare le gambe.</p>
+
+        <div class="course-env-pill">🏠 Solo Rulli ERG Mode · <span>Cronoman / Triatleta</span></div>
+
+        <ul class="course-features">
+          <li>Pacing millimetrico al watt in soglia anaerobica</li><li>Adattamento fisiologico alla posizione crono prolungata</li><li>Test di stima CdA e stabilità di spinta</li><li>Tabelle specifiche per frazione bici Medio o Olimpico</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">160.00€</span> <span class="course-current-price is-promo">129.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-STR-07">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card card-featured"
+        data-id="BX-MTB-01"
+        data-category="mtb"
+        data-format="box"
+        data-level="avanzato"
+        data-env="ibrido"
+        data-event="hero südtirol dolomites"
+        data-title="sellaronda hero extreme challenge"
+        data-text="sellaronda hero extreme challenge 86 km e 4.500m di dislivello con dantercepies e ornella: la maratona fuoristrada più dura al mondo. hero südtirol dolomites forza resistente per tratti con pendenze superiori al 25% capacità di spinta a cadenze basse (55-65 rpm) fondo lungo fuoristrada per resistere a 6-8 ore di sella 2 test ftp + piano nutrizione specifico per i crampi">
+
+        <div class="course-card-thumb">
+          <img src="image/card-mtb.png" alt="Sellaronda Hero Extreme Challenge" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-mtb">
+              <span>🚵</span> MTB
+            </span>
+            <span class="course-thumb-env">Outdoor MTB + Rulli</span>
+          </div>
+          <span class="course-card-thumb-badge">HERO SÜDTIROL DOLOMITES</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-mtb">MTB</span>
+          <span class="course-duration-tag">BOX 16 SETTIMANE</span>
+        </div>
+
+        <h3>Sellaronda Hero Extreme Challenge</h3>
+        <p class="course-subtitle">86 km e 4.500m di dislivello con Dantercepies e Ornella: la maratona fuoristrada più dura al mondo.</p>
+
+        <div class="course-env-pill">⚡ Outdoor MTB + Rulli · <span>Esperto / Marathon</span></div>
+
+        <ul class="course-features">
+          <li>Forza resistente per tratti con pendenze superiori al 25%</li><li>Capacità di spinta a cadenze basse (55-65 rpm)</li><li>Fondo lungo fuoristrada per resistere a 6-8 ore di sella</li><li>2 Test FTP + piano nutrizione specifico per i crampi</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">320.00€</span> <span class="course-current-price is-promo">249.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-MTB-01">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-MTB-02"
+        data-category="mtb"
+        data-format="box"
+        data-level="intermedio"
+        data-env="ibrido"
+        data-event="dolomiti superbike"
+        data-title="dolomiti superbike / xcm classic"
+        data-text="dolomiti superbike / xcm classic villabassa e le dolomiti di sesto: ritmo regolare su 4-5 ore di gara e discese veloci sotto affaticamento. dolomiti superbike gestione ritmo su lunghe salite sterrate prevenzione affaticamento parte superiore del corpo 1 test ftp ufficiale + calibrazione zone watt/cardio simulazioni di gara nel weekend">
+
+        <div class="course-card-thumb">
+          <img src="image/card-mtb.png" alt="Dolomiti Superbike / XCM Classic" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-mtb">
+              <span>🚵</span> MTB
+            </span>
+            <span class="course-thumb-env">Ibrido (Rulli + MTB)</span>
+          </div>
+          <span class="course-card-thumb-badge">DOLOMITI SUPERBIKE</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-mtb">MTB</span>
+          <span class="course-duration-tag">BOX 12 SETTIMANE</span>
+        </div>
+
+        <h3>Dolomiti Superbike / XCM Classic</h3>
+        <p class="course-subtitle">Villabassa e le Dolomiti di Sesto: ritmo regolare su 4-5 ore di gara e discese veloci sotto affaticamento.</p>
+
+        <div class="course-env-pill">⚡ Ibrido (Rulli + MTB) · <span>Intermedio / Avanzato</span></div>
+
+        <ul class="course-features">
+          <li>Gestione ritmo su lunghe salite sterrate</li><li>Prevenzione affaticamento parte superiore del corpo</li><li>1 Test FTP ufficiale + calibrazione zone watt/cardio</li><li>Simulazioni di gara nel weekend</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">240.00€</span> <span class="course-current-price is-promo">189.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-MTB-02">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-MTB-03"
+        data-category="mtb"
+        data-format="box"
+        data-level="avanzato"
+        data-env="ibrido"
+        data-event="xco cross-country"
+        data-title="xco cross-country sprint & agility"
+        data-text="xco cross-country sprint & agility per chi compete nei circuiti cross-country olimpici da 90 minuti: reattività, cuore alto e rilanci continui. xco cross-country intervalli vo2max e soglia anaerobica fuorisella agilità e cambi di ritmo su ostacoli naturali esercizi di forza esplosiva complementare test ftp e curva potenza su 1 e 3 minuti">
+
+        <div class="course-card-thumb">
+          <img src="image/card-mtb.png" alt="XCO Cross-Country Sprint & Agility" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-mtb">
+              <span>🚵</span> MTB
+            </span>
+            <span class="course-thumb-env">Ibrido (Rulli + MTB)</span>
+          </div>
+          <span class="course-card-thumb-badge">XCO CROSS-COUNTRY</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-mtb">MTB</span>
+          <span class="course-duration-tag">BOX 8 SETTIMANE</span>
+        </div>
+
+        <h3>XCO Cross-Country Sprint & Agility</h3>
+        <p class="course-subtitle">Per chi compete nei circuiti cross-country olimpici da 90 minuti: reattività, cuore alto e rilanci continui.</p>
+
+        <div class="course-env-pill">⚡ Ibrido (Rulli + MTB) · <span>Agonista XCO</span></div>
+
+        <ul class="course-features">
+          <li>Intervalli VO2max e soglia anaerobica fuorisella</li><li>Agilità e cambi di ritmo su ostacoli naturali</li><li>Esercizi di forza esplosiva complementare</li><li>Test FTP e curva potenza su 1 e 3 minuti</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">160.00€</span> <span class="course-current-price is-promo">129.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-MTB-03">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-MTB-04"
+        data-category="mtb"
+        data-format="box"
+        data-level="avanzato"
+        data-env="outdoor"
+        data-event="appenninica / cape epic"
+        data-title="stage race mtb (gare a tappe)"
+        data-text="stage race mtb (gare a tappe) preparati ad affrontare 5-7 giorni consecutivi di gara fuoristrada massimizzando il recupero tra una tappa e l’altra. appenninica / cape epic back-to-back training nel weekend per simulare le tappe ottimizzazione substrato lipidico ed efficienza energetica gestione infiammazione muscolare e recupero notturno monitoraggio hrv e variabilità cardiaca">
+
+        <div class="course-card-thumb">
+          <img src="image/card-mtb.png" alt="Stage Race MTB (Gare a Tappe)" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-mtb">
+              <span>🚵</span> MTB
+            </span>
+            <span class="course-thumb-env">Outdoor MTB + Rulli</span>
+          </div>
+          <span class="course-card-thumb-badge">APPENNINICA / CAPE EPIC</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-mtb">MTB</span>
+          <span class="course-duration-tag">BOX 16 SETTIMANE</span>
+        </div>
+
+        <h3>Stage Race MTB (Gare a Tappe)</h3>
+        <p class="course-subtitle">Preparati ad affrontare 5-7 giorni consecutivi di gara fuoristrada massimizzando il recupero tra una tappa e l’altra.</p>
+
+        <div class="course-env-pill">🏔️ Outdoor MTB + Rulli · <span>Elite / Esperto</span></div>
+
+        <ul class="course-features">
+          <li>Back-to-back training nel weekend per simulare le tappe</li><li>Ottimizzazione substrato lipidico ed efficienza energetica</li><li>Gestione infiammazione muscolare e recupero notturno</li><li>Monitoraggio HRV e variabilità cardiaca</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">340.00€</span> <span class="course-current-price is-promo">269.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-MTB-04">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-MTB-05"
+        data-category="mtb"
+        data-format="box"
+        data-level="principiante"
+        data-env="outdoor"
+        data-event="prima granfondo mtb"
+        data-title="mtb first granfondo / principiante"
+        data-text="mtb first granfondo / principiante il percorso ideale per completare con successo la tua prima gara o granfondo fuoristrada da 35-45 km. prima granfondo mtb costruzione graduale della resistenza aerobica consigli pratici su scelta dei rapporti e cadenza gestione dello sforzo per non arrivare stremati supporto iniziale del coach via chat">
+
+        <div class="course-card-thumb">
+          <img src="image/card-mtb.png" alt="MTB First Granfondo / Principiante" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-mtb">
+              <span>🚵</span> MTB
+            </span>
+            <span class="course-thumb-env">Outdoor MTB o Rulli</span>
+          </div>
+          <span class="course-card-thumb-badge">PRIMA GRANFONDO MTB</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-mtb">MTB</span>
+          <span class="course-duration-tag">BOX 8 SETTIMANE</span>
+        </div>
+
+        <h3>MTB First Granfondo / Principiante</h3>
+        <p class="course-subtitle">Il percorso ideale per completare con successo la tua prima gara o granfondo fuoristrada da 35-45 km.</p>
+
+        <div class="course-env-pill">🌲 Outdoor MTB o Rulli · <span>Principiante</span></div>
+
+        <ul class="course-features">
+          <li>Costruzione graduale della resistenza aerobica</li><li>Consigli pratici su scelta dei rapporti e cadenza</li><li>Gestione dello sforzo per non arrivare stremati</li><li>Supporto iniziale del coach via chat</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">140.00€</span> <span class="course-current-price is-promo">99.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-MTB-05">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card card-featured"
+        data-id="BX-GRV-01"
+        data-category="gravel"
+        data-format="box"
+        data-level="intermedio"
+        data-env="ibrido"
+        data-event="traka / monsterrando"
+        data-title="gravel race challenge (100–200km)"
+        data-text="gravel race challenge (100–200km) velocità, polvere e costanza: programma per gareggiare ad alto ritmo su piste sterrate veloci per ore. traka / monsterrando estensione sweetspot z3/z4 su fondi sconnessi capacità di mantenere watt costanti col vento contrario 1 test ftp con impostazione zone di potenza gravel tabelle infrasettimanali rulli + lungo domenicale">
+
+        <div class="course-card-thumb">
+          <img src="image/card-gravel.png" alt="Gravel Race Challenge (100–200km)" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-gravel">
+              <span>🌾</span> GRAVEL
+            </span>
+            <span class="course-thumb-env">Ibrido (Rulli + Gravel)</span>
+          </div>
+          <span class="course-card-thumb-badge">TRAKA / MONSTERRANDO</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-gravel">GRAVEL</span>
+          <span class="course-duration-tag">BOX 12 SETTIMANE</span>
+        </div>
+
+        <h3>Gravel Race Challenge (100–200km)</h3>
+        <p class="course-subtitle">Velocità, polvere e costanza: programma per gareggiare ad alto ritmo su piste sterrate veloci per ore.</p>
+
+        <div class="course-env-pill">⚡ Ibrido (Rulli + Gravel) · <span>Intermedio / Avanzato</span></div>
+
+        <ul class="course-features">
+          <li>Estensione sweetspot Z3/Z4 su fondi sconnessi</li><li>Capacità di mantenere watt costanti col vento contrario</li><li>1 Test FTP con impostazione zone di potenza gravel</li><li>Tabelle infrasettimanali rulli + lungo domenicale</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">240.00€</span> <span class="course-current-price is-promo">189.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-GRV-01">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-GRV-02"
+        data-category="gravel"
+        data-format="box"
+        data-level="intermedio"
+        data-env="outdoor"
+        data-event="l’eroica gaiole in chianti"
+        data-title="l’eroica & vintage epic ride"
+        data-text="l’eroica & vintage epic ride strade bianche, colline toscane e biciclette storiche: fondo solido per godersi la pedalata dall’alba al tramonto. l’eroica gaiole in chianti endurance z2 a bassa intensità ma lunghissima durata pedalata fluida per preservare le ginocchia su rapporti duri consigli tecnici su ergonomia e prevenzione dolori tabella sostenibile per atleti amatori">
+
+        <div class="course-card-thumb">
+          <img src="image/card-gravel.png" alt="L’Eroica & Vintage Epic Ride" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-gravel">
+              <span>🌾</span> GRAVEL
+            </span>
+            <span class="course-thumb-env">Outdoor Gravel o BDC</span>
+          </div>
+          <span class="course-card-thumb-badge">L’EROICA GAIOLE IN CHIANTI</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-gravel">GRAVEL</span>
+          <span class="course-duration-tag">BOX 8 SETTIMANE</span>
+        </div>
+
+        <h3>L’Eroica & Vintage Epic Ride</h3>
+        <p class="course-subtitle">Strade bianche, colline toscane e biciclette storiche: fondo solido per godersi la pedalata dall’alba al tramonto.</p>
+
+        <div class="course-env-pill">🌾 Outdoor Gravel o BDC · <span>Tutti i livelli</span></div>
+
+        <ul class="course-features">
+          <li>Endurance Z2 a bassa intensità ma lunghissima durata</li><li>Pedalata fluida per preservare le ginocchia su rapporti duri</li><li>Consigli tecnici su ergonomia e prevenzione dolori</li><li>Tabella sostenibile per atleti amatori</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">150.00€</span> <span class="course-current-price is-promo">119.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-GRV-02">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-GRV-03"
+        data-category="gravel"
+        data-format="box"
+        data-level="avanzato"
+        data-env="outdoor"
+        data-event="tuscany trail & adventure"
+        data-title="bikepacking & tuscany trail"
+        data-text="bikepacking & tuscany trail affronta 500 km in autosufficienza: impara a gestire lo sforzo con borse e bici pesante per più giorni. tuscany trail & adventure resistenza muscolare su salite continue con 15kg di carico metabolismo lipidico e gestione alimentare no-stop workout di potenziamento core e spalle per il manubrio strategia di micro-recupero e soste intelligenti">
+
+        <div class="course-card-thumb">
+          <img src="image/card-gravel.png" alt="Bikepacking & Tuscany Trail" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-gravel">
+              <span>🌾</span> GRAVEL
+            </span>
+            <span class="course-thumb-env">Outdoor Gravel con carico</span>
+          </div>
+          <span class="course-card-thumb-badge">TUSCANY TRAIL & ADVENTURE</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-gravel">GRAVEL</span>
+          <span class="course-duration-tag">BOX 12 SETTIMANE</span>
+        </div>
+
+        <h3>Bikepacking & Tuscany Trail</h3>
+        <p class="course-subtitle">Affronta 500 km in autosufficienza: impara a gestire lo sforzo con borse e bici pesante per più giorni.</p>
+
+        <div class="course-env-pill">🎒 Outdoor Gravel con carico · <span>Avventuriero / Bikepacker</span></div>
+
+        <ul class="course-features">
+          <li>Resistenza muscolare su salite continue con 15kg di carico</li><li>Metabolismo lipidico e gestione alimentare no-stop</li><li>Workout di potenziamento core e spalle per il manubrio</li><li>Strategia di micro-recupero e soste intelligenti</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">220.00€</span> <span class="course-current-price is-promo">179.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-GRV-03">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-GRV-04"
+        data-category="gravel"
+        data-format="box"
+        data-level="avanzato"
+        data-env="ibrido"
+        data-event="ultracycling 24h & >300km"
+        data-title="ultracycling 24h & unsupported"
+        data-text="ultracycling 24h & unsupported per sfide estreme non-stop oltre i 300 km: impara a pedalare nella notte e gestire la privazione del sonno. ultracycling 24h & >300km costruzione di una base aerobica monumentale sessioni simulate con guida notturna e stanchezza prevenzione neuropatie a mani, piedi e sella protocollo completo alimentazione a basso indice glicemico">
+
+        <div class="course-card-thumb">
+          <img src="image/card-gravel.png" alt="Ultracycling 24h & Unsupported" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-gravel">
+              <span>🌾</span> GRAVEL
+            </span>
+            <span class="course-thumb-env">Outdoor + Rulli</span>
+          </div>
+          <span class="course-card-thumb-badge">ULTRACYCLING 24H & >300KM</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-gravel">GRAVEL</span>
+          <span class="course-duration-tag">BOX 16 SETTIMANE</span>
+        </div>
+
+        <h3>Ultracycling 24h & Unsupported</h3>
+        <p class="course-subtitle">Per sfide estreme non-stop oltre i 300 km: impara a pedalare nella notte e gestire la privazione del sonno.</p>
+
+        <div class="course-env-pill">⚡ Outdoor + Rulli · <span>Ultracyclist / Esperto</span></div>
+
+        <ul class="course-features">
+          <li>Costruzione di una base aerobica monumentale</li><li>Sessioni simulate con guida notturna e stanchezza</li><li>Prevenzione neuropatie a mani, piedi e sella</li><li>Protocollo completo alimentazione a basso indice glicemico</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">320.00€</span> <span class="course-current-price is-promo">259.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-GRV-04">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card card-featured"
+        data-id="BX-SPE-01"
+        data-category="indoor"
+        data-format="box"
+        data-level="intermedio"
+        data-env="indoor"
+        data-event="aumento potenza soglia"
+        data-title="ftp booster 6 settimane (rulli)"
+        data-text="ftp booster 6 settimane (rulli) il programma intensivo per guadagnare fino a +20 watt alla soglia allenandoti solo 50-60 minuti a seduta. aumento potenza soglia 3 sessioni a settimana in formato file zwift/rouvy lavori specifici over-under 95-105% ftp test ftp ufficiale alla partenza e test al termine massima efficienza per chi ha poco tempo la sera">
+
+        <div class="course-card-thumb">
+          <img src="image/card-ftp.png" alt="FTP Booster 6 Settimane (Rulli)" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-indoor">
+              <span>⚡</span> TEST FTP & WATT
+            </span>
+            <span class="course-thumb-env">Solo Rulli Smart ERG</span>
+          </div>
+          <span class="course-card-thumb-badge">AUMENTO POTENZA SOGLIA</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-indoor">INDOOR</span>
+          <span class="course-duration-tag">BOX 6 SETTIMANE</span>
+        </div>
+
+        <h3>FTP Booster 6 Settimane (Rulli)</h3>
+        <p class="course-subtitle">Il programma intensivo per guadagnare fino a +20 Watt alla soglia allenandoti solo 50-60 minuti a seduta.</p>
+
+        <div class="course-env-pill">🏠 Solo Rulli Smart ERG · <span>Tutti i livelli</span></div>
+
+        <ul class="course-features">
+          <li>3 sessioni a settimana in formato file Zwift/Rouvy</li><li>Lavori specifici Over-Under 95-105% FTP</li><li>Test FTP ufficiale alla partenza e test al termine</li><li>Massima efficienza per chi ha poco tempo la sera</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">120.00€</span> <span class="course-current-price is-promo">89.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-SPE-01">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-SPE-02"
+        data-category="strada"
+        data-format="box"
+        data-level="intermedio"
+        data-env="ibrido"
+        data-event="salita & peso forma"
+        data-title="salita & w/kg transformation"
+        data-text="salita & w/kg transformation riduci i tempi sulle tue salite di riferimento migliorando la spinta in salita e la composizione corporea. salita & peso forma ripetute specifiche a 60-70 rpm per forza resistente intervalli sweetspot al 90% della soglia consigli sul consumo calorico orario in salita confronto dati pre e post programma">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Salita & W/Kg Transformation" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-strada">
+              <span>🚴</span> STRADA
+            </span>
+            <span class="course-thumb-env">Ibrido (Rulli + Salita)</span>
+          </div>
+          <span class="course-card-thumb-badge">SALITA & PESO FORMA</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-strada">STRADA</span>
+          <span class="course-duration-tag">BOX 8 SETTIMANE</span>
+        </div>
+
+        <h3>Salita & W/Kg Transformation</h3>
+        <p class="course-subtitle">Riduci i tempi sulle tue salite di riferimento migliorando la spinta in salita e la composizione corporea.</p>
+
+        <div class="course-env-pill">⚡ Ibrido (Rulli + Salita) · <span>Tutti i livelli</span></div>
+
+        <ul class="course-features">
+          <li>Ripetute specifiche a 60-70 RPM per forza resistente</li><li>Intervalli Sweetspot al 90% della soglia</li><li>Consigli sul consumo calorico orario in salita</li><li>Confronto dati pre e post programma</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">160.00€</span> <span class="course-current-price is-promo">129.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-SPE-02">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BX-SPE-03"
+        data-category="indoor"
+        data-format="box"
+        data-level="principiante"
+        data-env="indoor"
+        data-event="ritorno alla forma"
+        data-title="return to peak (post-stop / ripresa)"
+        data-text="return to peak (post-stop / ripresa) riparti dopo un periodo di pausa o stop invernale senza rischiare sovraccarichi tendinei o infiammazioni. ritorno alla forma carico progressivo e graduale senza strappi violenti risveglio muscolare e ripristino dell’agilità di pedalata test di ricondizionamento aerobico assistenza del coach per calibrare il ritmo">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Return to Peak (Post-Stop / Ripresa)" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-strada">
+              <span>🚴</span> STRADA
+            </span>
+            <span class="course-thumb-env">Indoor o Outdoor</span>
+          </div>
+          <span class="course-card-thumb-badge">RITORNO ALLA FORMA</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-indoor">INDOOR</span>
+          <span class="course-duration-tag">BOX 6 SETTIMANE</span>
+        </div>
+
+        <h3>Return to Peak (Post-Stop / Ripresa)</h3>
+        <p class="course-subtitle">Riparti dopo un periodo di pausa o stop invernale senza rischiare sovraccarichi tendinei o infiammazioni.</p>
+
+        <div class="course-env-pill">🏠 Indoor o Outdoor · <span>Tutti i livelli</span></div>
+
+        <ul class="course-features">
+          <li>Carico progressivo e graduale senza strappi violenti</li><li>Risveglio muscolare e ripristino dell’agilità di pedalata</li><li>Test di ricondizionamento aerobico</li><li>Assistenza del coach per calibrare il ritmo</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">110.00€</span> <span class="course-current-price is-promo">79.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BX-SPE-03">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card card-featured"
+        data-id="SUB-CYC-PRO"
+        data-category="abbonamento"
+        data-format="mensile"
+        data-level="intermedio"
+        data-env="ibrido"
+        data-event="percorso continuo 360°"
+        data-title="cycling coaching pro (core offer)"
+        data-text="cycling coaching pro (core offer) la nostra formula di punta: programmazione settimanale personalizzata, monitoraggio carichi e direzione chiara. percorso continuo 360° tabella personalizzata settimanale caricata su trainingpeaks/garmin sedute bilanciate tra rulli indoor e uscite outdoor analisi periodica dei file di potenza/cardio e verifica progressi rimodulazione del piano in caso di imprevisti o maltempo">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Cycling Coaching Pro (Core Offer)" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-strada">
+              <span>🚴</span> STRADA
+            </span>
+            <span class="course-thumb-env">Ibrido (Rulli + Strada/MTB)</span>
+          </div>
+          <span class="course-card-thumb-badge">PERCORSO CONTINUO 360°</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-abbonamento">ABBONAMENTO</span>
+        </div>
+
+        <h3>Cycling Coaching Pro (Core Offer)</h3>
+        <p class="course-subtitle">La nostra formula di punta: programmazione settimanale personalizzata, monitoraggio carichi e direzione chiara.</p>
+
+        <div class="course-env-pill">⚡ Ibrido (Rulli + Strada/MTB) · <span>Granfondista / Master</span></div>
+
+        <ul class="course-features">
+          <li>Tabella personalizzata settimanale caricata su TrainingPeaks/Garmin</li><li>Sedute bilanciate tra rulli indoor e uscite outdoor</li><li>Analisi periodica dei file di potenza/cardio e verifica progressi</li><li>Rimodulazione del piano in caso di imprevisti o maltempo</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">TARIFFA</span>
+            <div><span class="course-current-price">59.90€</span><span class="course-price-unit">/ mese</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="SUB-CYC-PRO">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="SUB-CYC-ELITE"
+        data-category="abbonamento"
+        data-format="mensile"
+        data-level="avanzato"
+        data-env="ibrido"
+        data-event="alta performance vip"
+        data-title="elite 1:1 vip coaching"
+        data-text="elite 1:1 vip coaching il massimo del supporto professionale: contatto prioritario via email illimitato, feedback continuo e adattamenti quotidiani. alta performance vip programmazione dinamica e flessibile giorno per giorno contatto diretto quotidiano con daniel rocchi via email analisi approfondita telemetria (w/kg, vam, tss, fatica cronica) consulenza biomeccanica video e test ftp illimitati">
+
+        <div class="course-card-thumb">
+          <img src="image/card-biomeccanica.png" alt="Elite 1:1 VIP Coaching" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-biomeccanica">
+              <span>📐</span> BIOMECCANICA PRO
+            </span>
+            <span class="course-thumb-env">1:1 Illimitato</span>
+          </div>
+          <span class="course-card-thumb-badge">ALTA PERFORMANCE VIP</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-abbonamento">ABBONAMENTO</span>
+        </div>
+
+        <h3>Elite 1:1 VIP Coaching</h3>
+        <p class="course-subtitle">Il massimo del supporto professionale: contatto prioritario via email illimitato, feedback continuo e adattamenti quotidiani.</p>
+
+        <div class="course-env-pill">⚡ 1:1 Illimitato · <span>Agonista / Elite</span></div>
+
+        <ul class="course-features">
+          <li>Programmazione dinamica e flessibile giorno per giorno</li><li>Contatto diretto continuo con Daniel Rocchi via email</li><li>Analisi approfondita telemetria (W/kg, VAM, TSS, Fatica cronica)</li><li>Consulenza biomeccanica video e test FTP illimitati</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">TARIFFA</span>
+            <div><span class="course-current-price">99.90€</span><span class="course-price-unit">/ mese</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="SUB-CYC-ELITE">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="SUB-FTP"
+        data-category="abbonamento"
+        data-format="mensile"
+        data-level="principiante"
+        data-env="indoor"
+        data-event="monitoraggio potenza"
+        data-title="ftp & power monitoring"
+        data-text="ftp & power monitoring per chi vuole pedalare in autonomia ma avere la certezza scientifica delle proprie zone di potenza calibrate. monitoraggio potenza protocollo ufficiale per il test ftp indoor o all’aperto calibrazione precisa delle 7 zone di allenamento z1-z7 analisi della curva di potenza e stima del vo2max check mensile e consigli di progressione via email">
+
+        <div class="course-card-thumb">
+          <img src="image/card-ftp.png" alt="FTP & Power Monitoring" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-indoor">
+              <span>⚡</span> TEST FTP & WATT
+            </span>
+            <span class="course-thumb-env">Test & Analisi</span>
+          </div>
+          <span class="course-card-thumb-badge">MONITORAGGIO POTENZA</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-abbonamento">ABBONAMENTO</span>
+        </div>
+
+        <h3>FTP & Power Monitoring</h3>
+        <p class="course-subtitle">Per chi vuole pedalare in autonomia ma avere la certezza scientifica delle proprie zone di potenza calibrate.</p>
+
+        <div class="course-env-pill">📊 Test & Analisi · <span>Autogestito</span></div>
+
+        <ul class="course-features">
+          <li>Protocollo ufficiale per il test FTP indoor o all’aperto</li><li>Calibrazione precisa delle 7 zone di allenamento Z1-Z7</li><li>Analisi della curva di potenza e stima del VO2max</li><li>Check mensile e consigli di progressione via email</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">TARIFFA</span>
+            <div><span class="course-current-price">29.90€</span><span class="course-price-unit">/ mese</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="SUB-FTP">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="SUB-STR-CORE"
+        data-category="functional"
+        data-format="mensile"
+        data-level="intermedio"
+        data-env="functional"
+        data-event="forza & stabilità sella"
+        data-title="strength & core conditioning"
+        data-text="strength & core conditioning costruisci un telaio solido: due schede di forza e stabilità specifiche per eliminare il mal di schiena in sella. forza & stabilità sella schede di functional training da fare a casa o in palestra (30 min) video-tutorial per ogni esercizio (kettlebell, plank, squat bulgaro) focus su catena posteriore, stabilità bacino e anti-rotazione integrazione perfetta senza imballare le gambe per la bici">
+
+        <div class="course-card-thumb">
+          <img src="image/card-functional.png" alt="Strength & Core Conditioning" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-functional">
+              <span>🏋️</span> FORZA & PALESTRA
+            </span>
+            <span class="course-thumb-env">Palestra / Home Gym</span>
+          </div>
+          <span class="course-card-thumb-badge">FORZA & STABILITÀ SELLA</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-functional">FUNCTIONAL</span>
+        </div>
+
+        <h3>Strength & Core Conditioning</h3>
+        <p class="course-subtitle">Costruisci un telaio solido: due schede di forza e stabilità specifiche per eliminare il mal di schiena in sella.</p>
+
+        <div class="course-env-pill">🏋️ Palestra / Home Gym · <span>Tutti i ciclisti</span></div>
+
+        <ul class="course-features">
+          <li>Schede di Functional Training da fare a casa o in palestra (30 min)</li><li>Video-tutorial per ogni esercizio (kettlebell, plank, squat bulgaro)</li><li>Focus su catena posteriore, stabilità bacino e anti-rotazione</li><li>Integrazione perfetta senza imballare le gambe per la bici</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">TARIFFA</span>
+            <div><span class="course-current-price">19.90€</span><span class="course-price-unit">/ mese</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="SUB-STR-CORE">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="SUB-IND-SMART"
+        data-category="indoor"
+        data-format="mensile"
+        data-level="intermedio"
+        data-env="indoor"
+        data-event="specialista indoor"
+        data-title="indoor smart trainer specialist"
+        data-text="indoor smart trainer specialist pensato per chi pedala al 100% sui rulli in casa (zwift, rouvy, bkool): massima resa in soli 45-60 minuti. specialista indoor 3-4 sessioni a settimana in formato file automatico erg intervalli calibrati al watt per zero sprechi di tempo test ftp di avvio e progressione mensile meno tempo sui pedali, più watt erogati">
+
+        <div class="course-card-thumb">
+          <img src="image/card-indoor.png" alt="Indoor Smart Trainer Specialist" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-indoor">
+              <span>⚡</span> RULLI INDOOR
+            </span>
+            <span class="course-thumb-env">Solo Rulli Smart</span>
+          </div>
+          <span class="course-card-thumb-badge">SPECIALISTA INDOOR</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-indoor">INDOOR</span>
+        </div>
+
+        <h3>Indoor Smart Trainer Specialist</h3>
+        <p class="course-subtitle">Pensato per chi pedala al 100% sui rulli in casa (Zwift, Rouvy, Bkool): massima resa in soli 45-60 minuti.</p>
+
+        <div class="course-env-pill">🏠 Solo Rulli Smart · <span>Time-Crunched</span></div>
+
+        <ul class="course-features">
+          <li>3-4 sessioni a settimana in formato file automatico ERG</li><li>Intervalli calibrati al watt per zero sprechi di tempo</li><li>Test FTP di avvio e progressione mensile</li><li>Meno tempo sui pedali, più watt erogati</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">TARIFFA</span>
+            <div><span class="course-current-price">39.90€</span><span class="course-price-unit">/ mese</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="SUB-IND-SMART">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card card-featured"
+        data-id="BDL-TOTAL-ATHLETE"
+        data-category="bundle"
+        data-format="bundle"
+        data-level="intermedio"
+        data-env="ibrido"
+        data-event="risparmio 10€ / mese"
+        data-title="combo "total athlete" mensile"
+        data-text="combo "total athlete" mensile cycling coaching pro + strength & core: alleni il motore in bici e stabilizzi il corpo con il funzionale. risparmio 10€ / mese programmazione ciclismo 100% su misura (rulli + strada) scheda functional & core specifica per ciclisti inclusa check bi-settimanale carichi e progressione watt prezzo promozionale bloccato per sempre">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Combo "Total Athlete" Mensile" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-bundle">
+              <span>🔥</span> BUNDLE COMPLETO
+            </span>
+            <span class="course-thumb-env">Ciclismo + 🏋️ Core</span>
+          </div>
+          <span class="course-card-thumb-badge">RISPARMIO 10€ / MESE</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-bundle">BUNDLE PROMO</span>
+          <span class="course-duration-tag">COMBO MENSILE</span>
+        </div>
+
+        <h3>Combo "Total Athlete" Mensile</h3>
+        <p class="course-subtitle">Cycling Coaching Pro + Strength & Core: alleni il motore in bici e stabilizzi il corpo con il funzionale.</p>
+
+        <div class="course-env-pill">🚴 Ciclismo + 🏋️ Core · <span>Top Bestseller</span></div>
+
+        <ul class="course-features">
+          <li>Programmazione ciclismo 100% su misura (Rulli + Strada)</li><li>Scheda Functional & Core specifica per ciclisti inclusa</li><li>Check bi-settimanale carichi e progressione watt</li><li>Prezzo promozionale bloccato per sempre</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">79.80€</span> <span class="course-current-price is-promo">69.90€</span><span class="course-price-unit">/ mese</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BDL-TOTAL-ATHLETE">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BDL-POWER-FIT"
+        data-category="bundle"
+        data-format="bundle"
+        data-level="intermedio"
+        data-env="ibrido"
+        data-event="sconto 60.50 €"
+        data-title="combo "power & threshold" (3 mesi)"
+        data-text="combo "power & threshold" (3 mesi) 3 mesi di cycling coaching pro con 2 test ftp completi guidati per vedere e misurare i tuoi progressi. sconto 60.50 € trimestre completo di programmazione (base + costruzione) test ftp prima di iniziare per le zone + test finale a 12 settimane rimodulazione continua dei carichi e feedback del coach tabelle compatte indoor e outdoor per il weekend">
+
+        <div class="course-card-thumb">
+          <img src="image/card-ftp.png" alt="Combo "Power & Threshold" (3 Mesi)" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-indoor">
+              <span>⚡</span> TEST FTP & WATT
+            </span>
+            <span class="course-thumb-env">Ciclismo + Test FTP</span>
+          </div>
+          <span class="course-card-thumb-badge">SCONTO 60.50 €</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-bundle">BUNDLE PROMO</span>
+          <span class="course-duration-tag">COMBO TRIMESTRALE</span>
+        </div>
+
+        <h3>Combo "Power & Threshold" (3 Mesi)</h3>
+        <p class="course-subtitle">3 Mesi di Cycling Coaching Pro con 2 Test FTP completi guidati per vedere e misurare i tuoi progressi.</p>
+
+        <div class="course-env-pill">⚡ Ciclismo + Test FTP · <span>Risparmio 25%</span></div>
+
+        <ul class="course-features">
+          <li>Trimestre completo di programmazione (Base + Costruzione)</li><li>Test FTP prima di iniziare per le zone + Test finale a 12 settimane</li><li>Rimodulazione continua dei carichi e feedback del coach</li><li>Tabelle compatte indoor e outdoor per il weekend</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">239.50€</span> <span class="course-current-price is-promo">179.00€</span><span class="course-price-unit">per 3 mesi</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BDL-POWER-FIT">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card card-featured"
+        data-id="BDL-WINTER-WARRIOR"
+        data-category="bundle"
+        data-format="bundle"
+        data-level="intermedio"
+        data-env="indoor"
+        data-event="risparmio 50.90 €"
+        data-title="pack "winter base & indoor" (8 sett.)"
+        data-text="pack "winter base & indoor" (8 sett.) box 8 settimane rulli smart + scheda palestra invernale + test ftp: chiudi l’inverno al massimo della forma. risparmio 50.90 € 8 settimane di workout rulli a intervalli ad alta densità scheda palestra e pesi per trasformare la forza in watt test ftp di calibrazione iniziale e verifica finale ideale da novembre a febbraio per preparare la stagione">
+
+        <div class="course-card-thumb">
+          <img src="image/card-indoor.png" alt="Pack "Winter Base & Indoor" (8 Sett.)" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-indoor">
+              <span>⚡</span> RULLI INDOOR
+            </span>
+            <span class="course-thumb-env">Rulli + Palestra</span>
+          </div>
+          <span class="course-card-thumb-badge">RISPARMIO 50.90 €</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-bundle">BUNDLE PROMO</span>
+          <span class="course-duration-tag">PACK 8 SETTIMANE</span>
+        </div>
+
+        <h3>Pack "Winter Base & Indoor" (8 Sett.)</h3>
+        <p class="course-subtitle">Box 8 Settimane Rulli Smart + Scheda Palestra Invernale + Test FTP: chiudi l’inverno al massimo della forma.</p>
+
+        <div class="course-env-pill">🏠 Rulli + Palestra · <span>Speciale Inverno</span></div>
+
+        <ul class="course-features">
+          <li>8 settimane di workout rulli a intervalli ad alta densità</li><li>Scheda palestra e pesi per trasformare la forza in watt</li><li>Test FTP di calibrazione iniziale e verifica finale</li><li>Ideale da Novembre a Febbraio per preparare la stagione</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">189.90€</span> <span class="course-current-price is-promo">139.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BDL-WINTER-WARRIOR">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card card-featured"
+        data-id="BDL-GRANFONDO-VIP"
+        data-category="bundle"
+        data-format="bundle"
+        data-level="avanzato"
+        data-env="ibrido"
+        data-event="risparmio 91 €"
+        data-title="pack "road to granfondo all-inclusive""
+        data-text="pack "road to granfondo all-inclusive" il pacchetto definitivo per chi prepara una granfondo: 12 settimane di coaching, scheda core e video-check biomeccanico. risparmio 91 € 12 settimane di preparazione specifica per la tua gara obiettivo scheda functional core training integrata per il ciclismo consulenza e analisi video biomeccanica della posizione in sella 2 test ftp ufficiali e strategia nutrizionale per la gara">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Pack "Road to Granfondo All-Inclusive"" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-bundle">
+              <span>🔥</span> BUNDLE COMPLETO
+            </span>
+            <span class="course-thumb-env">Ciclismo + Core + Bike Fit</span>
+          </div>
+          <span class="course-card-thumb-badge">RISPARMIO 91 €</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-bundle">BUNDLE PROMO</span>
+          <span class="course-duration-tag">PACK 12 SETTIMANE</span>
+        </div>
+
+        <h3>Pack "Road to Granfondo All-Inclusive"</h3>
+        <p class="course-subtitle">Il pacchetto definitivo per chi prepara una Granfondo: 12 settimane di coaching, scheda Core e video-check biomeccanico.</p>
+
+        <div class="course-env-pill">⚡ Ciclismo + Core + Bike Fit · <span>All-Inclusive</span></div>
+
+        <ul class="course-features">
+          <li>12 settimane di preparazione specifica per la tua gara obiettivo</li><li>Scheda Functional Core Training integrata per il ciclismo</li><li>Consulenza e analisi video biomeccanica della posizione in sella</li><li>2 Test FTP ufficiali e strategia nutrizionale per la gara</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">370.00€</span> <span class="course-current-price is-promo">279.00€</span><span class="course-price-unit">una tantum</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BDL-GRANFONDO-VIP">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BDL-ANNUAL-VIP"
+        data-category="bundle"
+        data-format="bundle"
+        data-level="avanzato"
+        data-env="ibrido"
+        data-event="risparmio 368 €"
+        data-title="full season all-inclusive 365"
+        data-text="full season all-inclusive 365 un anno intero al tuo fianco: ciclismo pro, functional training, biomeccanica e 4 test ftp a soli 66€/mese effettivi. risparmio 368 € 12 mesi completi di programmazione ciclismo continua 12 mesi di schede functional e core aggiornate periodicamente consulenza biomeccanica completa della posizione inclusa 4 test ftp distribuiti nelle varie fasi della stagione">
+
+        <div class="course-card-thumb">
+          <img src="image/card-biomeccanica.png" alt="Full Season All-Inclusive 365" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-biomeccanica">
+              <span>📐</span> BIOMECCANICA PRO
+            </span>
+            <span class="course-thumb-env">Formula VIP 365</span>
+          </div>
+          <span class="course-card-thumb-badge">RISPARMIO 368 €</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-bundle">BUNDLE PROMO</span>
+          <span class="course-duration-tag">ANNUALE 365 GG</span>
+        </div>
+
+        <h3>Full Season All-Inclusive 365</h3>
+        <p class="course-subtitle">Un anno intero al tuo fianco: Ciclismo Pro, Functional Training, Biomeccanica e 4 Test FTP a soli 66€/mese effettivi.</p>
+
+        <div class="course-env-pill">⭐ Formula VIP 365 · <span>Risparmio 32%</span></div>
+
+        <ul class="course-features">
+          <li>12 mesi completi di programmazione ciclismo continua</li><li>12 mesi di schede Functional e Core aggiornate periodicamente</li><li>Consulenza biomeccanica completa della posizione inclusa</li><li>4 Test FTP distribuiti nelle varie fasi della stagione</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">1167.60€</span> <span class="course-current-price is-promo">799.00€</span><span class="course-price-unit">/ anno</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BDL-ANNUAL-VIP">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+
+      <article class="course-card "
+        data-id="BDL-DUO-TEAM"
+        data-category="bundle"
+        data-format="bundle"
+        data-level="intermedio"
+        data-env="ibrido"
+        data-event="sconto 20.80 € / mese"
+        data-title="promo "coppia / compagni di squadra""
+        data-text="promo "coppia / compagni di squadra" allena la passione insieme al tuo compagno di uscite: due abbonamenti cycling coaching pro a tariffa agevolata. sconto 20.80 € / mese due piani di allenamento personalizzati per ciascun atleta obiettivo comune o gare differenti con supporto completo tariffa speciale valida finché entrambi restano attivi ideale per marito/moglie, amici o atleti dello stesso team">
+
+        <div class="course-card-thumb">
+          <img src="image/card-strada.png" alt="Promo "Coppia / Compagni di Squadra"" loading="lazy">
+          <div class="course-thumb-top-row">
+            <span class="course-thumb-discipline disc-bundle">
+              <span>🔥</span> BUNDLE COMPLETO
+            </span>
+            <span class="course-thumb-env">2 Atleti Insieme</span>
+          </div>
+          <span class="course-card-thumb-badge">SCONTO 20.80 € / MESE</span>
+        </div>
+
+        <div class="course-card-top">
+          <span class="course-category-tag tag-bundle">BUNDLE PROMO</span>
+          <span class="course-duration-tag">PROMO COPPIA</span>
+        </div>
+
+        <h3>Promo "Coppia / Compagni di Squadra"</h3>
+        <p class="course-subtitle">Allena la passione insieme al tuo compagno di uscite: due abbonamenti Cycling Coaching Pro a tariffa agevolata.</p>
+
+        <div class="course-env-pill">👥 2 Atleti Insieme · <span>Team / Amici</span></div>
+
+        <ul class="course-features">
+          <li>Due piani di allenamento personalizzati per ciascun atleta</li><li>Obiettivo comune o gare differenti con supporto completo</li><li>Tariffa speciale valida finché entrambi restano attivi</li><li>Ideale per marito/moglie, amici o atleti dello stesso team</li>
+        </ul>
+
+        <div class="course-price-wrap">
+          <div class="course-price-col">
+            <span class="course-price-label">PREZZO PROMO WEB</span>
+            <div><span class="course-old-price">119.80€</span> <span class="course-current-price is-promo">99.00€</span><span class="course-price-unit">/ mese (totale 2 atleti)</span></div>
+          </div>
+        </div>
+
+        <div class="course-card-actions">
+          <button type="button" class="button button-primary btn-open-detail" data-course-id="BDL-DUO-TEAM">
+            DETTAGLI E PROGRAMMA <span>↗</span>
+          </button>
+        </div>
+      </article>
+    
+        <!-- Empty State Container -->
+        <div class="catalog-empty" id="catalog-empty" style="display: none;">
+          <h3>NESSUN PERCORSO TROVATO</h3>
+          <p>Nessun pacchetto corrisponde ai filtri selezionati o alla parola cercata.<br>Prova a modificare i termini di ricerca o azzera i filtri.</p>
+          <button type="button" class="button button-primary" id="btn-empty-reset">AZZERA TUTTI I FILTRI <span>↺</span></button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html" aria-label="Coaching Online Ciclismo home">
+      <div class="brand-logo-wrap">
+        <img class="brand-dragon-logo" src="image/logo-dragon-mark.png" alt="Logo Coaching Online Ciclismo" width="54" height="54">
+      </div>
+      <div class="brand-text">
+        <span class="brand-title" data-i18n="brand_title">COACHING ONLINE</span>
+        <span class="brand-sub" data-i18n="brand_sub">CICLISMO</span>
+      </div>
+    </a>
+    <p data-i18n="footer_slogan">ALLENATI CON METODO. PEDALA VERSO IL TUO OBIETTIVO.</p>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> COACHING ONLINE CICLISMO · DANIEL ROCCHI</span>
+      <span><a href="faq.html" style="color:#cbd0dc; text-decoration:none;">DOMANDE FREQUENTI (FAQ)</a></span>
+      <a href="index.html">TORNA ALLA HOME ↑</a>
+    </div>
+  </footer>
+
+  <!-- Course Detail Modal -->
+  <div class="modal-backdrop" id="course-detail-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="course-modal-title">
+    <div class="modal-dialog course-modal-dialog">
+      <button type="button" class="modal-close" id="course-modal-close" aria-label="Chiudi finestra">×</button>
+      <img id="course-modal-img" class="course-modal-img" src="" alt="">
+      <div class="modal-kicker" id="course-modal-kicker">STRADA · 12 SETTIMANE</div>
+      <h3 id="course-modal-title">Road to Nove Colli Full</h3>
+      <div class="course-modal-meta" id="course-modal-meta"></div>
+      <p class="course-modal-desc" id="course-modal-desc"></p>
+
+      <div class="course-modal-box" id="course-modal-box">
+        <h5>COSA COMPRENDE QUESTO PACCHETTO:</h5>
+        <ul id="course-modal-features"></ul>
+      </div>
+
+      <div class="course-modal-footer">
+        <div>
+          <span style="font-size: 9px; letter-spacing: 1.2px; color: #888; font-weight: 800; display: block;" data-i18n="cat_modal_price_label">QUOTA DI PARTECIPAZIONE</span>
+          <div id="course-modal-price" style="font-family: var(--font-head); font-size: 32px; color: var(--orange); font-weight: 800;"></div>
+        </div>
+        <a id="course-modal-cta" class="button button-primary" href="index.html#contatti">
+          RICHIEDI QUESTO PACCHETTO <span>↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Data store di fallback (30 corsi completi salvati localmente)
+    const FALLBACK_COURSES_DATA = [{"id":"BX-STR-01","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"BOX 12 SETTIMANE","level":"avanzato","levelLabel":"Intermedio / Avanzato","env":"indoor","envLabel":"⚡ Ibrido (Rulli + Strada)","event":"NOVE COLLI 200KM","title":"Nove Colli","subtitle":"Preparazione specifica per dominare i 200 km e 3.800m di dislivello con il Barbotto al picco della forma.","features":["Costruzione fondo Z2 ed estensione sweetspot Z4","Simulazione salite Barbotto, Ciola e Gorolo","2 Test FTP inclusi (Inizio + Metà preparazione)","Protocollo di scarico e tapering nelle ultime 2 settimane"],"priceList":240,"pricePromo":189,"isPromo":true,"priceUnit":"una tantum","featured":true,"image":"image/card-strada.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Nove Colli","subtitle":"Specific preparation to conquer the 200 km and 3,800m of elevation gain peaking for the famous Barbotto climb.","features":["Zone 2 aerobic base building and Z4 sweetspot extension","Race simulation for Barbotto, Ciola and Gorolo climbs","2 official FTP assessments included (Start + Mid-point)","Tapering and freshness protocol in final 2 weeks"]},"de":{"title":"Nove Colli","subtitle":"Spezifische Vorbereitung für 200 km und 3.800 Hm mit Top-Form am legendären Barbotto-Anstieg.","features":["GA1-Grundlagenausbau und Z4-Sweetspot-Verlängerung","Rennsimulation für Barbotto-, Ciola- und Gorolo-Anstiege","2 offizielle FTP-Tests inklusive (Start + Mitte)","Gezieltes Tapering in den letzten 2 Wochen"]},"fr":{"title":"Nove Colli","subtitle":"Préparation spécifique pour dominer les 200 km et 3 800 m de D+ avec un pic de forme sur le Barbotto.","features":["Développement foncier Z2 et extension sweetspot Z4","Simulation des cols du Barbotto, Ciola et Gorolo","2 tests FTP inclus (Début + Mi-parcours)","Protocole d’affûtage sur les 2 dernières semaines"]}}},{"id":"BX-STR-02","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"BOX 8 SETTIMANE","level":"intermedio","levelLabel":"Tutti i livelli","env":"indoor","envLabel":"⚡ Ibrido (Rulli + Strada)","event":"NOVE COLLI 130KM","title":"Sportfull","subtitle":"Campolongo, Pordoi, Sella, Gardena, Giau e Valparola: programma ad alta quota e grandi dislivelli.","features":["Richiamo potenza aerobica e soglia anaerobica","Gestione alimentazione e idratazione pre e durante gara","Tabelle compatte da 4-5 ore settimanali","Test FTP iniziale per calibrare le zone di gara"],"priceList":160,"pricePromo":129,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-strada.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Sportful Dolomiti Race","subtitle":"Intensive block engineered to maximize performance over 130 km for athletes with limited preparation weeks.","features":["Aerobic power maintenance and anaerobic threshold","Pre-race and on-bike race fueling strategy","Compact schedules of 4-5 weekly hours","Baseline FTP testing to dial in race pacing zones"]},"de":{"title":"Sportful Dolomiti Race","subtitle":"Intensives Aufbauprogramm zur Leistungsmaximierung über 130 km bei verkürzter Vorbereitungszeit.","features":["Aerobe Spitzenleistung und Schwellenausdauer","Ernährungs- und Hydrationsstrategie für den Wettkampf","Kompakte Trainingspläne mit 4-5 Wochenstunden","FTP-Starttest zur exakten Kalibrierung des Renntempos"]},"fr":{"title":"Sportful Dolomiti Race","subtitle":"Parcours intensif conçu pour maximiser le rendement sur 130 km pour les cyclistes ayant moins de temps.","features":["Rappel de PMA et endurance de seuil anaérobie","Gestion nutritionnelle avant et pendant l’épreuve","Planning optimisé de 4 à 5 heures par semaine","Test FTP initial pour calibrer les zones d’allure"]}}},{"id":"BX-STR-03","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"BOX 16 SETTIMANE","level":"avanzato","levelLabel":"Avanzato / Granfondista","env":"indoor","envLabel":"⚡ Ibrido (Rulli + Strada)","event":"MARATONA DOLOMITI","title":"Sölden ötztaler radmarathon","subtitle":"Kühtai, Brennero, Giovo, Rombo: programma ad alta quota e grandi dislivelli.","features":["Ottimizzazione rapporto peso/potenza (W/kg)","Lavori a bassa cadenza (SFR) per pendenze oltre il 12%","2 Test FTP ufficiali + simulazione lunghi alpini","Pacing strategico per non saltare sul Passo Giau"],"priceList":320,"pricePromo":249,"isPromo":true,"priceUnit":"una tantum","featured":true,"image":"image/card-strada.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Sölden Ötztaler Radmarathon","subtitle":"Campolongo, Pordoi, Sella, Gardena, Giau, and Valparola: high-altitude Alpine preparation with monumental climbing.","features":["Power-to-weight ratio optimization (W/kg)","Low-cadence torque intervals for gradients over 12%","2 official FTP tests + alpine endurance simulations","Strategic pacing blueprint to avoid bonking on Passo Giau"]},"de":{"title":"Sölden Ötztaler Radmarathon","subtitle":"Campolongo, Pordoi, Sella, Gardena, Giau und Valparola: Hochgebirgsprogramm für extreme Höhenmeter.","features":["Optimierung des Leistungsgewichts (W/kg)","Kraftausdauer mit niedriger Trittfrequenz bei >12% Steigung","2 offizielle FTP-Tests + alpine Rennsimulationen","Pacing-Strategie, um am Passo Giau nicht einzubrechen"]},"fr":{"title":"Sölden Ötztaler Radmarathon","subtitle":"Campolongo, Pordoi, Sella, Gardena, Giau et Valparola : programme de haute altitude et grands dénivelés.","features":["Optimisation du rapport poids/puissance (W/kg)","Travail de force sous-cadence pour pentes >12%","2 tests FTP officiels + simulation de grands cols alpins","Gestion de l’effort pour ne pas exploser dans le Passo Giau"]}}},{"id":"BX-STR-04","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"BOX 8 SETTIMANE","level":"intermedio","levelLabel":"Tutti i livelli","env":"indoor","envLabel":"⚡ Ibrido (Rulli + Strada)","event":"STRADE BIANCHE SIENA","title":"Granfondo Strade Bianche","subtitle":"Dalla terra di Siena a Piazza del Campo: strappi al 16% (Santa Caterina), forza esplosiva e sterrato compatto.","features":["Intervalli Z5/Z6 per superare i muri ripidi toscani","Rilanci veloci e tenuta di pedalata su ghiaia battuta","Test FTP e zone di frequenza cardiaca calibrate","Consigli tecnici su pressione gomme e assetto bici"],"priceList":160,"pricePromo":129,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-strada.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Granfondo Strade Bianche","subtitle":"From the dirt roads of Siena to Piazza del Campo: 16% steep walls (Santa Caterina), explosive torque and packed gravel.","features":["Z5/Z6 anaerobic intervals for steep Tuscan kickers","Rapid accelerations and cadence stability on hard gravel","Calibrated FTP and heart rate zones","Tire pressure and bike setup technical recommendations"]},"de":{"title":"Granfondo Strade Bianche","subtitle":"Vom toskanischen Schotter bis zum Ziel an der Piazza del Campo: 16%-Rampen, Antrittskraft und Pacing.","features":["Z5/Z6-Intervalle für steile toskanische Rampen","Schnelle Antritte und Trittruhe auf weißem Schotter","Exakt kalibrierte FTP- und Pulsbereiche","Luftdruck- und Setup-Tipps für Schotterpassagen"]},"fr":{"title":"Granfondo Strade Bianche","subtitle":"Des chemins blancs de Sienne à la Piazza del Campo : raidards à 16% (Santa Caterina), puissance explosive et gravel compact.","features":["Intervalles Z5/Z6 pour surmonter les murs toscans","Relances rapides et tenue de coup de pédale sur gravier","Test FTP et zones cardiaques calibrées","Conseils techniques sur la pression des pneus et le matériel"]}}},{"id":"BX-STR-05","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"BOX 8 SETTIMANE","level":"intermedio","levelLabel":"Intermedio / Scalatore","env":"indoor","envLabel":"⚡ Ibrido (Rulli + Salita)","event":"STELVIO & GRANDI PASSI","title":"Stelvio & Grandi Passi Climbing","subtitle":"Preparati a scalare i giganti delle Alpi (Stelvio, Gavia, Mortirolo) con continuità di spinta e zero crisi.","features":["Progressione tempo di salita da 45 a 120 minuti continui","Efficienza di pedalata tra 70 e 85 RPM su pendenze costanti","Strategia nutrizionale per salite oltre i 2000 metri","Test FTP e profilo W/kg prima e dopo"],"priceList":160,"pricePromo":119,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-strada.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Stelvio & Grandi Passi Climbing","subtitle":"Prepare to scale the legendary giants of the Alps (Stelvio, Gavia, Mortirolo) with continuous sustained power and no crisis.","features":["Progressive climb duration from 45 to 120 continuous minutes","Pedaling efficiency at 70-85 RPM on sustained gradients","Nutritional fueling protocol above 2,000 meters elevation","Pre- and post-program FTP and W/kg profiling"]},"de":{"title":"Stilfser Joch & Große Alpenpässe","subtitle":"Bezwinge die Monumente der Alpen (Stilfser Joch, Gavia, Mortirolo) mit stetiger Kraft und ohne Einbruch.","features":["Progression der Bergaufdauer von 45 auf 120 Minuten Dauerleistung","Treteffizienz bei 70–85 U/min an langen Pässen","Höhen-Ernährungsstrategie für Pässe über 2000m","FTP- und W/kg-Profilierung vor und nach dem Plan"]},"fr":{"title":"Stelvio & Grands Cols Escalade","subtitle":"Préparez-vous à hisser votre vélo sur les géants des Alpes (Stelvio, Gavia, Mortirolo) avec régularité et sans coup de pompe.","features":["Progression de l’effort continu en col de 45 à 120 minutes","Efficacité de pédalage entre 70 et 85 RPM en montée","Stratégie nutritionnelle pour cols au-dessus de 2000m","Bilan FTP et profil W/kg avant / après"]}}},{"id":"BX-STR-06","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"BOX 6 SETTIMANE","level":"avanzato","levelLabel":"Agonista / Master","env":"indoor","envLabel":"🏠 Rulli ERG + Strada","event":"GARE CIRCUITO / CRITERIUM","title":"Criterium & Circuito Explosive","subtitle":"Scatti fuorisella, partenze a tutta e rilanci ad ogni curva: eleva la tua capacità anaerobica Z6/Z7.","features":["Micro-intervalli 30/30, 40/20 e partenze da fermo","Recupero lattato rapido per resistere alle fughe","File allenamento esportabili per Smart Trainer","Test potenza su 5 secondi, 1 minuto e 5 minuti"],"priceList":120,"pricePromo":89,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-strada.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Criterium & Circuito Explosive","subtitle":"Out-of-the-saddle sprints, full-gas corner exits, and continuous attacks: elevate your anaerobic capacity to the max.","features":["30/30, 40/20 micro-intervals and standing starts","Rapid lactate clearance to survive and bridge breakaways","Directly exportable workout files for Smart Trainers","Power profiling across 5 seconds, 1 minute, and 5 minutes"]},"de":{"title":"Kriterium & Rundstreckenrennen Explosiv","subtitle":"Sprints im Wiegetritt, Vollgas aus Kurven und ständige Attacken: Steigere deine anaerobe Kapazität Z6/Z7.","features":["30/30- und 40/20-Mikrointervalle sowie Starts aus dem Stand","Schneller Laktatabbau für erfolgreiche Ausreißversuche","Exportierbare Einheiten für moderne Smart-Trainer","Leistungsprofil für 5 Sekunden, 1 Minute und 5 Minuten"]},"fr":{"title":"Critérium & Circuit Explosif","subtitle":"Relances en danseuse, départs à bloc et sorties de virage : développez votre filière anaérobie lactique Z6/Z7.","features":["Micro-intervalles 30/30, 40/20 et départs arrêtés","Capacité de recyclage du lactate pour suivre les échappées","Fichiers d’entraînement exportables sur Smart Trainer","Profil de puissance sur 5s, 1min et 5min"]}}},{"id":"BX-STR-07","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"BOX 8 SETTIMANE","level":"intermedio","levelLabel":"Cronoman / Triatleta","env":"indoor","envLabel":"🏠 Solo Rulli ERG Mode","event":"CRONOMETRO & TRIATHLON 70.3","title":"Cronometro & Triathlon Bike Split","subtitle":"Costanza chirurgica di watt in posizione aero: abbassa i minuti nella frazione ciclistica senza bruciare le gambe.","features":["Pacing millimetrico al watt in soglia anaerobica","Adattamento fisiologico alla posizione crono prolungata","Test di stima CdA e stabilità di spinta","Tabelle specifiche per frazione bici Medio o Olimpico"],"priceList":160,"pricePromo":129,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-strada.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Cronometro & Triathlon Bike Split","subtitle":"Surgical wattage consistency held in an aero tuck: shave minutes off your bike split without frying your running legs.","features":["Millimeter-accurate threshold pacing to the single watt","Physiological adaptation to prolonged aero bar posture","CdA aerodynamic stability and power consistency analysis","Targeted plans for Olympic, 70.3, or full Ironman bike legs"]},"de":{"title":"Zeitfahren & Triathlon Radsplit","subtitle":"Chirurgische Wattkonstanz in Aero-Position: Verbessere deine Rad-Split-Zeit, ohne die Laufbeine zu verbrennen.","features":["Wattgenaues Pacing an der anaeroben Schwelle","Physiologische Gewöhnung an die tiefe Zeitfahrposition","Aerodynamische Stabilitätsanalyse und gleichmäßiger Vortrieb","Spezifische Pläne für Kurz-, Mittel- und Langdistanz"]},"fr":{"title":"Contre-la-montre & Triathlon Vélo","subtitle":"Régularité chirurgicale des watts en position aéro : gagnez de précieuses minutes sur le vélo sans épuiser vos jambes pour la course à pied.","features":["Pacing millimétré au watt près au seuil anaérobie","Adaptation physiologique à la position aéro prolongée","Optimisation de la stabilité de pédalage et du profil CdA","Séances spécifiques pour format M, L ou Ironman 70.3"]}}},{"id":"BX-STR-08","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"BOX 1 SETTIMANA","level":"intermedio","levelLabel":"Tutti i livelli","env":"ibrido","envLabel":"🚴 Ciclismo","event":"RITIRO","title":"Vuelta a España","subtitle":"Ritiro in Spagna","features":["Costruzione fondo Z2 ed estensione sweetspot Z4","Ritmo in gruppo"],"priceList":90,"pricePromo":30,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-vuelta.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Vuelta a España","subtitle":"Training Camp in Spain: build endurance and race rhythm in sunny Iberian terrain.","features":["Zone 2 aerobic base building and Z4 sweetspot extension","Group riding pace, drafting dynamics and peloton rhythm"]},"de":{"title":"Vuelta a España","subtitle":"Trainingslager in Spanien: Grundlagenaufbau und Rennhärte unter iberischer Sonne.","features":["GA1-Grundlagenausbau und Z4-Sweetspot-Verlängerung","Gruppentempo, Peloton-Dynamik und Windschattenfahren"]},"fr":{"title":"Vuelta a España","subtitle":"Stage d’entraînement en Espagne : foncier et rythme de peloton sous le soleil ibérique.","features":["Développement foncier Z2 et extension sweetspot Z4","Rythme en peloton, dynamique d’aspiration et gestion de groupe"]}}},{"id":"BX-STR-09","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"BOX 1 SETTIMANA","level":"intermedio","levelLabel":"Tutti i livelli","env":"ibrido","envLabel":"🚴 Ciclismo","event":"ALTURA","title":"Settimana in altura","subtitle":"Preparazione in altura","features":["LT1","Adattamento altura"],"priceList":90,"pricePromo":30,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-altura.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Settimana in altura","subtitle":"Alpine high altitude preparation: stimulate aerobic capacity and boost LT1 threshold.","features":["LT1 aerobic threshold calibration and endurance capacity","Physiological altitude adaptation and hypoxia pacing protocol"]},"de":{"title":"Höhentrainingswoche","subtitle":"Alpine Höhenvorbereitung zur Optimierung der Sauerstoffaufnahme und der aeroben LT1-Schwelle.","features":["LT1 aerobe Schwellenkalibrierung und Grundlagenausdauer","Physiologische Höhenanpassung und Pacingkontrolle unter Hypoxie"]},"fr":{"title":"Semaine en altitude","subtitle":"Préparation et stage en haute altitude pour stimuler la capacité aérobie et le seuil LT1.","features":["Calibrage du seuil aérobie LT1 et capacité d’endurance","Adaptation physiologique à l’altitude et protocole de gestion en hypoxie"]}}},{"id":"BX-MTB-01","category":"mtb","categoryLabel":"MTB","format":"box","formatLabel":"BOX 16 SETTIMANE","level":"intermedio","levelLabel":"Esperto / Marathon","env":"indoor","envLabel":"⚡ Outdoor MTB + Rulli","event":"HERO SÜDTIROL DOLOMITES","title":"Sellaronda Hero Extreme Challenge","subtitle":"86 km e 4.500m di dislivello con Dantercepies e Ornella: la maratona fuoristrada più dura al mondo.","features":["Forza resistente per tratti con pendenze superiori al 25%","Capacità di spinta a cadenze basse (55-65 rpm)","Fondo lungo fuoristrada per resistere a 6-8 ore di sella","2 Test FTP + piano nutrizione specifico per i crampi"],"priceList":320,"pricePromo":249,"isPromo":true,"priceUnit":"una tantum","featured":true,"image":"image/card-mtb.png","discIcon":"🌲","discClass":"disc-mtb","discLabel":"MTB","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Sellaronda Hero Extreme Challenge","subtitle":"86 km and 4,500m of elevation with Dantercepies and Ornella: the toughest off-road mountain bike marathon in the world.","features":["Sustained muscular torque for gradients steeper than 25%","Low cadence climbing stamina (55-65 rpm)","Off-road endurance volume for 6-8 hours in the saddle","2 FTP tests + race nutrition protocol tailored against cramping"]},"de":{"title":"Sellaronda Hero Extreme Challenge","subtitle":"86 km und 4.500 Hm über Dantercepies und Ornella: Der härteste MTB-Marathon der Welt.","features":["Kraftausdauer für extreme Rampen über 25% Steigung","Leistungsabgabe bei niedriger Trittfrequenz (55–65 U/min)","Gelände-Grundlage für 6–8 Stunden Renndauer","2 FTP-Tests + Ernährungsplan zur Krampfprävention"]},"fr":{"title":"Sellaronda Hero Défi Extrême","subtitle":"86 km et 4 500 m de D+ avec Dantercepies et Ornella : le marathon VTT le plus exigeant au monde.","features":["Force résistante pour rampes à plus de 25%","Capacité d’appui à basse cadence (55-65 RPM)","Endurance tout-terrain pour tenir 6 à 8h de selle","2 tests FTP + stratégie nutritionnelle anti-crampes"]}}},{"id":"BX-MTB-02","category":"mtb","categoryLabel":"MTB","format":"box","formatLabel":"BOX 12 SETTIMANE","level":"avanzato","levelLabel":"Intermedio / Avanzato","env":"indoor","envLabel":"⚡ Ibrido (Rulli + MTB)","event":"DOLOMITI SUPERBIKE","title":"Dolomiti Superbike / XCM Classic","subtitle":"Villabassa e le Dolomiti di Sesto: ritmo regolare su 4-5 ore di gara e discese veloci sotto affaticamento.","features":["Gestione ritmo su lunghe salite sterrate","Prevenzione affaticamento parte superiore del corpo","1 Test FTP ufficiale + calibrazione zone watt/cardio","Simulazioni di gara nel weekend"],"priceList":240,"pricePromo":189,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-mtb.png","discIcon":"🌲","discClass":"disc-mtb","discLabel":"MTB","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Dolomiti Superbike / XCM Classic","subtitle":"Niederdorf and the Sexten Dolomites: steady pacing over 4-5 hours of racing and rapid descents under physical fatigue.","features":["Pacing management on long gravel and mountain fire roads","Upper body fatigue prevention and core stabilization","1 official FTP test + power/heart rate zone calibration","Weekend race simulation rides"]},"de":{"title":"Dolomiti Superbike / XCM Classic","subtitle":"Niederdorf und die Dolomiten: Gleichmäßiges Renntempo über 4-5 Stunden und sichere Abfahrten unter Ermüdung.","features":["Pacing-Steuerung auf langen Schotterauffahrten","Prävention von Oberkörper- und Nackenermüdung","1 offizieller FTP-Test + Leistungszonenkalibrierung","Wettkampfsimulationen am Wochenende"]},"fr":{"title":"Dolomiti Superbike / XCM Classic","subtitle":"Villabassa et les Dolomites de Sesto : allure régulière sur 4 à 5h de course et descentes rapides avec la fatigue.","features":["Gestion de l’allure sur longues pistes en gravier","Prévention de la fatigue du haut du corps","1 test FTP officiel + calibration watts/cardio","Sorties de simulation de course le week-end"]}}},{"id":"BX-MTB-03","category":"mtb","categoryLabel":"MTB","format":"box","formatLabel":"BOX 8 SETTIMANE","level":"avanzato","levelLabel":"Agonista XCO","env":"indoor","envLabel":"⚡ Ibrido (Rulli + MTB)","event":"XCO CROSS-COUNTRY","title":"XCO Cross-Country Sprint & Agility","subtitle":"Per chi compete nei circuiti cross-country olimpici da 90 minuti: reattività, cuore alto e rilanci continui.","features":["Intervalli VO2max e soglia anaerobica fuorisella","Agilità e cambi di ritmo su ostacoli naturali","Esercizi di forza esplosiva complementare","Test FTP e curva potenza su 1 e 3 minuti"],"priceList":160,"pricePromo":129,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-mtb.png","discIcon":"🌲","discClass":"disc-mtb","discLabel":"MTB","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"XCO Cross-Country Sprint & Agility","subtitle":"For riders competing in 90-minute Olympic cross-country circuits: reactivity, high heart rates, and repeated punchy attacks.","features":["VO2max intervals and standing attacks","Agility and cadence surges over natural trail obstacles","Complementary explosive strength workouts","FTP test and 1-minute / 3-minute power curve benchmarking"]},"de":{"title":"XCO Cross-Country Sprint & Agilität","subtitle":"Für 90-minütige olympische Cross-Country-Rennen: Reaktionsschnelligkeit, Höchstpuls und ständige Rhythmuswechsel.","features":["VO2max-Intervalle und Antritte im Wiegetritt","Agilität und explosive Beschleunigung über Trailhindernisse","Ergänzende Maximalkraftübungen","FTP-Test sowie Leistungskurve für 1 und 3 Minuten"]},"fr":{"title":"XCO Cross-Country Sprint & Agilité","subtitle":"Pour les coureurs de cross-country olympique (format 90 min) : réactivité, pulsations hautes et relances permanentes.","features":["Intervalles VO2max et seuil anaérobie en danseuse","Agilité et franchissement d’obstacles naturels","Renforcement explosif complémentaire","Test FTP et courbe de puissance sur 1 et 3 minutes"]}}},{"id":"BX-MTB-04","category":"mtb","categoryLabel":"MTB","format":"box","formatLabel":"BOX 16 SETTIMANE","level":"avanzato","levelLabel":"Elite / Esperto","env":"indoor","envLabel":"🏔️ Outdoor MTB + Rulli","event":"APPENNINICA / CAPE EPIC","title":"Stage Race MTB (Gare a Tappe)","subtitle":"Preparati ad affrontare 5-7 giorni consecutivi di gara fuoristrada massimizzando il recupero tra una tappa e l’altra.","features":["Back-to-back training nel weekend per simulare le tappe","Ottimizzazione substrato lipidico ed efficienza energetica","Gestione infiammazione muscolare e recupero notturno","Monitoraggio HRV e variabilità cardiaca"],"priceList":340,"pricePromo":269,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-mtb.png","discIcon":"🌲","discClass":"disc-mtb","discLabel":"MTB","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Stage Race MTB (Gare a Tappe)","subtitle":"Prepare to conquer 5 to 7 consecutive days of grueling off-road stage racing while maximizing recovery between stages.","features":["Back-to-back weekend training to simulate multi-day fatigue","Lipid metabolism optimization and sustained fueling efficiency","Muscular inflammation management and overnight recovery","Daily HRV and heart rate variability tracking"]},"de":{"title":"MTB-Etappenrennen (Stage Race)","subtitle":"Meistere 5-7 aufeinanderfolgende Etappen im Gelände bei optimaler Regeneration zwischen den Renntagen.","features":["Back-to-back Training am Wochenende zur Rennsimulation","Fettstoffwechsel-Optimierung und kontinuierliche Energieversorgung","Entzündungsmanagement und Regeneration über Nacht","HRV- und Herzfrequenzvariabilitäts-Monitoring"]},"fr":{"title":"Course VTT par Étapes (Stage Race)","subtitle":"Préparez-vous à affronter 5 à 7 jours consécutifs d’épreuves VTT en optimisant votre récupération entre chaque étape.","features":["Séances consécutives le week-end pour simuler les étapes","Efficience énergétique et métabolisme lipidique","Gestion de l’inflammation musculaire et sommeil","Suivi de la VFC (variabilité de fréquence cardiaque)"]}}},{"id":"BX-MTB-05","category":"mtb","categoryLabel":"MTB","format":"box","formatLabel":"BOX 8 SETTIMANE","level":"principiante","levelLabel":"Principiante","env":"indoor","envLabel":"🌲 Outdoor MTB o Rulli","event":"PRIMA GRANFONDO MTB","title":"MTB First Granfondo / Principiante","subtitle":"Il percorso ideale per completare con successo la tua prima gara o granfondo fuoristrada da 35-45 km.","features":["Costruzione graduale della resistenza aerobica","Consigli pratici su scelta dei rapporti e cadenza","Gestione dello sforzo per non arrivare stremati","Supporto iniziale del coach via chat"],"priceList":140,"pricePromo":99,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-mtb.png","discIcon":"🌲","discClass":"disc-mtb","discLabel":"MTB","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"MTB First Granfondo / Principiante","subtitle":"The ideal progression to successfully complete your first off-road race or 35-45 km MTB granfondo without hitting the wall.","features":["Gradual aerobic endurance base building","Practical guidance on gear selection and climbing cadence","Effort pacing to finish strong with energy to spare","Direct initial email onboarding with coach"]},"de":{"title":"MTB Erste Granfondo / Einsteiger","subtitle":"Das ideale Programm für deine erste MTB-Granfondo oder dein erstes 35-45 km Geländerennen ohne Einbruch.","features":["Schrittweiser Aufbau der aeroben Grundausdauer","Praxistipps zu Gangwahl und Trittfrequenz am Berg","Kraftsparende Renneinteilung für den Zielsprint","Einstiegs-Betreuung durch den Coach"]},"fr":{"title":"VTT Première Granfondo / Débutant","subtitle":"Le programme idéal pour réussir votre premier marathon ou rando-sportive VTT de 35 à 45 km.","features":["Construction progressive de l’endurance aérobie","Conseils pratiques sur le choix des braquets et la cadence","Gestion intelligente de l’effort pour finir avec le sourire","Accompagnement initial du coach par e-mail"]}}},{"id":"BX-GRV-01","category":"gravel","categoryLabel":"GRAVEL","format":"box","formatLabel":"BOX 12 SETTIMANE","level":"avanzato","levelLabel":"Intermedio / Avanzato","env":"indoor","envLabel":"⚡ Ibrido (Rulli + Gravel)","event":"TRAKA / MONSTERRANDO","title":"Gravel Race Challenge (100–200km)","subtitle":"Velocità, polvere e costanza: programma per gareggiare ad alto ritmo su piste sterrate veloci per ore.","features":["Estensione sweetspot Z3/Z4 su fondi sconnessi","Capacità di mantenere watt costanti col vento contrario","1 Test FTP con impostazione zone di potenza gravel","Tabelle infrasettimanali rulli + lungo domenicale"],"priceList":240,"pricePromo":189,"isPromo":true,"priceUnit":"una tantum","featured":true,"image":"image/card-gravel.png","discIcon":"🌾","discClass":"disc-gravel","discLabel":"GRAVEL","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Gravel Race Challenge (100–200km)","subtitle":"Speed, dust, and continuous pace: race program engineered for fast-rolling gravel tracks held at high tempo for hours.","features":["Sweetspot Z3/Z4 endurance across rugged, bumpy surfaces","Sustained wattage into headwinds and open gravel plains","1 FTP assessment with gravel-specific power zones","Mid-week trainer workouts + long weekend dirt missions"]},"de":{"title":"Gravel Race Challenge (100–200km)","subtitle":"Geschwindigkeit, Staub und Ausdauer: Programm für schnelle Schotterrennen und stundenlanges hohes Tempo.","features":["Sweetspot-Härte Z3/Z4 auf unebenen Pisten","Konstante Wattabgabe bei Gegenwind und Schotterwellen","1 FTP-Test mit gravelspezifischen Leistungsbereichen","Unter der Woche Rolle + lange Schotterausfahrten am Wochenende"]},"fr":{"title":"Défi Gravel Race (100–200km)","subtitle":"Vitesse, poussière et constance : programme pour courir à allure soutenue sur pistes en gravier roulantes pendant des heures.","features":["Maintien du sweetspot Z3/Z4 sur revêtements irréguliers","Capacité à maintenir des watts constants face au vent","1 test FTP avec étalonnage des zones gravel","Séances courtes en semaine sur home-trainer + sortie longue le dimanche"]}}},{"id":"BX-GRV-02","category":"gravel","categoryLabel":"GRAVEL","format":"box","formatLabel":"BOX 8 SETTIMANE","level":"intermedio","levelLabel":"Tutti i livelli","env":"outdoor","envLabel":"🌾 Outdoor Gravel o BDC","event":"L’EROICA GAIOLE IN CHIANTI","title":"L’Eroica & Vintage Epic Ride","subtitle":"Strade bianche, colline toscane e biciclette storiche: fondo solido per godersi la pedalata dall’alba al tramonto.","features":["Endurance Z2 a bassa intensità ma lunghissima durata","Pedalata fluida per preservare le ginocchia su rapporti duri","Consigli tecnici su ergonomia e prevenzione dolori","Tabella sostenibile per atleti amatori"],"priceList":150,"pricePromo":119,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-gravel.png","discIcon":"🌾","discClass":"disc-gravel","discLabel":"GRAVEL","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"L’Eroica & Vintage Epic Ride","subtitle":"Tuscan gravel roads, rolling hills, and vintage steel bikes: solid endurance to enjoy riding from sunrise to sunset.","features":["Low-intensity Z2 endurance built for ultra-long hours","Smooth pedaling technique to protect knees on heavy vintage gearing","Ergonomic tips and neck/back discomfort prevention","Sustainable training schedule for passionate amateur cyclists"]},"de":{"title":"L’Eroica & Vintage Epic Ride","subtitle":"Weiße Straßen, toskanische Hügel und historische Rennräder: Solide Grundlage vom Sonnenaufgang bis zur Dämmerung.","features":["GA1-Endurance für ganztägige Fahrten im Sattel","Knieschonender runder Tritt bei schweren Vintage-Übersetzungen","Ergonomische Ratschläge gegen Nacken- und Sitzbeschwerden","Ausgewogener Trainingsplan für Genießer"]},"fr":{"title":"L’Eroica & Épopée Vintage","subtitle":"Chemins blancs, collines toscanes et vélos vintage : une endurance solide pour savourer la route du lever au coucher du soleil.","features":["Endurance fondamentale Z2 longue durée","Pédalage fluide pour préserver les articulations sur braquets durs","Conseils ergonomiques et prévention des douleurs","Planning équilibré et durable pour cyclotouristes"]}}},{"id":"BX-GRV-03","category":"gravel","categoryLabel":"GRAVEL","format":"box","formatLabel":"BOX 12 SETTIMANE","level":"intermedio","levelLabel":"Avventuriero / Bikepacker","env":"outdoor","envLabel":"🎒 Outdoor Gravel con carico","event":"TUSCANY TRAIL & ADVENTURE","title":"Bikepacking & Tuscany Trail","subtitle":"Affronta 500 km in autosufficienza: impara a gestire lo sforzo con borse e bici pesante per più giorni.","features":["Resistenza muscolare su salite continue con 15kg di carico","Metabolismo lipidico e gestione alimentare no-stop","Workout di potenziamento core e spalle per il manubrio","Strategia di micro-recupero e soste intelligenti"],"priceList":220,"pricePromo":179,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-gravel.png","discIcon":"🌾","discClass":"disc-gravel","discLabel":"GRAVEL","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Bikepacking & Tuscany Trail","subtitle":"Tackle 500 km unsupported: master pacing and effort management with a loaded 15kg bike across multi-day gravel adventures.","features":["Muscular climbing resilience carrying full bikepacking gear","Lipid metabolism efficiency and all-day nutrition tactics","Targeted core and shoulder routines for handlebar stability","Smart sleep and micro-recovery strategies"]},"de":{"title":"Bikepacking & Tuscany Trail","subtitle":"Meistere 500 km im Selbstversorgermodus: Lerne deine Kräfte mit schwerem Gepäck über Tage hinweg einzuteilen.","features":["Kraftausdauer am Berg mit 15kg Bikepacking-Ausrüstung","Fettstoffwechsel-Effizienz und Dauernahrungs-Strategie","Stabilität für Rumpf und Schultern bei langen Schotterstrecken","Mikro-Erholungs- und Pausenmanagement"]},"fr":{"title":"Bikepacking & Tuscany Trail","subtitle":"Relevez le défi de 500 km en autosuffisance : apprenez à gérer l’effort avec un vélo chargé sur plusieurs jours.","features":["Résistance musculaire en côte avec 15 kg de bagages","Métabolisme lipidique et alimentation continue","Renforcement du gainage et des épaules pour le guidon","Stratégie de micro-récupération et gestion des arrêts"]}}},{"id":"BX-GRV-04","category":"gravel","categoryLabel":"GRAVEL","format":"box","formatLabel":"BOX 16 SETTIMANE","level":"intermedio","levelLabel":"Ultracyclist / Esperto","env":"indoor","envLabel":"⚡ Outdoor + Rulli","event":"ULTRACYCLING 24H & >300KM","title":"Ultracycling 24h & Unsupported","subtitle":"Per sfide estreme non-stop oltre i 300 km: impara a pedalare nella notte e gestire la privazione del sonno.","features":["Costruzione di una base aerobica monumentale","Sessioni simulate con guida notturna e stanchezza","Prevenzione neuropatie a mani, piedi e sella","Protocollo completo alimentazione a basso indice glicemico"],"priceList":320,"pricePromo":259,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-gravel.png","discIcon":"🌾","discClass":"disc-gravel","discLabel":"GRAVEL","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Ultracycling 24h & Unsupported","subtitle":"For extreme non-stop challenges beyond 300 km: learn night riding pacing and manage cognitive sleep deprivation.","features":["Monumental aerobic base construction","Simulated fatigue and nighttime riding protocol","Neuropathy prevention for hands, feet, and saddle sores","Comprehensive low-glycemic fueling strategy"]},"de":{"title":"Ultracycling 24h & Unsupported","subtitle":"Für Non-Stop-Extremfahrten über 300 km: Lerne Pacing in der Nacht und den Umgang mit Schlafmangel.","features":["Aufbau einer gigantischen aeroben Basis","Simulationseinheiten bei Dämmerung und Vorbelastung","Prävention von Nervenschäden an Händen, Füßen und Sitzknochen","Niedrigglykämisches Langstrecken-Ernährungskonzept"]},"fr":{"title":"Ultracyclisme 24h & Sans Assistance","subtitle":"Pour les défis extrêmes non-stop de plus de 300 km : apprenez à rouler de nuit et à gérer le manque de sommeil.","features":["Construction d’une endurance aérobie monumentale","Séances simulées de nuit sous fatigue","Prévention des engourdissements des mains et des pieds","Protocole nutritionnel complet à faible index glycémique"]}}},{"id":"BX-SPE-01","category":"indoor","categoryLabel":"RULLI INDOOR","format":"box","formatLabel":"BOX 6 SETTIMANE","level":"intermedio","levelLabel":"Tutti i livelli","env":"indoor","envLabel":"🏠 Solo Rulli Smart ERG","event":"AUMENTO POTENZA SOGLIA","title":"FTP Booster 6 Settimane (Rulli)","subtitle":"Il programma intensivo per guadagnare fino a +20 Watt alla soglia allenandoti solo 50-60 minuti a seduta.","features":["3 sessioni a settimana in formato file Zwift/Rouvy","Lavori specifici Over-Under 95-105% FTP","Test FTP ufficiale alla partenza e test al termine","Massima efficienza per chi ha poco tempo la sera"],"priceList":120,"pricePromo":89,"isPromo":true,"priceUnit":"una tantum","featured":true,"image":"image/card-ftp.png","discIcon":"⚡","discClass":"disc-indoor","discLabel":"RULLI INDOOR","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"FTP Booster 6 Settimane (Rulli)","subtitle":"The intensive smart trainer block to gain up to +20 Watts at threshold training just 50-60 minutes per session.","features":["3 weekly sessions exportable for Zwift/Rouvy in ERG mode","Over-Under intervals at 95-105% FTP for lactate tolerance","Official FTP test at start and graduation check test","Maximum ROI for time-crunched evening riders"]},"de":{"title":"6-Wochen Rollen FTP Booster","subtitle":"Das kompakte Rollenprogramm für bis zu +20 Watt Schwellenleistung bei nur 50-60 Minuten pro Einheit.","features":["3 Einheiten pro Woche im automatischen ERG-Modus für Zwift/Rouvy","Gezielte Over-Under-Intervalle bei 95–105% FTP","Offizieller FTP-Test zu Beginn und Abschluss-Leistungsprüfung","Höchste Zeiteffizienz für Berufstätige am Abend"]},"fr":{"title":"Booster FTP 6 Semaines (Home-Trainer)","subtitle":"Le programme intensif pour gagner jusqu’à +20 Watts au seuil en vous entraînant seulement 50-60 minutes par séance.","features":["3 séances par semaine au format ERG pour Zwift/Rouvy","Séances Over-Under spécifiques à 95-105% de la FTP","Test FTP officiel initial et test de validation final","Efficacité maximale pour cyclistes pressés en soirée"]}}},{"id":"BX-SPE-02","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"BOX 8 SETTIMANE","level":"intermedio","levelLabel":"Tutti i livelli","env":"indoor","envLabel":"⚡ Ibrido (Rulli + Salita)","event":"SALITA & PESO FORMA","title":"Salita & W/Kg Transformation","subtitle":"Riduci i tempi sulle tue salite di riferimento migliorando la spinta in salita e la composizione corporea.","features":["Ripetute specifiche a 60-70 RPM per forza resistente","Intervalli Sweetspot al 90% della soglia","Consigli sul consumo calorico orario in salita","Confronto dati pre e post programma"],"priceList":160,"pricePromo":129,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-strada.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Salita & W/Kg Transformation","subtitle":"Drop minutes off your benchmark hill climbs by boosting uphill sustained power and optimizing body composition.","features":["60-70 RPM climbing torque repeats for muscular stamina","Sweetspot intervals at 90% of threshold power","Targeted advice on hourly caloric expenditure on climbs","Pre- and post-program power curve comparison"]},"de":{"title":"Bergleistung & W/kg Transformation","subtitle":"Verbessere deine Zeiten an deinen Hausbergen durch höhere W/kg und optimierte Körperkomposition.","features":["Bergauf-Kraftausdauer bei 60–70 U/min","Sweetspot-Intervalle bei 90% der Schwellenleistung","Tipps zum stündlichen Kalorienverbrauch an langen Pässen","Vorher-Nachher-Leistungsvergleich"]},"fr":{"title":"Montée & Transformation W/Kg","subtitle":"Améliorez vos chronos sur vos montées de référence en augmentant votre puissance en col et votre composition corporelle.","features":["Répétitions en côte à 60-70 RPM pour la force résistante","Intervalles Sweetspot à 90% du seuil","Conseils sur la dépense calorique horaire en montée","Comparaison des courbes de puissance avant et après"]}}},{"id":"BX-SPE-03","category":"indoor","categoryLabel":"RULLI INDOOR","format":"box","formatLabel":"BOX 6 SETTIMANE","level":"intermedio","levelLabel":"Tutti i livelli","env":"indoor","envLabel":"🏠 Indoor o Outdoor","event":"RITORNO ALLA FORMA","title":"Return to Peak (Post-Stop / Ripresa)","subtitle":"Riparti dopo un periodo di pausa o stop invernale senza rischiare sovraccarichi tendinei o infiammazioni.","features":["Carico progressivo e graduale senza strappi violenti","Risveglio muscolare e ripristino dell’agilità di pedalata","Test di ricondizionamento aerobico","Assistenza del coach per calibrare il ritmo"],"priceList":110,"pricePromo":79,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-strada.png","discIcon":"⚡","discClass":"disc-indoor","discLabel":"RULLI INDOOR","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Return to Peak (Post-Stop / Ripresa)","subtitle":"Restart smoothly after a break or winter shutdown without risking tendonitis, joint strain, or early burnout.","features":["Progressive load ramp with zero violent spikes","Muscle reactivation and cadence fluidity recovery","Aerobic reconditioning baseline assessment","Coach guidance to dial in comfortable starting zones"]},"de":{"title":"Return to Peak (Wiedereinstieg nach Pause)","subtitle":"Starte nach Saisonpause oder Winterpause durch, ohne Sehnenüberlastung oder Entzündungen zu riskieren.","features":["Stufenweiser Belastungsaufbau ohne extreme Intensitätsspitzen","Muskuläre Reaktivierung und Wiedergewinnung der Tretflüssigkeit","Aerobe Wiederaufbau-Diagnostik","Trainer-Support zur schonenden Leistungssteigerung"]},"fr":{"title":"Retour au Pic (Reprise Post-Coupure)","subtitle":"Reprenez le vélo après une coupure ou une pause hivernale sans risquer de tendinite ou de surmenage.","features":["Charge progressive et graduée sans chocs violents","Réveil musculaire et restauration de la fluidité de pédalage","Test de réévaluation aérobie","Accompagnement du coach pour calibrer le rythme"]}}},{"id":"SUB-CYC-PRO","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"RICORRENTE","level":"intermedio","levelLabel":"Granfondista / Master","env":"indoor","envLabel":"⚡ Ibrido (Rulli + Strada/MTB)","event":"PERCORSO CONTINUO 360°","title":"Cycling Coaching Pro (Core Offer)","subtitle":"La nostra formula di punta: programmazione settimanale personalizzata, monitoraggio carichi e direzione chiara.","features":["Tabella personalizzata settimanale caricata su TrainingPeaks/Garmin","Sedute bilanciate tra rulli indoor e uscite outdoor","Analisi periodica dei file di potenza/cardio e verifica progressi","Rimodulazione del piano in caso di imprevisti o maltempo"],"priceList":59.9,"pricePromo":59.9,"isPromo":false,"priceUnit":"/ mese","featured":true,"image":"image/card-strada.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Cycling Coaching Pro (Core Offer)","subtitle":"Our flagship subscription: personalized weekly training plans, workload tracking, and clear athletic direction.","features":["Custom weekly plan delivered directly to TrainingPeaks/Garmin","Balanced split between indoor smart trainer and outdoor weekend rides","Ongoing power/heart rate telemetry analysis and progress reviews","Flexible workout rescheduling for weather or work changes"]},"de":{"title":"Cycling Coaching Pro (Kernangebot)","subtitle":"Unser Bestseller-Abo: Individuelle Wochenplanung, Belastungssteuerung und klare Saison-Ziele.","features":["Maßgeschneiderter Wochenplan in TrainingPeaks/Garmin","Ausgewogene Aufteilung zwischen Rolle unter der Woche und Ausfahrten am Wochenende","Regelmäßige Leistungsdaten- und Ermüdungsanalyse","Flexible Plananpassung bei schlechtem Wetter oder Termindruck"]},"fr":{"title":"Coaching Cyclisme Pro (Offre Principale)","subtitle":"Notre formule phare : planification hebdomadaire sur-mesure, suivi de charge et cap clair vers vos objectifs.","features":["Plan hebdomadaire personnalisé sur TrainingPeaks / Garmin","Équilibre parfait entre home-trainer en semaine et sorties extérieures le week-end","Analyse continue des courbes de puissance et progression","Réajustement du plan en cas d’imprévu ou de météo capricieuse"]}}},{"id":"SUB-CYC-ELITE","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"RICORRENTE VIP","level":"avanzato","levelLabel":"Agonista / Elite","env":"ibrido","envLabel":"⚡ 1:1 Illimitato","event":"ALTA PERFORMANCE VIP","title":"Elite 1:1 VIP Coaching","subtitle":"Il massimo del supporto professionale: contatto prioritario via email illimitato, feedback continuo e adattamenti quotidiani.","features":["Programmazione dinamica e flessibile giorno per giorno","Contatto diretto quotidiano con Daniel Rocchi via email","Analisi approfondita telemetria (W/kg, VAM, TSS, Fatica cronica)","Consulenza biomeccanica video e test FTP illimitati"],"priceList":99.9,"pricePromo":99.9,"isPromo":false,"priceUnit":"/ mese","featured":false,"image":"image/card-biomeccanica.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Elite 1:1 VIP Coaching","subtitle":"The pinnacle of personalized cycling guidance: priority daily email contact, ongoing feedback, and day-to-day adaptations.","features":["Day-to-day dynamic workout fine-tuning","Direct priority daily email communication with Daniel Rocchi","In-depth power telemetry review (W/kg, VAM, TSS, chronic fatigue)","Video biomechanical bike fit check & unlimited FTP assessments"]},"de":{"title":"Elite 1:1 VIP Coaching","subtitle":"Das Maximum an professioneller Betreuung: Prioritärer täglicher E-Mail-Austausch und tagesaktuelle Anpassungen.","features":["Dynamische Trainingssteuerung von Tag zu Tag","Direkter vorrangiger Kontakt mit Daniel Rocchi per E-Mail","Tiefenanalyse aller Leistungsdaten (W/kg, VAM, TSS, chronische Form)","Video-Bikefitting-Analyse und unbegrenzte FTP-Leistungsdiagnostik"]},"fr":{"title":"Coaching VIP Élite 1:1","subtitle":"L’excellence de l’accompagnement : contact prioritaire quotidien par e-mail, retours continus et ajustements au jour le jour.","features":["Programmation dynamique et adaptable au jour le jour","Contact direct quotidien avec Daniel Rocchi par e-mail","Analyse poussée de la télémétrie (W/kg, VAM, TSS, fatigue chronique)","Bilan postural vidéo et tests FTP illimités"]}}},{"id":"SUB-FTP-1","category":"strada","categoryLabel":"STRADA","format":"box","formatLabel":"RICORRENTE","level":"intermedio","levelLabel":"Autogestito","env":"ibrido","envLabel":"📊 Test & Analisi","event":"MONITORAGGIO POTENZA","title":"Test FTP","subtitle":"Per chi vuole pedalare in autonomia ma avere la certezza scientifica delle proprie zone di potenza calibrate.","features":["Protocollo ufficiale per il test FTP indoor o all’aperto","Calibrazione precisa delle 7 zone di allenamento Z1-Z7","Analisi della curva di potenza e stima del VO2max","Check mensile e consigli di progressione via email"],"priceList":29.9,"pricePromo":5,"isPromo":true,"priceUnit":"una tantum","featured":false,"image":"image/card-ftp.png","discIcon":"🚴","discClass":"disc-strada","discLabel":"STRADA","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Test FTP & Power Monitoring","subtitle":"For riders who prefer self-guided riding but demand scientifically calibrated, accurate power zones.","features":["Official guided protocol for indoor smart trainer or outdoor road testing","Precise calibration of all 7 Coggan training zones (Z1-Z7)","Power duration curve analysis and VO2max estimation","Monthly progress review and progression guidance via email"]},"de":{"title":"FTP-Test & Leistungszonen","subtitle":"Für Radsportler, die selbstständig trainieren, aber auf exakte, wissenschaftliche Wattbereiche setzen.","features":["Offizielles Testprotokoll für Rolle oder Freiluftermittlung","Exakte Kalibrierung der 7 Trainingszonen Z1–Z7","Leistungskurven-Analyse und VO2max-Schätzung","Monatliches Feedback und Empfehlungen per E-Mail"]},"fr":{"title":"Test FTP & Zones de Puissance","subtitle":"Pour les cyclistes qui s’entraînent en autonomie mais exigent des zones de puissance rigoureusement calibrées.","features":["Protocole officiel pour test FTP sur home-trainer ou sur route","Calibration précise des 7 zones d’entraînement Z1 à Z7","Analyse de la courbe de puissance et estimation de VO2max","Bilan mensuel et conseils de progression par e-mail"]}}},{"id":"SUB-STR-CORE","category":"functional","categoryLabel":"FUNCTIONAL","format":"box","formatLabel":"RICORRENTE","level":"intermedio","levelLabel":"Tutti i ciclisti","env":"ibrido","envLabel":"🏋️ Palestra / Home Gym","event":"FORZA & STABILITÀ SELLA","title":"Strength & Core Conditioning","subtitle":"Costruisci un telaio solido: due schede di forza e stabilità specifiche per eliminare il mal di schiena in sella.","features":["Schede di Functional Training da fare a casa o in palestra (30 min)","Video-tutorial per ogni esercizio (kettlebell, plank, squat bulgaro)","Focus su catena posteriore, stabilità bacino e anti-rotazione","Integrazione perfetta senza imballare le gambe per la bici"],"priceList":19.9,"pricePromo":19.9,"isPromo":false,"priceUnit":"/ mese","featured":false,"image":"image/card-functional.png","discIcon":"🏋️","discClass":"disc-functional","discLabel":"FUNCTIONAL","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Strength & Core Conditioning","subtitle":"Build a rock-solid chassis: two gym/home routines specifically designed to banish lower back saddle pain.","features":["30-minute functional routines for home or gym execution","HD video tutorials for each exercise (kettlebell, plank, Bulgarian split squat)","Focus on posterior chain, hip stability, and anti-rotational core","Seamless integration without heavy, dead legs for the bike"]},"de":{"title":"Kraft & Core Training für Radsportler","subtitle":"Baue ein stabiles Fundament: Zwei spezifische Kraft- und Core-Pläne gegen Rückenschmerzen im Sattel.","features":["30-minütige Functional-Pläne für zu Hause oder im Studio","Video-Tutorials für jede Übung (Kettlebell, Plank, Split Squat)","Fokus auf hintere Kette, Beckenstabilität und Rumpfkraft","Keine schweren Beine für das anschließende Radtraining"]},"fr":{"title":"Renforcement & Gainage Cycliste","subtitle":"Bâtissez un châssis indestructible : deux séances de renforcement pour éliminer définitivement le mal de dos en selle.","features":["Séances de renforcement de 30 min à domicile ou en salle","Tutoriels vidéo pour chaque exercice (kettlebell, gainage, squat bulgare)","Accent sur la chaîne postérieure et la stabilité du bassin","Intégration fluide sans alourdir les jambes pour le vélo"]}}},{"id":"SUB-IND-SMART","category":"indoor","categoryLabel":"RULLI INDOOR","format":"box","formatLabel":"RICORRENTE","level":"intermedio","levelLabel":"Time-Crunched","env":"indoor","envLabel":"🏠 Solo Rulli Smart","event":"SPECIALISTA INDOOR","title":"Indoor Smart Trainer Specialist","subtitle":"Pensato per chi pedala al 100% sui rulli in casa (Zwift, Rouvy, Bkool): massima resa in soli 45-60 minuti.","features":["3-4 sessioni a settimana in formato file automatico ERG","Intervalli calibrati al watt per zero sprechi di tempo","Test FTP di avvio e progressione mensile","Meno tempo sui pedali, più watt erogati"],"priceList":39.9,"pricePromo":39.9,"isPromo":false,"priceUnit":"/ mese","featured":false,"image":"image/card-indoor.png","discIcon":"⚡","discClass":"disc-indoor","discLabel":"RULLI INDOOR","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Indoor Smart Trainer Specialist","subtitle":"Designed for cyclists riding 100% indoors on smart trainers (Zwift, Rouvy): maximum ROI in just 45-60 minutes.","features":["3-4 weekly sessions with automatic ERG mode file sync","Wattage-calibrated intervals with zero wasted time","Initial onboarding FTP test and monthly progressive ramps","Less time pedaling, more functional threshold power"]},"de":{"title":"Indoor Smart Trainer Spezialist","subtitle":"Für reine Rollenfahrer (Zwift, Rouvy, Bkool): Höchster Leistungszuwachs in nur 45-60 Minuten pro Einheit.","features":["3-4 Einheiten pro Woche mit automatischer ERG-Synchronisation","Auf den Wattpunkt gesteuerte Intervalle ohne Zeitverlust","FTP-Starttest und monatliche Leistungssteigerung","Weniger Zeitaufwand, mehr Watt auf den Pedalen"]},"fr":{"title":"Spécialiste Home-Trainer & Virtuel","subtitle":"Conçu pour ceux qui roulent 100% sur home-trainer (Zwift, Rouvy) : rendement maximal en seulement 45 à 60 minutes.","features":["3 à 4 séances par semaine au format ERG automatique","Intervalles calibrés au watt près pour un gain de temps absolu","Test FTP d’évaluation et progression mensuelle","Moins de temps sur les pédales, plus de watts produits"]}}},{"id":"BDL-TOTAL-ATHLETE","category":"bundle","categoryLabel":"BUNDLE PROMO","format":"mensile","formatLabel":"COMBO MENSILE","level":"intermedio","levelLabel":"Top Bestseller","env":"ibrido","envLabel":"🚴 Ciclismo + 🏋️ Core","event":"RISPARMIO 10€ / MESE","title":"Combo \"Total Athlete\" Mensile","subtitle":"Cycling Coaching Pro + Strength & Core: alleni il motore in bici e stabilizzi il corpo con il funzionale.","features":["Programmazione ciclismo 100% su misura (Rulli + Strada)","Scheda Functional & Core specifica per ciclisti inclusa","Check bi-settimanale carichi e progressione watt","Prezzo promozionale bloccato per sempre"],"priceList":79.8,"pricePromo":69.9,"isPromo":true,"priceUnit":"/ mese","featured":true,"image":"image/card-strada.png","discIcon":"🔥","discClass":"disc-bundle","discLabel":"BUNDLE PROMO","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Combo \"Total Athlete\" Mensile","subtitle":"Cycling Coaching Pro + Strength & Core: train your aerobic engine on the bike and stabilize your chassis in the gym.","features":["100% personalized cycling training (Smart Trainer + Road)","Integrated Functional & Core program designed for cyclists included","Bi-weekly workload and watt progression reviews","Promotional price locked in for the lifetime of your subscription"]},"de":{"title":"Monats-Kombi \"Total Athlete\"","subtitle":"Cycling Coaching Pro + Strength & Core: Trainiere den Motor auf dem Rad und stabilisiere den Rumpf mit Functional Training.","features":["100% maßgeschneiderte Radsport-Planung (Rolle + Straße)","Inklusive spezifischem Rumpf- und Athletikplan für Radsportler","Zweiwöchentlicher Belastungs-Check und Watt-Monitoring","Dauerhaft vergünstigter Aktionspreis"]},"fr":{"title":"Pack Mensuel \"Total Athlete\"","subtitle":"Cycling Coaching Pro + Strength & Core : développez le moteur sur le vélo et stabilisez le corps avec le renforcement.","features":["Programmation cyclisme 100% sur-mesure (Trainer + Route)","Programme de renforcement et gainage spécifique inclus","Bilan bi-hebdomadaire des charges et de l’évolution des watts","Tarif promotionnel garanti sans augmentation"]}}},{"id":"BDL-POWER-FIT","category":"bundle","categoryLabel":"BUNDLE PROMO","format":"box","formatLabel":"COMBO TRIMESTRALE","level":"intermedio","levelLabel":"Risparmio 25%","env":"ibrido","envLabel":"⚡ Ciclismo + Test FTP","event":"SCONTO 60.50 €","title":"Combo \"Power & Threshold\" (3 Mesi)","subtitle":"3 Mesi di Cycling Coaching Pro con 2 Test FTP completi guidati per vedere e misurare i tuoi progressi.","features":["Trimestre completo di programmazione (Base + Costruzione)","Test FTP prima di iniziare per le zone + Test finale a 12 settimane","Rimodulazione continua dei carichi e feedback del coach","Tabelle compatte indoor e outdoor per il weekend"],"priceList":239.5,"pricePromo":179,"isPromo":true,"priceUnit":"per 3 mesi","featured":false,"image":"image/card-ftp.png","discIcon":"🔥","discClass":"disc-bundle","discLabel":"BUNDLE PROMO","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Combo \"Power & Threshold\" (3 Mesi)","subtitle":"3 Months of Cycling Coaching Pro with 2 full guided FTP assessments to track and measure your fitness leaps.","features":["Complete 12-week quarter (Aerobic Base + Threshold Build)","Initial FTP test for zones + final verification test at week 12","Continuous workload adaptation and personal coach feedback","Compact indoor sessions and long endurance weekend rides"]},"de":{"title":"Kombi \"Power & Threshold\" (3 Monate)","subtitle":"3 Monate Cycling Coaching Pro mit 2 geführten FTP-Tests, um deine Leistungssprünge exakt zu messen.","features":["Komplettes 12-Wochen-Quartal (Grundlagenaufbau + Schwellenboost)","FTP-Einstiegstest für Zonen + Abschlusstest nach 12 Wochen","Laufende Anpassung der Trainingsreize mit Trainer-Feedback","Kompakte Rolleneinheiten und lange Wochenendausfahrten"]},"fr":{"title":"Pack \"Puissance & Seuil\" (3 Mois)","subtitle":"3 mois de Cycling Coaching Pro avec 2 tests FTP complets guidés pour mesurer concrètement vos progrès.","features":["Trimestre complet de préparation (Fondation + Développement)","Test FTP initial pour les zones + test final à 12 semaines","Réajustement continu des charges et retours du coach","Séances courtes indoor et sorties d’endurance le week-end"]}}},{"id":"BDL-WINTER-WARRIOR","category":"bundle","categoryLabel":"BUNDLE PROMO","format":"bundle","formatLabel":"PACK 8 SETTIMANE","level":"intermedio","levelLabel":"Speciale Inverno","env":"indoor","envLabel":"🏠 Rulli + Palestra","event":"RISPARMIO 50.90 €","title":"Pack \"Winter Base & Indoor\" (8 Sett.)","subtitle":"Box 8 Settimane Rulli Smart + Scheda Palestra Invernale + Test FTP: chiudi l’inverno al massimo della forma.","features":["8 settimane di workout rulli a intervalli ad alta densità","Scheda palestra e pesi per trasformare la forza in watt","Test FTP di calibrazione iniziale e verifica finale","Ideale da Novembre a Febbraio per preparare la stagione"],"priceList":189.9,"pricePromo":139,"isPromo":true,"priceUnit":"una tantum","featured":true,"image":"image/card-indoor.png","discIcon":"🔥","discClass":"disc-bundle","discLabel":"BUNDLE PROMO","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Pack \"Winter Base & Indoor\" (8 Sett.)","subtitle":"8-Week Smart Trainer Box + Winter Gym Plan + FTP Assessment: emerge from winter in the best shape of your life.","features":["8 weeks of high-density interval trainer workouts","Strength gym routine to convert raw force into pedaling watts","Initial baseline FTP calibration and final test check","Ideal from November to February to build early spring race shape"]},"de":{"title":"Paket \"Winter Base & Indoor\" (8 Wochen)","subtitle":"8 Wochen Smart-Trainer Box + Winter-Kraftplan + FTP-Test: Starte topfit ins Frühjahr.","features":["8 Wochen hochwirksame Intervall-Rolleneinheiten","Kraftraum-Plan, um Kraft gezielt in Watt umzusetzen","FTP-Kalibrierung zu Beginn und Erfolgskontrolle zum Ende","Ideal von November bis Februar für den perfekten Saisonstart"]},"fr":{"title":"Pack \"Hiver & Foncier Indoor\" (8 Sem.)","subtitle":"Pack 8 semaines home-trainer + programme musculation hivernale + test FTP : terminez l’hiver au pic de forme.","features":["8 semaines de séances home-trainer à haute densité","Programme de musculation pour transformer la force en watts","Test FTP de calibration initiale et validation finale","Idéal de novembre à février pour préparer la saison"]}}},{"id":"BDL-GRANFONDO-VIP","category":"bundle","categoryLabel":"BUNDLE PROMO","format":"bundle","formatLabel":"PACK 12 SETTIMANE","level":"intermedio","levelLabel":"All-Inclusive","env":"ibrido","envLabel":"⚡ Ciclismo + Core + Bike Fit","event":"RISPARMIO 91 €","title":"Pack \"Road to Granfondo All-Inclusive\"","subtitle":"Il pacchetto definitivo per chi prepara una Granfondo: 12 settimane di coaching, scheda Core e video-check biomeccanico.","features":["12 settimane di preparazione specifica per la tua gara obiettivo","Scheda Functional Core Training integrata per il ciclismo","Consulenza e analisi video biomeccanica della posizione in sella","2 Test FTP ufficiali e strategia nutrizionale per la gara"],"priceList":370,"pricePromo":279,"isPromo":true,"priceUnit":"una tantum","featured":true,"image":"image/card-strada.png","discIcon":"🔥","discClass":"disc-bundle","discLabel":"BUNDLE PROMO","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Pack \"Road to Granfondo All-Inclusive\"","subtitle":"The definitive package for Granfondo competitors: 12 weeks of coaching, core routine, and video bike fit review.","features":["12 weeks of race-specific periodization for your goal event","Integrated Functional Core routine tailored for endurance cycling","Biomechanical video analysis of your saddle position included","2 official FTP tests and race day nutrition fueling blueprint"]},"de":{"title":"Paket \"Road to Granfondo All-Inclusive\"","subtitle":"Das Rundum-Sorglos-Paket für Granfondo-Athleten: 12 Wochen Coaching, Rumpfplan und Video-Bikefitting.","features":["12 Wochen zielgerichtete Wettkampfvorbereitung für dein Highlight","Integrierter Functional-Core-Plan für Langstrecken-Fahrer","Biomechanische Videoanalyse der Sitzposition inklusive","2 offizielle FTP-Tests und Renn-Ernährungsstrategie"]},"fr":{"title":"Pack \"Objectif Granfondo Tout Compris\"","subtitle":"Le forfait tout compris pour préparer votre épreuve : 12 semaines de coaching, gainage et étude posturale vidéo.","features":["12 semaines de préparation spécifique à votre cyclosportive cible","Programme de renforcement et gainage spécifique intégré","Analyse vidéo et étude de la position sur le vélo incluses","2 tests FTP officiels et plan de ravitaillement pour la course"]}}},{"id":"BDL-ANNUAL-VIP","category":"bundle","categoryLabel":"BUNDLE PROMO","format":"box","formatLabel":"ANNUALE 365 GG","level":"intermedio","levelLabel":"Risparmio 32%","env":"ibrido","envLabel":"⭐ Formula VIP 365","event":"RISPARMIO 368 €","title":"Full Season All-Inclusive 365","subtitle":"Un anno intero al tuo fianco: Ciclismo Pro, Functional Training, Biomeccanica e 4 Test FTP a soli 66€/mese effettivi.","features":["12 mesi completi di programmazione ciclismo continua","12 mesi di schede Functional e Core aggiornate periodicamente","Consulenza biomeccanica completa della posizione inclusa","4 Test FTP distribuiti nelle varie fasi della stagione"],"priceList":1167.6,"pricePromo":799,"isPromo":true,"priceUnit":"/ anno","featured":false,"image":"image/card-biomeccanica.png","discIcon":"🔥","discClass":"disc-bundle","discLabel":"BUNDLE PROMO","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Full Season All-Inclusive 365","subtitle":"A full year by your side: Pro Cycling, Functional Training, Biomechanics, and 4 FTP tests at an effective €66/month.","features":["12 full months of continuous individualized cycling coaching","12 months of updated Functional and Core workout plans","Full biomechanical video bike fit optimization included","4 FTP tests distributed across the distinct phases of your season"]},"de":{"title":"Ganzjahres-Paket All-Inclusive 365","subtitle":"Ein ganzes Jahr an deiner Seite: Radsport Pro, Functional Training, Bikefitting und 4 FTP-Tests für effektiv 66€/Monat.","features":["12 Monate kontinuierliche, maßgeschneiderte Radsport-Betreuung","12 Monate regelmäßig aktualisierte Rumpf- und Athletikpläne","Komplette biomechanische Videoanalyse der Sitzposition inklusive","4 FTP-Leistungsdiagnostiken über alle Saisonphasen hinweg"]},"fr":{"title":"Saison Complète Tout Compris 365","subtitle":"Une année complète à vos côtés : Cyclisme Pro, Renforcement, Biomécanique et 4 tests FTP à seulement 66€/mois effectifs.","features":["12 mois complets de planification cycliste continue","12 mois de programmes de renforcement actualisés régulièrement","Bilan postural complet et étude de la position inclus","4 tests FTP répartis sur les différentes phases de votre saison"]}}},{"id":"BDL-DUO-TEAM","category":"bundle","categoryLabel":"BUNDLE PROMO","format":"bundle","formatLabel":"PROMO COPPIA","level":"intermedio","levelLabel":"Team / Amici","env":"ibrido","envLabel":"👥 2 Atleti Insieme","event":"SCONTO 20.80 € / MESE","title":"Promo \"Coppia / Compagni di Squadra\"","subtitle":"Allena la passione insieme al tuo compagno di uscite: due abbonamenti Cycling Coaching Pro a tariffa agevolata.","features":["Due piani di allenamento personalizzati per ciascun atleta","Obiettivo comune o gare differenti con supporto completo","Tariffa speciale valida finché entrambi restano attivi","Ideale per marito/moglie, amici o atleti dello stesso team"],"priceList":119.8,"pricePromo":99,"isPromo":true,"priceUnit":"/ mese (totale 2 atleti)","featured":false,"image":"image/card-strada.png","discIcon":"🔥","discClass":"disc-bundle","discLabel":"BUNDLE PROMO","stripeUrl":"https://stripe.com/it","translations":{"en":{"title":"Promo \"Coppia / Compagni di Squadra\"","subtitle":"Train your cycling passion together with your riding buddy: two Cycling Coaching Pro plans at a discounted rate.","features":["Two independent customized training plans for each athlete","Shared or separate race goals with full personal coaching","Special discounted rate valid as long as both athletes remain active","Perfect for couples, training partners, or teammates"]},"de":{"title":"Aktion \"Duo / Teamkollegen\"","subtitle":"Gemeinsam trainieren mit dem Trainingspartner: Zwei Cycling Coaching Pro Abos zum Vorzugspreis.","features":["Zwei individuelle Trainingspläne für jeden Athleten","Gemeinsame oder unterschiedliche Saisonziele mit vollem Support","Vergünstigter Tarif gültig, solange beide aktiv bleiben","Ideal für Partner, Freunde oder Teamkollegen"]},"fr":{"title":"Offre \"Duo / Partenaires d'Équipe\"","subtitle":"Partagez votre passion avec votre partenaire d’entraînement : deux forfaits Cycling Coaching Pro à tarif réduit.","features":["Deux plans d’entraînement 100% individualisés pour chaque cycliste","Objectif commun ou courses différentes avec accompagnement complet","Tarif préférentiel valable tant que les deux athlètes restent inscrits","Idéal pour couples, amis ou coéquipiers de club"]}}}];
+
+    // Dati attivi in memoria
+    let coursesData = [...FALLBACK_COURSES_DATA];
+
+    // Helper per normalizzare categorie e stili grafici
+    function normalizeCategory(cat) {
+      const c = (cat || '').toLowerCase().trim();
+      if (c.includes('mtb')) return { key: 'mtb', label: 'MTB', icon: '🌲', cls: 'disc-mtb', defaultImage: 'image/card-mtb.png' };
+      if (c.includes('gravel')) return { key: 'gravel', label: 'GRAVEL', icon: '🌾', cls: 'disc-gravel', defaultImage: 'image/card-gravel.png' };
+      if (c.includes('indoor') || c.includes('rulli')) return { key: 'indoor', label: 'RULLI INDOOR', icon: '⚡', cls: 'disc-indoor', defaultImage: 'image/card-indoor.png' };
+      if (c.includes('func') || c.includes('palestra') || c.includes('forza')) return { key: 'functional', label: 'FUNCTIONAL', icon: '🏋️', cls: 'disc-functional', defaultImage: 'image/card-functional.png' };
+      if (c.includes('biomec')) return { key: 'biomeccanica', label: 'BIOMECCANICA PRO', icon: '📐', cls: 'disc-biomeccanica', defaultImage: 'image/card-biomeccanica.png' };
+      if (c.includes('bundle') || c.includes('pack') || c.includes('promo') || c.includes('coppia') || c.includes('prova') || c.includes('trial')) {
+        return { key: 'bundle', label: 'BUNDLE PROMO', icon: '🔥', cls: 'disc-bundle', defaultImage: 'image/card-strada.png' };
+      }
+      return { key: 'strada', label: 'STRADA', icon: '🚴', cls: 'disc-strada', defaultImage: 'image/card-strada.png' };
+    }
+
+    function normalizeFormat(fmt) {
+      const f = (fmt || '').toLowerCase().trim();
+      if (f.includes('abbonamento') || f.includes('mensile')) return 'mensile';
+      if (f.includes('bundle') || f.includes('pack') || f.includes('coppia')) return 'bundle';
+      return 'box';
+    }
+
+    function normalizeLevel(lvl) {
+      const l = (lvl || '').toLowerCase().trim();
+      if (l.includes('principiante') || l.includes('base')) return 'principiante';
+      if (l.includes('avanzato') || l.includes('agonista') || l.includes('elite')) return 'avanzato';
+      return 'intermedio';
+    }
+
+    function normalizeEnv(env) {
+      const e = (env || '').toLowerCase().trim();
+      if (e.includes('indoor') || e.includes('rulli')) return 'indoor';
+      if (e.includes('outdoor') || (e.includes('strada') && !e.includes('rulli')) || e.includes('ciclismo') || e.includes('altura')) return 'outdoor';
+      return 'ibrido';
+    }
+
+    // Parser universale e flessibile per Google Sheets & Excel
+    function parseGoogleSheetResponse(table) {
+      if (!table || !table.cols || !table.rows) return [];
+
+      // Trova indice colonna con matching flessibile (esatto o per inclusione)
+      const findColIdx = (...keywords) => {
+        // 1. match esatto
+        for (const kw of keywords) {
+          const cleanKw = kw.toLowerCase().trim();
+          for (let i = 0; i < table.cols.length; i++) {
+            const l = (table.cols[i].label || '').toLowerCase().trim();
+            if (l === cleanKw) return i;
+          }
+        }
+        // 2. match per inclusione (contains)
+        for (const kw of keywords) {
+          const cleanKw = kw.toLowerCase().trim();
+          for (let i = 0; i < table.cols.length; i++) {
+            const l = (table.cols[i].label || '').toLowerCase().trim();
+            if (l.includes(cleanKw)) return i;
+          }
+        }
+        return -1;
+      };
+
+      const idIdx = findColIdx('codice id', 'id', 'codice');
+      const titleIdx = findColIdx('nome pacchetto', 'titolo', 'nome', 'title');
+      const catIdx = findColIdx('disciplina', 'categoria', 'category');
+      const fmtIdx = findColIdx('durata / settimane', 'durata', 'tipo pacchetto', 'formato', 'format');
+      const lvlIdx = findColIdx('livello atleta', 'livello', 'level');
+      const envIdx = findColIdx('ambiente', 'indoor / outdoor', 'env');
+      const eventIdx = findColIdx('evento / focus', 'evento', 'obiettivo', 'gara', 'event');
+      const subIdx = findColIdx('descrizione', 'sottotitolo', 'subtitle');
+      const featsIdx = findColIdx('caratteristiche', 'cosa include', 'punti di forza', 'features');
+      const priceListIdx = findColIdx('listino originale', 'prezzo listino', 'listino', 'pricelist');
+      const pricePromoIdx = findColIdx('prezzo (€)', 'prezzo promo', 'prezzo', 'price');
+      const priceUnitIdx = findColIdx('tipo prezzo', 'tipo / frequenza', 'frequenza', 'unita', 'priceunit');
+      const isPromoIdx = findColIdx('in promo', 'risparmio promo', 'promo');
+      const featuredIdx = findColIdx('best seller', 'in evidenza', 'evidenza', 'featured');
+      const imgIdx = findColIdx('immagine', 'image', 'img');
+      const stripeIdx = findColIdx('link stripe', 'stripe', 'checkout');
+
+      // Colonne traduzioni per lingua (EN, DE, FR) da Google Fogli
+      const transCols = {
+        en: {
+          title: findColIdx('titolo_en', 'title_en', 'titolo en', 'title en'),
+          sub: findColIdx('sottotitolo_en', 'subtitle_en', 'sottotitolo en', 'subtitle en', 'descrizione_en'),
+          feats: findColIdx('cosa_include_en', 'caratteristiche_en', 'features_en', 'cosa include en', 'features en')
+        },
+        de: {
+          title: findColIdx('titolo_de', 'title_de', 'titolo de', 'title de'),
+          sub: findColIdx('sottotitolo_de', 'subtitle_de', 'sottotitolo de', 'subtitle de', 'descrizione_de'),
+          feats: findColIdx('cosa_include_de', 'caratteristiche_de', 'features_de', 'cosa include de', 'features de')
+        },
+        fr: {
+          title: findColIdx('titolo_fr', 'title_fr', 'titolo fr', 'title fr'),
+          sub: findColIdx('sottotitolo_fr', 'subtitle_fr', 'sottotitolo fr', 'subtitle fr', 'descrizione_fr'),
+          feats: findColIdx('cosa_include_fr', 'caratteristiche_fr', 'features_fr', 'cosa include fr', 'features fr')
+        }
+      };
+
+      const getVal = (row, idx) => {
+        if (idx === -1 || !row.c || !row.c[idx]) return '';
+        const cell = row.c[idx];
+        if (cell.v === null || cell.v === undefined) return '';
+        return cell.f !== undefined ? cell.f : cell.v;
+      };
+
+      const courses = [];
+      table.rows.forEach(r => {
+        const id = String(getVal(r, idIdx)).trim();
+        const title = String(getVal(r, titleIdx)).trim();
+        if (!id || !title) return;
+
+        const catRaw = String(getVal(r, catIdx)).trim();
+        const cat = normalizeCategory(catRaw);
+
+        const priceListStr = String(getVal(r, priceListIdx)).replace(/[^0-9.,]/g, '').replace(',', '.').trim();
+        const priceListVal = parseFloat(priceListStr) || 0;
+
+        const pricePromoStr = String(getVal(r, pricePromoIdx)).replace(/[^0-9.,]/g, '').replace(',', '.').trim();
+        const pricePromoVal = (parseFloat(pricePromoStr) !== 0 && !isNaN(parseFloat(pricePromoStr))) ? parseFloat(pricePromoStr) : (priceListVal || 0);
+
+        const featsRaw = String(getVal(r, featsIdx)).trim();
+        const features = featsRaw ? featsRaw.split(/[\n;•]+/).map(f => f.trim().replace(/^[-•*]\s*/, '')).filter(Boolean) : [];
+
+        const isPromoRaw = String(getVal(r, isPromoIdx)).trim().toUpperCase();
+        const isPromo = isPromoRaw.includes('SI') || isPromoRaw.includes('SÌ') || isPromoRaw.includes('YES') || isPromoRaw.includes('-') || (pricePromoVal > 0 && priceListVal > 0 && pricePromoVal < priceListVal);
+
+        const isFeaturedRaw = String(getVal(r, featuredIdx)).trim().toUpperCase();
+        const featured = isFeaturedRaw.includes('SI') || isFeaturedRaw.includes('SÌ') || isFeaturedRaw.includes('★') || isFeaturedRaw.includes('TOP');
+
+        const customImg = String(getVal(r, imgIdx)).trim();
+        const stripeUrl = String(getVal(r, stripeIdx)).trim();
+        const formatLabel = String(getVal(r, fmtIdx)).trim() || 'BOX SPECIAL';
+        const levelLabel = String(getVal(r, lvlIdx)).trim() || 'Tutti i livelli';
+        const envLabel = String(getVal(r, envIdx)).trim() || '⚡ Ibrido (Rulli + Strada)';
+        const event = String(getVal(r, eventIdx)).trim() || '';
+        const subtitle = String(getVal(r, subIdx)).trim() || '';
+        const priceUnit = String(getVal(r, priceUnitIdx)).trim() || 'una tantum';
+
+        const translations = {};
+        for (const lang of ['en', 'de', 'fr']) {
+          const tCols = transCols[lang];
+          const tTitle = tCols.title !== -1 ? String(getVal(r, tCols.title)).trim() : '';
+          const tSub = tCols.sub !== -1 ? String(getVal(r, tCols.sub)).trim() : '';
+          const tFeatsRaw = tCols.feats !== -1 ? String(getVal(r, tCols.feats)).trim() : '';
+          const tFeats = tFeatsRaw ? tFeatsRaw.split(/[\n;•]+/).map(f => f.trim().replace(/^[-•*]\s*/, '')).filter(Boolean) : [];
+          if (tTitle || tSub || tFeats.length > 0) {
+            translations[lang] = {
+              title: tTitle || '',
+              subtitle: tSub || '',
+              features: tFeats
+            };
+          }
+        }
+
+        courses.push({
+          id,
+          title,
+          category: cat.key,
+          categoryLabel: cat.label,
+          format: normalizeFormat(formatLabel),
+          formatLabel,
+          level: normalizeLevel(levelLabel),
+          levelLabel,
+          env: normalizeEnv(envLabel),
+          envLabel,
+          event,
+          subtitle,
+          features,
+          priceList: priceListVal,
+          pricePromo: pricePromoVal,
+          isPromo,
+          priceUnit,
+          featured,
+          image: customImg || cat.defaultImage,
+          discIcon: cat.icon,
+          discClass: cat.cls,
+          discLabel: cat.label,
+          stripeUrl,
+          translations
+        });
+      });
+
+      return courses;
+    }
+
+    function renderCourseCardHtml(item) {
+      const curLang = window.I18n ? window.I18n.getCurrentLang() : 'it';
+      const cI18n = window.COURSES_I18N;
+      const labels = cI18n ? (cI18n.labels[curLang] || cI18n.labels.it) : null;
+      const itemTrans = (cI18n && cI18n.items[item.id]) ? (cI18n.items[item.id][curLang] || null) : null;
+      const sheetTrans = (item.translations && item.translations[curLang]) ? item.translations[curLang] : null;
+
+      const catTranslated = (cI18n && cI18n.categories[item.category]) ? (cI18n.categories[item.category][curLang] || item.categoryLabel) : item.categoryLabel;
+      const fmtTranslated = (cI18n && cI18n.formats[item.formatLabel]) ? (cI18n.formats[item.formatLabel][curLang] || item.formatLabel) : item.formatLabel;
+      const envTranslated = (cI18n && cI18n.environments[item.envLabel]) ? (cI18n.environments[item.envLabel][curLang] || item.envLabel) : item.envLabel;
+      const lvlTranslated = (cI18n && cI18n.levels[item.levelLabel]) ? (cI18n.levels[item.levelLabel][curLang] || item.levelLabel) : item.levelLabel;
+      const unitTranslated = (cI18n && cI18n.priceUnits[item.priceUnit]) ? (cI18n.priceUnits[item.priceUnit][curLang] || item.priceUnit) : item.priceUnit;
+
+      const titleText = (sheetTrans && sheetTrans.title) || (itemTrans && itemTrans.title) || item.title;
+      const subtitleText = (sheetTrans && sheetTrans.subtitle) || (itemTrans && itemTrans.subtitle) || item.subtitle;
+      const feats = (sheetTrans && sheetTrans.features && sheetTrans.features.length) ? sheetTrans.features : ((itemTrans && itemTrans.features) ? itemTrans.features : item.features);
+      const featsHtml = feats.map(f => `<li>${f}</li>`).join('');
+
+      const isFeatured = item.featured ? ' card-featured' : '';
+      const pricePromoClass = item.isPromo ? ' is-promo' : '';
+      const priceVal = Number(item.pricePromo || item.priceList || 0).toFixed(2);
+      const searchableText = `${titleText} ${subtitleText} ${item.event} ${feats.join(' ')}`.toLowerCase();
+
+      const btnDetailText = (labels && (labels.detailBtn || labels.detailsBtn) && (labels.detailBtn || labels.detailsBtn) !== 'undefined')
+        ? String(labels.detailBtn || labels.detailsBtn).replace(/<[^>]+>/g, '').trim()
+        : 'DETTAGLI E PROGRAMMA';
+
+      const promoLabelText = item.isPromo
+        ? ((labels && labels.promoPriceLabel && labels.promoPriceLabel !== 'undefined') ? labels.promoPriceLabel : 'PREZZO PROMO WEB')
+        : ((labels && labels.listPriceLabel && labels.listPriceLabel !== 'undefined') ? labels.listPriceLabel : 'PREZZO WEB');
+
+      const isRecurrent = fmtTranslated && /RICORRENTE/i.test(fmtTranslated);
+      const durationTagHtml = (!isRecurrent && fmtTranslated && fmtTranslated !== 'undefined')
+        ? `<span class="course-duration-tag">${fmtTranslated}</span>`
+        : '';
+
+      return `
+        <article class="course-card${isFeatured}"
+          data-id="${item.id}"
+          data-category="${item.category}"
+          data-format="${item.format}"
+          data-level="${item.level}"
+          data-env="${item.env}"
+          data-event="${(item.event || '').toLowerCase()}"
+          data-title="${titleText.toLowerCase()}"
+          data-text="${searchableText}">
+
+          <div class="course-card-thumb">
+            <img src="${item.image || 'image/card-strada.png'}" alt="${titleText}" loading="lazy">
+            <div class="course-thumb-top-row">
+              <span class="course-thumb-discipline ${item.discClass || 'disc-strada'}">
+                <span>${item.discIcon || '🚴'}</span> ${catTranslated}
+              </span>
+              <span class="course-thumb-env">${envTranslated}</span>
+            </div>
+            ${item.event ? `<span class="course-card-thumb-badge">${item.event}</span>` : ''}
+          </div>
+
+          <div class="course-card-top">
+            <span class="course-category-tag tag-${item.category}">${catTranslated}</span>
+            ${durationTagHtml}
+          </div>
+
+          <h3>${titleText}</h3>
+
+          <div class="course-card-footer">
+            <div class="course-price-col">
+              <span class="course-price-label">${promoLabelText}</span>
+              <div class="course-price-val-wrap"><span class="course-current-price${pricePromoClass}">${priceVal}€</span><span class="course-price-unit">${unitTranslated}</span></div>
+            </div>
+
+            <div class="course-card-actions">
+              <button type="button" class="button button-primary btn-open-detail" data-course-id="${item.id}">
+                ${btnDetailText} <span>↗</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    // Ricostruisce il DOM del catalogo e riaggancia i listener
+    function renderCatalogGrid() {
+      const grid = document.getElementById('catalog-grid');
+      if (!grid) return;
+      grid.innerHTML = coursesData.map(renderCourseCardHtml).join('');
+      catalogCards = document.querySelectorAll('.course-card');
+      attachCardEvents();
+    }
+
+    // Riferimenti DOM (supporta sia i nuovi che i vecchi id)
+    const searchInput = document.getElementById('catalog-search') || document.getElementById('course-search');
+    const searchClear = document.getElementById('catalog-search-clear') || document.getElementById('search-clear');
+    const filterFormat = document.getElementById('filter-format');
+    const filterLevel = document.getElementById('filter-level');
+    const filterEnv = document.getElementById('filter-env');
+    const filterReset = document.getElementById('reset-all-filters') || document.getElementById('filter-reset');
+    const resultsCount = document.getElementById('results-count');
+    const emptyState = document.getElementById('catalog-empty');
+    const categoryPills = document.querySelectorAll('.filter-pill');
+    let catalogCards = document.querySelectorAll('.course-card');
+
+    let activeCategory = 'all';
+
+    function applyFilters() {
+      const query = (searchInput && searchInput.value) ? searchInput.value.trim().toLowerCase() : '';
+      const formatVal = filterFormat ? filterFormat.value : 'all';
+      const levelVal = filterLevel ? filterLevel.value : 'all';
+      const envVal = filterEnv ? filterEnv.value : 'all';
+
+      if (searchClear) searchClear.style.display = query ? 'block' : 'none';
+
+      let visibleCount = 0;
+
+      catalogCards.forEach(card => {
+        const cat = card.dataset.category;
+        const fmt = card.dataset.format;
+        const lvl = card.dataset.level;
+        const env = card.dataset.env;
+        const text = card.dataset.text || '';
+
+        const matchesCat = (activeCategory === 'all' || cat === activeCategory);
+        const matchesFormat = (formatVal === 'all' || fmt === formatVal);
+        const matchesLevel = (levelVal === 'all' || lvl === levelVal);
+        const matchesEnv = (envVal === 'all' || env === envVal);
+        const matchesQuery = (!query || text.includes(query));
+
+        if (matchesCat && matchesFormat && matchesLevel && matchesEnv && matchesQuery) {
+          card.style.display = 'flex';
+          visibleCount++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      if (resultsCount) resultsCount.textContent = visibleCount;
+      if (emptyState) emptyState.style.display = (visibleCount === 0) ? 'block' : 'none';
+    }
+
+    // Category pills click
+    categoryPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        categoryPills.forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+        activeCategory = pill.dataset.category || pill.dataset.filter || 'all';
+        applyFilters();
+      });
+    });
+
+    // Inputs & select filters
+    if (searchInput) searchInput.addEventListener('input', applyFilters);
+    if (searchClear) {
+      searchClear.addEventListener('click', () => {
+        if (searchInput) {
+          searchInput.value = '';
+          searchInput.focus();
+        }
+        applyFilters();
+      });
+    }
+
+    if (filterFormat) filterFormat.addEventListener('change', applyFilters);
+    if (filterLevel) filterLevel.addEventListener('change', applyFilters);
+    if (filterEnv) filterEnv.addEventListener('change', applyFilters);
+
+    if (filterReset) {
+      filterReset.addEventListener('click', () => {
+        if (searchInput) searchInput.value = '';
+        activeCategory = 'all';
+        categoryPills.forEach(p => p.classList.toggle('active', (p.dataset.category || p.dataset.filter || 'all') === 'all'));
+        if (filterFormat) filterFormat.value = 'all';
+        if (filterLevel) filterLevel.value = 'all';
+        if (filterEnv) filterEnv.value = 'all';
+        applyFilters();
+      });
+    }
+
+    // Initial search query from URL (e.g. ?q=rulli)
+    const urlParams = new URLSearchParams(window.location.search);
+    const initialQuery = urlParams.get('q');
+    if (initialQuery && searchInput) {
+      searchInput.value = initialQuery;
+    }
+    applyFilters();
+
+    // Modal Details Logic
+    const modal = document.getElementById('course-detail-modal');
+    const modalClose = document.getElementById('course-modal-close');
+    const modalImg = document.getElementById('course-modal-img');
+    const modalKicker = document.getElementById('course-modal-kicker');
+    const modalTitle = document.getElementById('course-modal-title');
+    const modalMeta = document.getElementById('course-modal-meta');
+    const modalDesc = document.getElementById('course-modal-desc');
+    const modalFeatures = document.getElementById('course-modal-features');
+    const modalPrice = document.getElementById('course-modal-price');
+    const modalCta = document.getElementById('course-modal-cta');
+
+    let currentOpenCourseId = null;
+
+    function renderModalContent(item) {
+      if (!item) return;
+      const curLang = window.I18n ? window.I18n.getCurrentLang() : 'it';
+      const cI18n = window.COURSES_I18N;
+      const labels = cI18n ? (cI18n.labels[curLang] || cI18n.labels.it) : null;
+      const itemTrans = (cI18n && cI18n.items[item.id]) ? (cI18n.items[item.id][curLang] || null) : null;
+      const sheetTrans = (item.translations && item.translations[curLang]) ? item.translations[curLang] : null;
+
+      const titleText = (sheetTrans && sheetTrans.title) || (itemTrans && itemTrans.title) || item.title;
+
+      if (modalImg) {
+        modalImg.src = item.image || 'image/service-coaching.png';
+        modalImg.alt = titleText;
+      }
+
+      const catTranslated = (cI18n && cI18n.categories[item.category]) ? (cI18n.categories[item.category][curLang] || item.categoryLabel) : item.categoryLabel;
+      const fmtTranslated = (cI18n && cI18n.formats[item.formatLabel]) ? (cI18n.formats[item.formatLabel][curLang] || item.formatLabel) : item.formatLabel;
+      const envTranslated = (cI18n && cI18n.environments[item.envLabel]) ? (cI18n.environments[item.envLabel][curLang] || item.envLabel) : item.envLabel;
+      const lvlTranslated = (cI18n && cI18n.levels[item.levelLabel]) ? (cI18n.levels[item.levelLabel][curLang] || item.levelLabel) : item.levelLabel;
+      const unitTranslated = (cI18n && cI18n.priceUnits[item.priceUnit]) ? (cI18n.priceUnits[item.priceUnit][curLang] || item.priceUnit) : item.priceUnit;
+
+      // Kicker: mostra solo i dati valorizzati (esclude RICORRENTE)
+      const isRecurrent = fmtTranslated && /RICORRENTE/i.test(fmtTranslated);
+      const modalFmt = (!isRecurrent ? fmtTranslated : null);
+      const kickerParts = [catTranslated, modalFmt, item.event].filter(p => p && String(p).trim());
+      if (kickerParts.length > 0) {
+        modalKicker.textContent = kickerParts.join(' · ');
+        modalKicker.style.display = 'block';
+      } else {
+        modalKicker.style.display = 'none';
+      }
+
+      modalTitle.textContent = titleText;
+
+      // Descrizione/Sottotitolo: se vuoto nel foglio, nasconde il blocco
+      const descText = (sheetTrans && sheetTrans.subtitle) || (itemTrans && itemTrans.subtitle) || (item.subtitle || '');
+      if (descText && descText.trim()) {
+        modalDesc.textContent = descText.trim();
+        modalDesc.style.display = 'block';
+      } else {
+        modalDesc.textContent = '';
+        modalDesc.style.display = 'none';
+      }
+
+      // Meta badge: nasconde quelli vuoti
+      let metaHtml = '';
+      if (catTranslated && catTranslated.trim()) {
+        metaHtml += `<span class="course-category-tag tag-${item.category}">${catTranslated}</span>`;
+      }
+      if (item.envLabel && item.envLabel.trim()) {
+        metaHtml += `<span class="course-duration-tag" style="background:#1c1e24; color:#e2e5ee; padding:3px 8px; border:1px solid rgba(255,255,255,.12);">${envTranslated}</span>`;
+      }
+      if (item.levelLabel && item.levelLabel.trim()) {
+        metaHtml += `<span class="course-duration-tag" style="background:#1c1e24; color:#e2e5ee; padding:3px 8px; border:1px solid rgba(255,255,255,.12);">${labels ? labels.levelPrefix : 'LIVELLO:'} ${lvlTranslated.toUpperCase()}</span>`;
+      }
+      modalMeta.innerHTML = metaHtml;
+      modalMeta.style.display = metaHtml ? 'flex' : 'none';
+
+      // Punti salienti (Cosa comprende): se vuoto nel foglio, nasconde l'intero riquadro
+      const feats = (sheetTrans && sheetTrans.features && sheetTrans.features.length) ? sheetTrans.features : ((itemTrans && itemTrans.features) ? itemTrans.features : item.features);
+      const modalBox = document.getElementById('course-modal-box') || document.querySelector('.course-modal-box');
+      if (feats && Array.isArray(feats) && feats.length > 0 && feats.some(f => f && f.trim())) {
+        const validFeats = feats.filter(f => f && f.trim());
+        modalFeatures.innerHTML = validFeats.map(f => `<li>${f}</li>`).join('');
+        if (modalBox) modalBox.style.display = 'block';
+      } else {
+        modalFeatures.innerHTML = '';
+        if (modalBox) modalBox.style.display = 'none';
+      }
+
+      if (item.isPromo) {
+        modalPrice.innerHTML = `<span style="text-decoration:line-through; font-size:16px; color:#888; margin-right:8px;">${item.priceList.toFixed(2)}€</span> ${item.pricePromo.toFixed(2)}€ <span style="font-size:12px; color:#aaa; font-family:var(--font-body);">${unitTranslated}</span>`;
+      } else {
+        modalPrice.innerHTML = `${item.pricePromo.toFixed(2)}€ <span style="font-size:12px; color:#aaa; font-family:var(--font-body);">${unitTranslated}</span>`;
+      }
+
+      // Link Stripe diretto se specificato, altrimenti modulo contatti
+      if (item.stripeUrl && item.stripeUrl.startsWith('http')) {
+        modalCta.href = item.stripeUrl;
+        modalCta.target = '_blank';
+        modalCta.rel = 'noopener noreferrer';
+        const ctaPayText = labels ? (labels.payCtaBtn || 'ISCRIVITI / ACQUISTA ORA') : 'ISCRIVITI ORA';
+        modalCta.innerHTML = `${ctaPayText} <span>↗</span>`;
+      } else {
+        modalCta.href = `index.html?corso=${encodeURIComponent(item.title)}#contatti`;
+        modalCta.removeAttribute('target');
+        modalCta.removeAttribute('rel');
+        const ctaBtnRaw = window.I18n ? window.I18n.t('cat_modal_cta_btn') : 'RICHIEDI QUESTO PACCHETTO <span>↗</span>';
+        const cleanCtaText = ctaBtnRaw.replace(/<span>[\s\S]*?<\/span>/, '').trim();
+        modalCta.innerHTML = `${cleanCtaText} (${item.id}) <span>↗</span>`;
+      }
+    }
+
+    function openCourseModal(item, updateUrl = true, scrollCard = false) {
+      if (!item || !modal) return;
+      currentOpenCourseId = item.id;
+      renderModalContent(item);
+
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+
+      if (updateUrl && window.history && window.history.replaceState) {
+        const newUrl = window.location.pathname + '?id=' + encodeURIComponent(item.id) + window.location.hash;
+        window.history.replaceState({ courseId: item.id }, '', newUrl);
+      }
+
+      if (scrollCard) {
+        const cardEl = document.querySelector(`.course-card[data-id="${item.id}"]`);
+        if (cardEl) {
+          cardEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+    }
+
+    function openCourseModalById(courseId, updateUrl = true, scrollCard = false) {
+      if (!courseId) return false;
+      const normalized = courseId.trim().toLowerCase();
+      const item = coursesData.find(c => c.id && c.id.toLowerCase() === normalized);
+      if (item) {
+        openCourseModal(item, updateUrl, scrollCard);
+        return true;
+      }
+      return false;
+    }
+
+    function closeModal() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      currentOpenCourseId = null;
+
+      if (window.history && window.history.replaceState) {
+        const cleanUrl = window.location.pathname + window.location.hash;
+        window.history.replaceState(null, '', cleanUrl);
+      }
+    }
+
+    function attachCardEvents() {
+      document.querySelectorAll('.btn-open-detail').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const id = btn.dataset.courseId;
+          openCourseModalById(id, true, false);
+        });
+      });
+
+      document.querySelectorAll('.course-card').forEach(card => {
+        card.addEventListener('click', (e) => {
+          if (!e.target.closest('a') && !e.target.closest('button')) {
+            const id = card.dataset.id;
+            if (id) openCourseModalById(id, true, false);
+          }
+        });
+      });
+    }
+
+    attachCardEvents();
+
+    modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+    });
+
+    // Controllo parametri URL all'avvio: supporta ?id=BX-STR-02, ?package=..., ?corso=...
+    function checkUrlCourseParam() {
+      const p = new URLSearchParams(window.location.search);
+      const targetId = p.get('id') || p.get('package') || p.get('corso');
+      if (targetId) {
+        openCourseModalById(targetId, false, true);
+      }
+    }
+
+    window.addEventListener('popstate', () => {
+      const p = new URLSearchParams(window.location.search);
+      const targetId = p.get('id') || p.get('package');
+      if (targetId) {
+        openCourseModalById(targetId, false, true);
+      } else if (modal.classList.contains('open')) {
+        closeModal();
+      }
+    });
+
+    // Mobile nav toggle
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mainNav = document.querySelector('.main-nav');
+    if (menuToggle && mainNav) {
+      menuToggle.addEventListener('click', () => {
+        const isOpen = mainNav.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.textContent = isOpen ? '×' : '☰';
+      });
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Aggiornamento reattivo per cambio lingua
+    function updateCatalogLanguage(lang) {
+      if (!window.COURSES_I18N) return;
+      const cI18n = window.COURSES_I18N;
+      const labels = cI18n.labels[lang] || cI18n.labels.it;
+
+      // Aggiorna breadcrumbs e titoli filtri
+      document.querySelectorAll('[data-i18n-cat]').forEach(el => {
+        const k = el.dataset.i18nCat;
+        if (labels && labels[k]) el.innerHTML = labels[k];
+      });
+
+      // Aggiorna select Formato
+      const optAllFmt = filterFormat ? filterFormat.querySelector('option[value="all"]') : null;
+      const optBox = filterFormat ? filterFormat.querySelector('option[value="box"]') : null;
+      const optMonth = filterFormat ? filterFormat.querySelector('option[value="mensile"]') : null;
+      const optBdl = filterFormat ? filterFormat.querySelector('option[value="bundle"]') : null;
+      if (optAllFmt && labels && labels.optAllFormats) optAllFmt.textContent = labels.optAllFormats;
+      if (optBox && labels && labels.optBox) optBox.textContent = labels.optBox;
+      if (optMonth && labels && labels.optMonthly) optMonth.textContent = labels.optMonthly;
+      if (optBdl && labels && labels.optBundles) optBdl.textContent = labels.optBundles;
+
+      // Aggiorna select Livello
+      const optAllLvl = filterLevel ? filterLevel.querySelector('option[value="all"]') : null;
+      const optBeg = filterLevel ? filterLevel.querySelector('option[value="principiante"]') : null;
+      const optInt = filterLevel ? filterLevel.querySelector('option[value="intermedio"]') : null;
+      const optAdv = filterLevel ? filterLevel.querySelector('option[value="avanzato"]') : null;
+      if (optAllLvl && labels && labels.optAllLevels) optAllLvl.textContent = labels.optAllLevels;
+      if (optBeg && labels && labels.optBeginner) optBeg.textContent = labels.optBeginner;
+      if (optInt && labels && labels.optIntermediate) optInt.textContent = labels.optIntermediate;
+      if (optAdv && labels && labels.optAdvanced) optAdv.textContent = labels.optAdvanced;
+
+      // Aggiorna select Ambiente
+      const optAllEnv = filterEnv ? filterEnv.querySelector('option[value="all"]') : null;
+      const optHyb = filterEnv ? filterEnv.querySelector('option[value="ibrido"]') : null;
+      const optInd = filterEnv ? filterEnv.querySelector('option[value="indoor"]') : null;
+      const optOut = filterEnv ? filterEnv.querySelector('option[value="outdoor"]') : null;
+      if (optAllEnv && labels && labels.optAllEnvironments) optAllEnv.textContent = labels.optAllEnvironments;
+      if (optHyb && labels && labels.optHybrid) optHyb.textContent = labels.optHybrid;
+      if (optInd && labels && labels.optIndoor) optInd.textContent = labels.optIndoor;
+      if (optOut && labels && labels.optOutdoor) optOut.textContent = labels.optOutdoor;
+
+      // Rigenera le card nella nuova lingua
+      renderCatalogGrid();
+      applyFilters();
+    }
+
+    // Caricamento Dati Dinamici da Google Fogli (Live Remote Sync)
+    function loadCoursesFromGoogleSheet() {
+      const cfg = window.COURSES_CONFIG;
+      if (!cfg || !cfg.enableLiveSync || !cfg.googleSheetId) {
+        console.log('[CoachingOnline] GoogleSheetId non configurato in courses-config.js. Utilizzo dati locali di backup.');
+        checkUrlCourseParam();
+        return;
+      }
+
+      const sheetId = cfg.googleSheetId.trim();
+      const sheetNameParam = cfg.sheetName ? '&sheet=' + encodeURIComponent(cfg.sheetName.trim()) : '';
+      const callbackName = 'coc_gviz_callback_' + Math.floor(Math.random() * 1000000);
+
+      let isDone = false;
+      const timeoutMs = cfg.timeoutMs || 5000;
+      const timeoutId = setTimeout(() => {
+        if (!isDone) {
+          isDone = true;
+          console.warn('[CoachingOnline] Timeout Google Fogli (' + timeoutMs + 'ms). Mantengo catalogo locale di backup.');
+          try { delete window[callbackName]; } catch (e) {}
+          const oldScript = document.getElementById(callbackName);
+          if (oldScript) oldScript.remove();
+          checkUrlCourseParam();
+        }
+      }, timeoutMs);
+
+      window[callbackName] = function(json) {
+        if (isDone) return;
+        isDone = true;
+        clearTimeout(timeoutId);
+
+        try {
+          if (json && json.table) {
+            const remoteCourses = parseGoogleSheetResponse(json.table);
+            if (Array.isArray(remoteCourses) && remoteCourses.length > 0) {
+              coursesData = remoteCourses;
+              console.log('✓ [CoachingOnline] Sincronizzati con successo ' + remoteCourses.length + ' pacchetti in tempo reale da Google Fogli.');
+              renderCatalogGrid();
+              applyFilters();
+              checkUrlCourseParam();
+            } else {
+              console.warn('[CoachingOnline] Nessuna riga valida trovata nel foglio Google. Mantengo catalogo locale.');
+              checkUrlCourseParam();
+            }
+          }
+        } catch (err) {
+          console.error('[CoachingOnline] Errore elaborazione Google Fogli:', err);
+          checkUrlCourseParam();
+        } finally {
+          try { delete window[callbackName]; } catch (e) {}
+          const scriptEl = document.getElementById(callbackName);
+          if (scriptEl) scriptEl.remove();
+        }
+      };
+
+      // Caricamento JSONP (immune da blocchi CORS su file:// e domini statici)
+      const script = document.createElement('script');
+      script.id = callbackName;
+      script.src = 'https://docs.google.com/spreadsheets/d/' + sheetId + '/gviz/tq?tqx=out:json;responseHandler:' + callbackName + sheetNameParam + '&nocache=' + Date.now();
+      script.onerror = function() {
+        if (!isDone) {
+          isDone = true;
+          clearTimeout(timeoutId);
+          console.warn('[CoachingOnline] Impossibile contattare Google Fogli (offline o blocco rete). Attivo catalogo locale di backup.');
+          try { delete window[callbackName]; } catch (e) {}
+          script.remove();
+          checkUrlCourseParam();
+        }
+      };
+
+      document.head.appendChild(script);
+    }
+
+    window.addEventListener('coc:languageChanged', (e) => {
+      const lang = (e.detail && e.detail.lang) || (window.I18n ? window.I18n.getCurrentLang() : 'it');
+      updateCatalogLanguage(lang);
+      if (modal.classList.contains('open') && currentOpenCourseId) {
+        const item = coursesData.find(c => c.id === currentOpenCourseId);
+        if (item) renderModalContent(item);
+      }
+    });
+
+    const initCatLang = window.I18n ? window.I18n.getCurrentLang() : 'it';
+    updateCatalogLanguage(initCatLang);
+
+    // Avvia la sincronizzazione da Google Fogli
+    loadCoursesFromGoogleSheet();
+  </script>
+</body>
+</html>

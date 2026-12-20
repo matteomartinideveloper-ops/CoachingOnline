@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0f16">
+  <meta name="description" content="Coaching Online Ciclismo con Daniel Rocchi: preparazione atletica per ciclisti, tabelle personalizzate, test FTP, allenamenti indoor e outdoor, functional training e biomeccanica.">
+  <title>Coaching Online Ciclismo | Daniel Rocchi — Cycling Performance</title>
+  <link rel="icon" type="image/png" href="image/logo-dragon-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalog.css">
+  <script src="i18n.js"></script>
+  <script src="courses-config.js"></script>
+  <script src="courses-i18n.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Coaching Online Ciclismo home">
+      <div class="brand-logo-wrap">
+        <img class="brand-dragon-logo" src="image/logo-dragon-mark.png" alt="Logo Coaching Online Ciclismo" width="54" height="54">
+      </div>
+      <div class="brand-text">
+        <span class="brand-title" data-i18n="brand_title">COACHING ONLINE</span>
+        <span class="brand-sub" data-i18n="brand_sub">CICLISMO</span>
+      </div>
+    </a>
+    <div class="header-actions">
+      <div class="lang-selector" id="lang-selector">
+        <button class="lang-btn" id="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Seleziona lingua">
+          <span class="lang-flag-icon" id="lang-current-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="6" height="12" fill="#009246"/><rect x="6" width="6" height="12" fill="#ffffff"/><rect x="12" width="6" height="12" fill="#ce2b37"/></svg></span>
+          <span class="lang-current-code" id="lang-current-code">IT</span>
+          <svg class="lang-arrow" viewBox="0 0 8 5" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <ul class="lang-dropdown" id="lang-dropdown" role="listbox" aria-label="Lingue disponibili">
+          <li role="option" data-lang="it" class="is-selected"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="6" height="12" fill="#009246"/><rect x="6" width="6" height="12" fill="#ffffff"/><rect x="12" width="6" height="12" fill="#ce2b37"/></svg></span> <span class="opt-name">Italiano</span> <span class="opt-code">IT</span></li>
+          <li role="option" data-lang="en"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><clipPath id="uk-flag-clip"><rect width="18" height="12" rx="1.5"/></clipPath><g clip-path="url(#uk-flag-clip)"><rect width="18" height="12" fill="#012169"/><path d="M0,0 L18,12 M18,0 L0,12" stroke="#ffffff" stroke-width="2.6"/><path d="M0,0 L18,12 M18,0 L0,12" stroke="#C8102E" stroke-width="1.3"/><path d="M9,0 V12 M0,6 H18" stroke="#ffffff" stroke-width="4.2"/><path d="M9,0 V12 M0,6 H18" stroke="#C8102E" stroke-width="2.4"/></g></svg></span> <span class="opt-name">English</span> <span class="opt-code">EN</span></li>
+          <li role="option" data-lang="de"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="18" height="4" fill="#000000"/><rect y="4" width="18" height="4" fill="#DD0000"/><rect y="8" width="18" height="4" fill="#FFCE00"/></svg></span> <span class="opt-name">Deutsch</span> <span class="opt-code">DE</span></li>
+          <li role="option" data-lang="fr"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="6" height="12" fill="#002395"/><rect x="6" width="6" height="12" fill="#ffffff"/><rect x="12" width="6" height="12" fill="#ED2939"/></svg></span> <span class="opt-name">Français</span> <span class="opt-code">FR</span></li>
+        </ul>
+      </div>
+      <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false">☰</button>
+    </div>
+    <nav class="main-nav" aria-label="Navigazione principale">
+      <a href="#servizi" data-i18n="nav_services">Servizi</a>
+      <a href="#calcolatore-ftp" class="nav-highlight" data-i18n="nav_calc">Calcolo Zone FTP</a>
+      <a href="#percorsi" data-i18n="nav_courses">Percorsi</a>
+      <a href="tutti-i-pacchetti.html" class="nav-catalog-link"><span data-i18n="nav_catalog">Tutti i Corsi</span> <span>✳</span></a>
+      <a href="faq.html" data-i18n="nav_faq">FAQ</a>
+      <a href="#coach" data-i18n="nav_coach">Il coach</a>
+      <a href="area-atleta.html" data-i18n="nav_portal">Area Riservata</a>
+      <a class="nav-cta" href="#calcolatore-ftp"><span data-i18n="nav_free_week">Settimana Gratis</span> <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="pulse"></span> <span data-i18n="hero_eyebrow">CYCLING PERFORMANCE · PERSONAL COACHING</span></p>
+        <h1 data-i18n="hero_title">ALLENA IL TUO<br><span>POTENZIALE.</span></h1>
+        <p class="hero-copy" data-i18n="hero_copy">Il tuo prossimo livello non è una questione di fortuna.<br class="desktop-only"> È metodo, costanza e allenamento costruito su di te.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#calcolatore-ftp" data-i18n="hero_cta_calc">CALCOLA ZONE FTP + 7 GG GRATIS <span>↗</span></a>
+          <a class="button button-ghost" href="#percorsi" data-i18n="hero_cta_courses">SCOPRI I PERCORSI <span>↓</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-item"><strong>FTP</strong><span data-i18n="hero_proof_ftp">Test e analisi</span></div>
+          <div class="proof-item"><strong>360°</strong><span data-i18n="hero_proof_360">Preparazione completa</span></div>
+          <div class="proof-item"><strong>1:1</strong><span data-i18n="hero_proof_1to1">Approccio personale</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" id="hero-wheel-carousel" aria-label="Ruota interattiva con grafici FTP, tabella Coaching Ciclismo e Functional Training">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit-axis-45"></div>
+        <div class="wheel" id="hero-wheel-rotor">
+          <div class="wheel-inner"></div>
+          <div class="wheel-hub"></div>
+          <span class="spoke s1"></span><span class="spoke s2"></span><span class="spoke s3"></span><span class="spoke s4"></span>
+          <span class="spoke s5"></span><span class="spoke s6"></span><span class="spoke s7"></span><span class="spoke s8"></span>
+        </div>
+
+        <div class="wheel-cards-track">
+          <!-- Slide 01: Grafico FTP -->
+          <article class="wheel-card is-active" data-slide-index="0" data-target-modal="ftp" tabindex="0" role="button" aria-label="Grafico Test FTP — clicca per aprire i dettagli">
+            <div class="wheel-card-head">
+              <img src="image/service-ftp.png" alt="Test FTP">
+              <div class="wheel-card-meta">
+                <span class="wheel-card-kicker" data-i18n="wheel_card1_kicker">01 / POWER METER</span>
+                <h4 data-i18n="wheel_card1_title">GRAFICO TEST FTP</h4>
+                <span class="wheel-card-pill" data-i18n="wheel_card1_pill">+28W · +24% PEAK</span>
+              </div>
+            </div>
+            <div class="wheel-card-graphic">
+              <svg viewBox="0 0 260 82" aria-hidden="true">
+                <defs>
+                  <linearGradient id="heroFtpGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#ff5500" stop-opacity="0.45"/>
+                    <stop offset="100%" stop-color="#ff5500" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <line x1="24" y1="16" x2="250" y2="16" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 3"/>
+                <line x1="24" y1="42" x2="250" y2="42" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 3"/>
+                <line x1="24" y1="66" x2="250" y2="66" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 3"/>
+                <text x="2" y="19" fill="#8a8a90" font-size="7" font-family="Inter">310W</text>
+                <text x="2" y="45" fill="#8a8a90" font-size="7" font-family="Inter">280W</text>
+                <text x="2" y="69" fill="#8a8a90" font-size="7" font-family="Inter">250W</text>
+                <polyline fill="none" stroke="#52535a" stroke-width="1.5" stroke-dasharray="4 3" points="30,64 95,60 165,56 242,52"/>
+                <polygon fill="url(#heroFtpGrad)" points="30,64 95,48 165,31 242,13 242,74 30,74"/>
+                <polyline fill="none" stroke="#ff5500" stroke-width="2.5" points="30,64 95,48 165,31 242,13"/>
+                <circle cx="30" cy="64" r="3" fill="#ff5500"/>
+                <circle cx="95" cy="48" r="3" fill="#ff5500"/>
+                <circle cx="165" cy="31" r="3" fill="#ff5500"/>
+                <circle cx="242" cy="13" r="4" fill="#fff" stroke="#ff5500" stroke-width="2.5"/>
+              </svg>
+            </div>
+            <div class="wheel-card-footer">
+              <span><strong>310 W</strong> SOGLIA FTP</span>
+              <span><strong>4.4</strong> W/KG</span>
+              <span class="wheel-card-cta" data-i18n="wheel_card_open">APRI ↗</span>
+            </div>
+          </article>
+
+          <!-- Slide 02: Tabella Coaching Ciclismo -->
+          <article class="wheel-card is-next" data-slide-index="1" data-target-modal="coaching" tabindex="0" role="button" aria-label="Tabella Coaching Ciclismo — clicca per aprire i dettagli">
+            <div class="wheel-card-head">
+              <img src="image/service-coaching.png" alt="Coaching Ciclismo">
+              <div class="wheel-card-meta">
+                <span class="wheel-card-kicker" data-i18n="wheel_card2_kicker">02 / TRAINING PLAN</span>
+                <h4 data-i18n="wheel_card2_title">TABELLA CICLISMO</h4>
+                <span class="wheel-card-pill" data-i18n="wheel_card2_pill">MICRO-CICLO 7 GG</span>
+              </div>
+            </div>
+            <div class="wheel-card-graphic">
+              <div class="mini-plan-table">
+                <div class="mini-plan-row">
+                  <span class="mini-day" data-i18n="wheel_day_tue">MAR</span> <span class="mini-work" data-i18n="wheel_work_tue">4×8' Soglia FTP</span>
+                  <span class="mini-zone z-hot">Z4</span>
+                  <div class="mini-bar"><i style="width:84%"></i></div>
+                </div>
+                <div class="mini-plan-row">
+                  <span class="mini-day" data-i18n="wheel_day_thu">GIO</span> <span class="mini-work" data-i18n="wheel_work_thu">Sprint & Agilità</span>
+                  <span class="mini-zone z-mid">Z3/Z6</span>
+                  <div class="mini-bar"><i style="width:72%"></i></div>
+                </div>
+                <div class="mini-plan-row">
+                  <span class="mini-day" data-i18n="wheel_day_sat">SAB</span> <span class="mini-work" data-i18n="wheel_work_sat">Salita SweetSpot</span>
+                  <span class="mini-zone z-hot">Z3-Z4</span>
+                  <div class="mini-bar"><i style="width:94%"></i></div>
+                </div>
+                <div class="mini-plan-row">
+                  <span class="mini-day" data-i18n="wheel_day_sun">DOM</span> <span class="mini-work" data-i18n="wheel_work_sun">Lungo Aerobico</span>
+                  <span class="mini-zone z-easy">Z2</span>
+                  <div class="mini-bar"><i style="width:62%"></i></div>
+                </div>
+              </div>
+            </div>
+            <div class="wheel-card-footer">
+              <span><strong>540</strong> TSS / SET</span>
+              <span><strong>100%</strong> SU MISURA</span>
+              <span class="wheel-card-cta" data-i18n="wheel_card_open">APRI ↗</span>
+            </div>
+          </article>
+
+          <!-- Slide 03: Tabella Functional -->
+          <article class="wheel-card is-prev" data-slide-index="2" data-target-modal="functional" tabindex="0" role="button" aria-label="Tabella Functional e Core — clicca per aprire i dettagli">
+            <div class="wheel-card-head">
+              <img src="image/service-functional.png" alt="Functional Training">
+              <div class="wheel-card-meta">
+                <span class="wheel-card-kicker" data-i18n="wheel_card3_kicker">03 / CORE & STRENGTH</span>
+                <h4 data-i18n="wheel_card3_title">SCHEDA FUNCTIONAL</h4>
+                <span class="wheel-card-pill" data-i18n="wheel_card3_pill">STABILITÀ & FORZA</span>
+              </div>
+            </div>
+            <div class="wheel-card-graphic">
+              <div class="mini-plan-table">
+                <div class="mini-plan-row">
+                  <span class="mini-day">A1</span>
+                  <span class="mini-work" data-i18n="wheel_func_1">Plank Isometrico Core</span>
+                  <span class="mini-zone z-hot">4×60"</span>
+                  <div class="mini-bar"><i style="width:95%"></i></div>
+                </div>
+                <div class="mini-plan-row">
+                  <span class="mini-day">A2</span>
+                  <span class="mini-work" data-i18n="wheel_func_2">Kettlebell Swing Hip</span>
+                  <span class="mini-zone z-mid">4×15</span>
+                  <div class="mini-bar"><i style="width:88%"></i></div>
+                </div>
+                <div class="mini-plan-row">
+                  <span class="mini-day">B1</span>
+                  <span class="mini-work" data-i18n="wheel_func_3">Bulgarian Split Squat</span>
+                  <span class="mini-zone z-hot">3×10</span>
+                  <div class="mini-bar"><i style="width:85%"></i></div>
+                </div>
+                <div class="mini-plan-row">
+                  <span class="mini-day">B2</span>
+                  <span class="mini-work" data-i18n="wheel_func_4">Anti-Rotation Pallof</span>
+                  <span class="mini-zone z-easy">3×12</span>
+                  <div class="mini-bar"><i style="width:90%"></i></div>
+                </div>
+              </div>
+            </div>
+            <div class="wheel-card-footer">
+              <span><strong>-35%</strong> FATICA LOMBARE</span>
+              <span><strong>+14%</strong> TORQUE</span>
+              <span class="wheel-card-cta" data-i18n="wheel_card_open">APRI ↗</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="visual-tag tag-top"><span class="tag-dot"></span> <span data-i18n="wheel_orbit_tag">45° ORBIT TELEMETRY · 2S AUTO</span></div>
+        <div class="visual-tag tag-bottom">
+          <span class="tag-number" id="hero-slide-number">01</span>
+          <span id="hero-slide-label" data-i18n="wheel_slide1_label">TEST FTP &<br>CURVA POTENZA</span>
+          <div class="hero-wheel-dots" role="tablist" aria-label="Seleziona scheda ruota">
+            <button type="button" class="wheel-dot active" data-wheel-dot="0" aria-label="Mostra Grafico FTP"></button>
+            <button type="button" class="wheel-dot" data-wheel-dot="1" aria-label="Mostra Tabella Ciclismo"></button>
+            <button type="button" class="wheel-dot" data-wheel-dot="2" aria-label="Mostra Scheda Functional"></button>
+          </div>
+        </div>
+        <div class="visual-slash"></div>
+      </div>
+      <div class="hero-bottom"><span data-i18n="url_domain">COACHINGONLINECICLISMO.IT</span><span data-i18n="hero_strip_perf">PERFORMANCE STARTS HERE — 01 / 04</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Aree di allenamento">
+      <div>CYCLING COACHING <span>✳</span> TEST FTP <span>✳</span> INDOOR TRAINING <span>✳</span> OUTDOOR PERFORMANCE <span>✳</span> CORE & STRENGTH <span>✳</span> BIOMECCANICA <span>✳</span></div>
+    </section>
+
+    
+
+    <section class="section services-section" id="servizi">
+      <div class="section-label" data-i18n="services_num"><span>01</span> / AREE DI LAVORO</div>
+      <div class="section-heading">
+        <div><p class="eyebrow">PREPARAZIONE A 360 GRADI</p><h2 data-i18n="services_heading_title">OGNI WATT<br><span>HA UNA DIREZIONE.</span></h2></div>
+        <p class="heading-note" data-i18n="services_heading_note">Dal test alla strada, dalla potenza alla stabilità: scegli il servizio più adatto al tuo momento.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card service-featured" data-modal-service="coaching" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="service-top" data-i18n="service1_top"><span>01</span><span>CYCLING</span></div>
+          <div class="service-thumb">
+            <img src="image/service-coaching.png" alt="Coaching Ciclismo — tabella di allenamento e performance su strada" loading="lazy">
+            <div class="service-symbol symbol-bike">↗</div>
+          </div>
+          <h3 data-i18n="service1_title">COACHING<br>CICLISMO</h3>
+          <p data-i18n="service1_desc">Programmazione personalizzata per migliorare performance, continuità e gestione dei carichi.</p>
+          <span class="service-link" data-i18n="service_card_link">ESPLORA DATI E METODO <span>↗</span></span>
+        </article>
+        <article class="service-card" data-modal-service="ftp" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="service-top" data-i18n="service2_top"><span>02</span><span>POWER</span></div>
+          <div class="service-thumb">
+            <img src="image/service-ftp.png" alt="Test FTP e Analisi — valutazione potenza e zone di lavoro" loading="lazy">
+            <div class="service-symbol">⌁</div>
+          </div>
+          <h3 data-i18n="service2_title">TEST FTP<br>& ANALISI</h3>
+          <p data-i18n="service2_desc">Valutazione della potenza e indicazioni per impostare zone e intensità di lavoro.</p>
+          <span class="service-link" data-i18n="service_card_link">ESPLORA DATI E METODO <span>↗</span></span>
+        </article>
+        <article class="service-card" data-modal-service="indoor-outdoor" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="service-top" data-i18n="service3_top"><span>03</span><span>INDOOR / OUTDOOR</span></div>
+          <div class="service-thumb">
+            <img src="image/service-indoor-outdoor.png" alt="Rulli e Allenamenti Outdoor — sedute strutturate" loading="lazy">
+            <div class="service-symbol">◌</div>
+          </div>
+          <h3 data-i18n="service3_title">RULLI E<br>ALLENAMENTI OUTDOOR</h3>
+          <p data-i18n="service3_desc">Sedute strutturate per sfruttare al meglio il tempo, dentro e fuori casa.</p>
+          <span class="service-link" data-i18n="service_card_link">ESPLORA DATI E METODO <span>↗</span></span>
+        </article>
+        <article class="service-card" data-modal-service="functional" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="service-top" data-i18n="service4_top"><span>04</span><span>STRENGTH</span></div>
+          <div class="service-thumb">
+            <img src="image/service-functional.png" alt="Functional e Core Training — esercizi di forza e stabilità in palestra" loading="lazy">
+            <div class="service-symbol">✳</div>
+          </div>
+          <h3 data-i18n="service4_title">FUNCTIONAL<br>& CORE TRAINING</h3>
+          <p data-i18n="service4_desc">Forza, controllo e stabilità come supporto alla prestazione in bicicletta.</p>
+          <span class="service-link" data-i18n="service_card_link">ESPLORA DATI E METODO <span>↗</span></span>
+        </article>
+        <article class="service-card" data-modal-service="biomeccanica" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="service-top" data-i18n="service5_top"><span>05</span><span>POSITION</span></div>
+          <div class="service-thumb">
+            <img src="image/service-biomeccanica.png" alt="Consulenza Biomeccanica — bike fitting e posizione in sella" loading="lazy">
+            <div class="service-symbol">⌖</div>
+          </div>
+          <h3 data-i18n="service5_title">CONSULENZA<br>BIOMECCANICA</h3>
+          <p data-i18n="service5_desc">Un confronto sulla posizione in sella per lavorare su comfort ed efficienza.</p>
+          <span class="service-link" data-i18n="service_card_link">ESPLORA DATI E METODO <span>↗</span></span>
+        </article>
+        <article class="service-card service-quote"><span class="quote-mark">“</span><p data-i18n="service_quote_text">Il piano migliore è quello che riesci a seguire, misurare e migliorare.</p><span class="quote-caption" data-i18n="service_quote_caption">IL PRINCIPIO COACHING ONLINE CICLISMO</span></article>
+      </div>
+    </section>
+
+    
+
+    <section class="section lead-magnet-section" id="calcolatore-ftp">
+      <div class="section-label" data-i18n="calc_num"><span>02</span> / CALCOLO ZONE FTP</div>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="calc_eyebrow">STRUMENTO GRATUITO PER CICLISTI TIME-CRUNCHED</p>
+          <h2 data-i18n="calc_title">CALCOLA LE TUE <span>7 ZONE</span><br>E SCARICA 1 SETTIMANA <span>GRATIS</span>.</h2>
+        </div>
+        <p class="heading-note" data-i18n="calc_lead">Inserisci la tua FTP (o i Watt medi dell'ultimo test di 20 minuti) e il tuo peso. Calcola istantaneamente le tue 7 zone di potenza, il tuo rapporto Watt/Kg e sblocca gratis la <strong>Tabella Settimanale Time-Crunched (Rulli + Uscita Weekend)</strong>.</p>
+      </div>
+
+      <div class="calc-grid">
+        <div class="calc-panel calc-inputs">
+          <div class="calc-panel-head">
+            <span class="calc-step-tag" data-i18n="calc_step1_tag">STEP 01 · I TUOI DATI</span>
+            <span class="calc-badge" data-i18n="calc_badge_telemetry">LIVE TELEMETRY</span>
+          </div>
+
+          <div class="calc-mode-switch" role="tablist" aria-label="Modalità inserimento potenza">
+            <button type="button" class="calc-mode-btn active" data-calc-mode="ftp" data-i18n="calc_btn_ftp_mode">CONOSCO LA MIA FTP</button>
+            <button type="button" class="calc-mode-btn" data-calc-mode="test20" data-i18n="calc_btn_test20_mode">HO I WATT SUI 20 MINUTI</button>
+          </div>
+
+          <div class="calc-field-group">
+            <label for="calc-watts" id="calc-watts-label" data-i18n="calc_label_watts">LA TUA SOGLIA FTP ATTUALE (WATT)</label>
+            <div class="calc-input-row">
+              <input type="range" id="calc-watts-range" min="120" max="420" step="1" value="250">
+              <div class="calc-num-box">
+                <input type="number" id="calc-watts" min="100" max="500" value="250">
+                <span>W</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-field-group">
+            <label for="calc-weight" data-i18n="calc_label_weight">IL TUO PESO CORPOREO (KG)</label>
+            <div class="calc-input-row">
+              <input type="range" id="calc-weight-range" min="45" max="115" step="0.5" value="72">
+              <div class="calc-num-box">
+                <input type="number" id="calc-weight" min="40" max="140" step="0.5" value="72">
+                <span>KG</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-field-group">
+            <label for="calc-hours" data-i18n="calc_label_hours">TEMPO DISPONIBILE A SETTIMANA</label>
+            <select id="calc-hours">
+              <option value="4-6h" data-i18n="calc_opt_hours_1">4 – 6 ore/settimana (2 Rulli + 1 Uscita Weekend)</option>
+              <option value="6-8h" selected data-i18n="calc_opt_hours_2">6 – 8 ore/settimana (2-3 Rulli + 1-2 Uscite Weekend)</option>
+              <option value="8-10h" data-i18n="calc_opt_hours_3">8 – 10 ore/settimana (Time-Crunched Evoluto)</option>
+              <option value="10h+" data-i18n="calc_opt_hours_4">Oltre 10 ore/settimana (Agonista / Granfondo)</option>
+            </select>
+          </div>
+
+          <div class="calc-kpis">
+            <div class="calc-kpi-card">
+              <span class="kpi-label" data-i18n="calc_kpi_ftp_lbl">FTP STIMATA</span>
+              <strong id="kpi-ftp">250 W</strong>
+              <span class="kpi-sub" data-i18n="calc_kpi_ftp_sub">100% Soglia Funzionale</span>
+            </div>
+            <div class="calc-kpi-card kpi-highlight">
+              <span class="kpi-label" data-i18n="calc_kpi_wkg_lbl">RAPPORTO POTENZA/PESO</span>
+              <strong id="kpi-wkg">3.47 W/kg</strong>
+              <span class="kpi-sub" id="kpi-level">LIVELLO: AMATORE EVOLUTO</span>
+            </div>
+            <div class="calc-kpi-card">
+              <span class="kpi-label" data-i18n="calc_kpi_ss_lbl">SWEET SPOT TARGET</span>
+              <strong id="kpi-sweetspot">220–238 W</strong>
+              <span class="kpi-sub" data-i18n="calc_kpi_ss_sub">88% – 95% FTP (Alta Resa)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-panel calc-results">
+          <div class="calc-panel-head">
+            <span class="calc-step-tag" data-i18n="calc_step2_tag">STEP 02 · LE TUE 7 ZONE DI POTENZA (COGGAN)</span>
+            <span class="calc-badge" data-i18n="calc_zones_badge">CALIBRATE AL WATT</span>
+          </div>
+
+          <div class="zones-table-wrap">
+            <table class="zones-table" aria-label="Tabella delle 7 zone di potenza calcolate">
+              <thead>
+                <tr>
+                  <th data-i18n="calc_col_zone">ZONA</th>
+                  <th data-i18n="calc_col_name_physio">NOME FISIOLOGICO</th>
+                  <th data-i18n="calc_col_pct">% FTP</th>
+                  <th data-i18n="calc_col_range_watt">RANGE WATT</th>
+                </tr>
+              </thead>
+              <tbody id="zones-tbody">
+                <!-- Popolato in tempo reale da script.js -->
+              </tbody>
+            </table>
+          </div>
+
+          <form class="lead-capture-box" id="lead-magnet-form">
+            <div class="lead-box-header">
+              <span class="lead-gift-pill" data-i18n="calc_lead_bonus_pill">🎁 BONUS GRATUITO INCLUSO</span>
+              <h3 data-i18n="calc_dl_title">RICEVI LA TUA 1 SETTIMANA PRONTA <span class="orange">GRATIS</span></h3>
+            </div>
+            <div class="lead-inputs-grid">
+              <input type="text" id="lead-name" name="name" placeholder="Il tuo nome" data-i18n-placeholder="calc_dl_name_placeholder" required>
+              <input type="email" id="lead-email" name="email" placeholder="La tua email migliore" data-i18n-placeholder="calc_dl_email_placeholder" required>
+              <button type="submit" class="button button-primary lead-submit-btn" data-i18n="calc_dl_btn">SCARICA TABELLA GRATIS <span>↗</span></button>
+            </div>
+            <div class="lead-success-banner" id="lead-success-banner" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section packages-section" id="percorsi">
+      <div class="section-label" data-i18n="courses_num"><span>03</span> / PERCORSI DI ALLENAMENTO</div>
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="courses_eyebrow">UN MESE ALLA VOLTA, CON UN OBIETTIVO</p><h2 data-i18n="courses_title">SCEGLI IL TUO<br><span>PROSSIMO STEP.</span></h2></div>
+        <p class="heading-note" data-i18n="courses_heading_note">I percorsi sono pensati per una durata iniziale di un mese. Contenuti, modalità di rinnovo e prezzo vengono confermati insieme prima dell'attivazione.</p>
+      </div>
+      <div class="packages-grid">
+        <article class="package-card">
+          <div class="package-card-img">
+            <img src="image/card-ftp.png" alt="FTP & Power Coaching - Indoor Smart Trainer" loading="lazy">
+            <span class="package-card-img-badge" data-i18n="pkg1_badge">⚡ INDOOR & SMART TRAINER</span>
+          </div>
+          <span class="package-watermark" aria-hidden="true">01</span>
+          <div class="package-top">
+            <span class="package-step" data-i18n="pkg1_step">01 / START</span>
+            <span class="package-badge-pill" data-i18n="pkg1_pill">TEST & ZONE</span>
+          </div>
+
+          <div class="package-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 78">
+              <defs>
+                <linearGradient id="pkgGrad1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#ff5500" stop-opacity="0.4"/>
+                  <stop offset="100%" stop-color="#ff5500" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <line x1="0" y1="20" x2="280" y2="20" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3"/>
+              <line x1="0" y1="50" x2="280" y2="50" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3"/>
+              <polygon fill="url(#pkgGrad1)" points="10,64 65,54 120,42 175,30 235,16 268,12 268,72 10,72"/>
+              <polyline fill="none" stroke="#ff5500" stroke-width="2.5" points="10,64 65,54 120,42 175,30 235,16 268,12"/>
+              <circle cx="120" cy="42" r="3.5" fill="#ff5500"/>
+              <circle cx="235" cy="16" r="3.5" fill="#ff5500"/>
+              <circle cx="268" cy="12" r="4.5" fill="#fff" stroke="#ff5500" stroke-width="2.5"/>
+              <text x="12" y="15" fill="#9a9aa0" font-size="8" font-weight="700" font-family="Inter" letter-spacing="1">CURVA POTENZA · Z1–Z7</text>
+              <text x="208" y="66" fill="#ff5500" font-size="9" font-weight="800" font-family="Inter">FTP TARGET</text>
+            </svg>
+          </div>
+
+          <h3>FTP & POWER</h3>
+          <p class="package-subtitle" data-i18n="pkg1_sub">Misura. Comprendi. Migliora.</p>
+
+          <div class="package-tags">
+            <span data-i18n="pkg1_b1">⚡ ANALISI WATT</span>
+            <span data-i18n="pkg1_b2">7 ZONE</span>
+          </div>
+
+          <ul class="package-features">
+            <li data-i18n="pkg1_f1">Protocollo e supporto per test FTP</li>
+            <li data-i18n="pkg1_f2">Calibrazione precisa delle zone di lavoro</li>
+            <li data-i18n="pkg1_f3">Analisi curva di potenza e punti di forza</li>
+            <li data-i18n="pkg1_f4">Impostazione obiettivi per il mese</li>
+          </ul>
+
+          <div class="package-price-box">
+            <div class="price-meta">
+              <span class="price-label" data-i18n="pkg_price_label">ABBONAMENTO MENSILE</span>
+              <span class="price-note" data-i18n="pkg1_price_note">Nessun vincolo annuale</span>
+            </div>
+            <div class="price-value"><strong>29.9</strong><span class="price-currency">€<small data-i18n="pkg_per_month">/mese</small></span></div>
+          </div>
+
+          <button type="button" class="button button-outline" data-stripe-package="ftp-power" data-i18n="pkg_cta_activate">ATTIVA IL PERCORSO <span>↗</span></button>
+        </article>
+
+        <article class="package-card package-highlight">
+          <div class="popular-tag" data-i18n="pkg2_popular">★ PIÙ SCELTO · PERCORSO COMPLETO</div>
+          <div class="package-card-img">
+            <img src="image/card-strada.png" alt="Cycling Coaching Personalizzato - Strada, Gravel e MTB" loading="lazy">
+            <span class="package-card-img-badge" data-i18n="pkg2_badge">🚴 STRADA, GRAVEL & MTB</span>
+          </div>
+          <span class="package-watermark" aria-hidden="true">02</span>
+          <div class="package-top">
+            <span class="package-step" data-i18n="pkg2_step">02 / PERFORMANCE</span>
+            <span class="package-badge-pill pill-hot" data-i18n="pkg2_pill">FULL COACHING 1:1</span>
+          </div>
+
+          <div class="package-visual visual-highlight" aria-hidden="true">
+            <svg viewBox="0 0 280 78">
+              <line x1="0" y1="24" x2="280" y2="24" stroke="rgba(255,91,36,0.22)" stroke-dasharray="3 3"/>
+              <!-- Blocchi allenamento strutturato -->
+              <rect x="12" y="46" width="24" height="24" fill="#29b37a" opacity="0.8"/>
+              <rect x="42" y="34" width="24" height="36" fill="#3b82f6" opacity="0.85"/>
+              <rect x="72" y="16" width="22" height="54" fill="#ff5500"/>
+              <rect x="100" y="42" width="16" height="28" fill="#29b37a" opacity="0.75"/>
+              <rect x="122" y="14" width="22" height="56" fill="#ff5500"/>
+              <rect x="150" y="42" width="16" height="28" fill="#29b37a" opacity="0.75"/>
+              <rect x="172" y="10" width="24" height="60" fill="#ff5500"/>
+              <rect x="202" y="28" width="32" height="42" fill="#f59e0b" opacity="0.9"/>
+              <rect x="240" y="48" width="28" height="22" fill="#29b37a" opacity="0.8"/>
+              <polyline fill="none" stroke="#ffffff" stroke-width="1.8" points="24,42 54,30 83,14 133,12 184,8 218,22 254,38"/>
+              <text x="12" y="13" fill="#ffe0d5" font-size="8" font-weight="800" font-family="Inter" letter-spacing="1">PERIODIZZAZIONE INDOOR + OUTDOOR</text>
+            </svg>
+          </div>
+
+          <h3>CYCLING COACHING</h3>
+          <p class="package-subtitle" data-i18n="pkg2_sub">Il tuo allenamento, con una direzione.</p>
+
+          <div class="package-tags">
+            <span data-i18n="pkg2_b1">🔥 PIANO SU MISURA</span>
+            <span data-i18n="pkg2_b2">INDOOR & ROAD</span>
+            <span data-i18n="pkg2_b3">CHECK COSTANTE</span>
+          </div>
+
+          <ul class="package-features">
+            <li data-i18n="pkg2_f1">Programmazione ciclismo 100% personalizzata</li>
+            <li data-i18n="pkg2_f2">Sedute strutturate indoor (rulli) e outdoor</li>
+            <li data-i18n="pkg2_f3">Analisi file di allenamento e gestione carichi</li>
+            <li data-i18n="pkg2_f4">Obiettivi mensili e verifica continua dei progressi</li>
+          </ul>
+
+          <div class="package-price-box">
+            <div class="price-meta">
+              <span class="price-label" data-i18n="pkg_price_label">ABBONAMENTO MENSILE</span>
+              <span class="price-note" data-i18n="pkg2_price_note">Supporto completo 360°</span>
+            </div>
+            <div class="price-value"><strong>59.9</strong><span class="price-currency">€<small data-i18n="pkg_per_month">/mese</small></span></div>
+          </div>
+
+          <button type="button" class="button button-primary" data-stripe-package="cycling-coaching" data-i18n="pkg_cta_activate">ATTIVA IL PERCORSO <span>↗</span></button>
+        </article>
+
+        <article class="package-card">
+          <div class="package-card-img">
+            <img src="image/card-functional.png" alt="Strength & Core Conditioning - Palestra e Corpo Libero" loading="lazy">
+            <span class="package-card-img-badge" data-i18n="pkg3_badge">🏋️ PALESTRA & CORE</span>
+          </div>
+          <span class="package-watermark" aria-hidden="true">03</span>
+          <div class="package-top">
+            <span class="package-step" data-i18n="pkg3_step">03 / COMPLEMENTARE</span>
+            <span class="package-badge-pill" data-i18n="pkg3_pill">CORE & FORZA</span>
+          </div>
+
+          <div class="package-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 78">
+              <text x="12" y="16" fill="#9a9aa0" font-size="8" font-weight="700" font-family="Inter" letter-spacing="1">STABILITY & TORQUE INDEX</text>
+              <!-- Barre orizzontali di stabilità e forza -->
+              <text x="12" y="34" fill="#3f4147" font-size="8" font-weight="700" font-family="Inter">CORE</text>
+              <rect x="52" y="26" width="214" height="7" fill="#e5e7eb"/>
+              <rect x="52" y="26" width="198" height="7" fill="#ff5500"/>
+              <text x="12" y="51" fill="#3f4147" font-size="8" font-weight="700" font-family="Inter">FORZA</text>
+              <rect x="52" y="43" width="214" height="7" fill="#e5e7eb"/>
+              <rect x="52" y="43" width="176" height="7" fill="#ff8559"/>
+              <text x="12" y="68" fill="#3f4147" font-size="8" font-weight="700" font-family="Inter">POSTURA</text>
+              <rect x="52" y="60" width="214" height="7" fill="#e5e7eb"/>
+              <rect x="52" y="60" width="204" height="7" fill="#29b37a"/>
+            </svg>
+          </div>
+
+          <h3 data-i18n="pkg3_title">STRENGTH & CORE</h3>
+          <p class="package-subtitle" data-i18n="pkg3_sub">Costruisci una base più solida.</p>
+
+          <div class="package-tags">
+            <span data-i18n="pkg3_b1">💪 STABILITÀ SELLA</span>
+            <span data-i18n="pkg3_b2">PREVENZIONE</span>
+          </div>
+
+          <ul class="package-features">
+            <li data-i18n="pkg3_f1">Schede di Functional Training specifiche per ciclisti</li>
+            <li data-i18n="pkg3_f2">Rinforzo Core, zona lombare e stabilità bacino</li>
+            <li data-i18n="pkg3_f3">Esercizi a corpo libero o con piccoli attrezzi</li>
+            <li data-i18n="pkg3_f4">Integrazione ottimale con le uscite in bici</li>
+          </ul>
+
+          <div class="package-price-box">
+            <div class="price-meta">
+              <span class="price-label" data-i18n="pkg_price_label">ABBONAMENTO MENSILE</span>
+              <span class="price-note" data-i18n="pkg3_price_note">Ideale come integrazione</span>
+            </div>
+            <div class="price-value"><strong>19.9</strong><span class="price-currency">€<small data-i18n="pkg_per_month">/mese</small></span></div>
+          </div>
+
+          <button type="button" class="button button-outline" data-stripe-package="strength-core" data-i18n="pkg_cta_activate">ATTIVA IL PERCORSO <span>↗</span></button>
+        </article>
+      </div>
+
+      <!-- Redirect al Catalogo Completo Tutti i Corsi & Pacchetti -->
+      <div class="packages-catalog-redirect">
+        <div class="redirect-content">
+          <div class="redirect-text">
+            <h3 data-i18n="cat_banner_title">CERCHI UN OBIETTIVO O UNA GARA SPECIFICA?</h3>
+            <p data-i18n="cat_banner_copy">Preparazioni mirate per Granfondo, Gravel e Rulli Indoor.</p>
+          </div>
+          <a class="button button-primary redirect-catalog-btn" href="tutti-i-pacchetti.html" data-i18n="cat_banner_cta">ESPLORA IL CATALOGO COMPLETO <span>↗</span></a>
+        </div>
+      </div>
+
+      <p class="package-disclaimer" data-i18n="courses_disclaimer">I 3 percorsi principali mostrati sopra sono abbonamenti mensili continuativi. Per le Box a obiettivo e tutti gli altri pacchetti consulta il catalogo completo.</p>
+    </section>
+
+    <section class="coach-section" id="coach">
+      <div class="coach-image">
+        <div class="coach-portrait-frame">
+          <img class="coach-photo" src="image/coach-daniel.png" alt="Daniel Rocchi — Coach e Preparatore Atletico" loading="lazy">
+          <div class="coach-badge-tag"><span class="tag-dot"></span> <span data-i18n="coach_badge_tag">DANIEL ROCCHI · HEAD COACH</span></div>
+        </div>
+        <div class="coach-monogram" aria-hidden="true">DR<span>.</span></div>
+        <div class="coach-image-caption" data-i18n="coach_img_caption">COACHING ONLINE CICLISMO / CYCLING PERFORMANCE</div>
+      </div>
+      <div class="coach-content">
+        <div class="section-label" data-i18n="coach_num"><span>04</span> / IL COACH</div>
+        <p class="eyebrow" data-i18n="coach_eyebrow">ATLETA · PREPARATORE ATLETICO QUALIFICATO</p>
+        <h2 data-i18n="coach_title">DANIEL<br><span>ROCCHI.</span></h2>
+        <p class="coach-intro" data-i18n="coach_intro_quote">Il ciclismo è fatto di passione, metodo e piccoli progressi ripetuti nel tempo.</p>
+        <p data-i18n="coach_p2">Con Coaching Online Ciclismo, Daniel Rocchi propone un approccio personalizzato alla preparazione: dall'analisi dei dati alla pianificazione degli allenamenti, con attenzione agli obiettivi e alla sostenibilità del percorso.</p>
+
+        <!-- Indicatori e Contatori Animati -->
+        <div class="coach-stats-grid">
+          <div class="coach-stat-card">
+            <span class="coach-stat-badge" data-i18n="coach_stat1_badge">COMMUNITY ONLINE</span>
+            <div class="coach-stat-val">
+              <span class="stat-prefix">+</span><strong class="coach-counter" data-target="300">0</strong>
+            </div>
+            <span class="coach-stat-label" data-i18n="coach_stat1_label">ATLETI SEGUITI ONLINE</span>
+            <p class="coach-stat-sub" data-i18n="coach_stat1_sub">Programmi personalizzati su misura in tutta Italia</p>
+          </div>
+
+          <div class="coach-stat-card stat-card-featured">
+            <span class="coach-stat-badge" data-i18n="coach_stat2_badge">FIDELIZZAZIONE</span>
+            <div class="coach-stat-val">
+              <span class="stat-prefix">+</span><strong class="coach-counter" data-target="100">0</strong>
+            </div>
+            <span class="coach-stat-label" data-i18n="coach_stat2_label">ALLENAMENTO ANNUALE COMPLETO</span>
+            <p class="coach-stat-sub" data-i18n="coach_stat2_sub">Stagioni continuative preparate con successo</p>
+          </div>
+
+          <div class="coach-stat-card">
+            <span class="coach-stat-badge" data-i18n="coach_stat3_badge">ESPERIENZA & METODO</span>
+            <div class="coach-stat-val">
+              <span class="stat-prefix">+</span><strong class="coach-counter" data-target="15">0</strong><span class="stat-suffix" data-i18n="coach_stat3_suffix"> ANNI</span>
+            </div>
+            <span class="coach-stat-label" data-i18n="coach_stat3_label">SUL CAMPO & GARE</span>
+            <p class="coach-stat-sub" data-i18n="coach_stat3_sub">Preparazione atletica applicata e verificata</p>
+          </div>
+
+          <div class="coach-stat-card">
+            <span class="coach-stat-badge" data-i18n="coach_stat4_badge">RISULTATI MISURABILI</span>
+            <div class="coach-stat-val">
+              <span class="stat-prefix">+</span><strong class="coach-counter" data-target="25">0</strong><span class="stat-suffix"> W</span>
+            </div>
+            <span class="coach-stat-label" data-i18n="coach_stat4_label">INCREMENTO MEDIO FTP</span>
+            <p class="coach-stat-sub" data-i18n="coach_stat4_sub">Crescita potenza media registrata al 1° ciclo</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contatti">
+      <div class="contact-inner">
+        <div class="section-label" data-i18n="contact_num"><span>05</span> / INIZIAMO</div>
+        <div class="contact-layout">
+          <div><p class="eyebrow" data-i18n="contact_eyebrow">IL PRIMO PASSO È UNA CONVERSAZIONE</p><h2 data-i18n="contact_title">PARLIAMO DEL<br><span>TUO OBIETTIVO.</span></h2><p class="contact-copy" data-i18n="contact_copy">Raccontami cosa vuoi migliorare e quanto tempo hai a disposizione. Troveremo il punto da cui iniziare.</p>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <label for="name" data-i18n="contact_label_name">NOME</label><input id="name" name="name" type="text" placeholder="Come ti chiami?" data-i18n-placeholder="contact_ph_name" required>
+            <label for="email" data-i18n="contact_label_email">EMAIL</label><input id="email" name="email" type="email" placeholder="La tua email" data-i18n-placeholder="contact_ph_email" required>
+            <label for="goal" data-i18n="contact_label_goal">COSA VUOI MIGLIORARE?</label><select id="goal" name="goal" required>
+              <option value="" data-i18n="contact_opt_select">Seleziona un'area</option>
+              <option data-i18n="contact_opt_cycling">Coaching ciclismo</option>
+              <option data-i18n="contact_opt_ftp">Test FTP e analisi</option>
+              <option data-i18n="contact_opt_indoor">Allenamenti indoor e outdoor</option>
+              <option data-i18n="contact_opt_strength">Functional e core training</option>
+              <option data-i18n="contact_opt_biomech">Consulenza biomeccanica</option>
+              <option data-i18n="contact_opt_advice">Vorrei un consiglio</option>
+            </select>
+            <label for="message" data-i18n="contact_label_message">IL TUO OBIETTIVO <span>(FACOLTATIVO)</span></label><textarea id="message" name="message" rows="3" placeholder="Parlami del tuo obiettivo..." data-i18n-placeholder="contact_ph_message"></textarea>
+            <button class="button button-primary form-submit" type="submit" data-i18n="contact_submit_btn">PREPARA LA RICHIESTA <span>↗</span></button>
+            <p class="form-note" data-i18n="contact_form_note">Il pulsante prepara un'email sul tuo dispositivo. Il modulo non invia dati a un server.</p>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home" aria-label="Coaching Online Ciclismo home">
+      <div class="brand-logo-wrap">
+        <img class="brand-dragon-logo" src="image/logo-dragon-mark.png" alt="Logo Coaching Online Ciclismo" width="54" height="54">
+      </div>
+      <div class="brand-text">
+        <span class="brand-title" data-i18n="brand_title">COACHING ONLINE</span>
+        <span class="brand-sub" data-i18n="brand_sub">CICLISMO</span>
+      </div>
+    </a>
+    <p data-i18n="footer_slogan">ALLENATI CON METODO. PEDALA VERSO IL TUO OBIETTIVO.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> COACHING ONLINE CICLISMO · DANIEL ROCCHI</span><span><a href="faq.html" style="color:#cbd0dc; text-decoration:none;" data-i18n="footer_faq_link">DOMANDE FREQUENTI (FAQ)</a></span><a href="#home" data-i18n="footer_back_top">TORNA SU ↑</a></div>
+  </footer>
+
+  <!-- Modale Aree di Lavoro -->
+  <div class="modal-backdrop" id="service-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Chiudi finestra" data-i18n-aria="modal_close_aria">×</button>
+      <div class="modal-grid">
+        <div class="modal-visual">
+          <img id="modal-image" src="" alt="" loading="lazy">
+          <div class="modal-image-badge" id="modal-badge">01 / CYCLING</div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-kicker" id="modal-kicker">01 / AREE DI LAVORO</div>
+          <h3 class="modal-title" id="modal-title">COACHING CICLISMO</h3>
+          <p class="modal-quote" id="modal-quote"></p>
+          <p class="modal-desc" id="modal-desc"></p>
+
+          <div class="modal-chart-box">
+            <div class="modal-chart-header">
+              <span class="modal-chart-title" id="modal-chart-title" data-i18n="modal_chart_title">ANALISI E STRUTTURA</span>
+              <span class="modal-chart-tag" id="modal-chart-tag" data-i18n="modal_chart_tag">LIVE DATA MODEL</span>
+            </div>
+            <div class="modal-chart-content" id="modal-chart-content"></div>
+          </div>
+
+          <div class="modal-metrics" id="modal-metrics"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="home-packages.js"></script>
+</body>
+</html>

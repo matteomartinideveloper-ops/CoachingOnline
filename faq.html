@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0f16">
+  <meta name="description" content="Domande frequenti (FAQ) su Coaching Online Ciclismo con Daniel Rocchi: metodo di allenamento, test FTP, rulli indoor, functional training, biomeccanica e abbonamenti.">
+  <title>FAQ · Domande Frequenti | Coaching Online Ciclismo Daniel Rocchi</title>
+  <link rel="icon" type="image/png" href="image/logo-dragon-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalog.css">
+  <script src="i18n.js"></script>
+  <script src="faq-i18n.js"></script>
+</head>
+<body>
+  <!-- Site Header -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Coaching Online Ciclismo home">
+      <div class="brand-logo-wrap">
+        <img class="brand-dragon-logo" src="image/logo-dragon-mark.png" alt="Logo Coaching Online Ciclismo" width="54" height="54">
+      </div>
+      <div class="brand-text">
+        <span class="brand-title" data-i18n="brand_title">COACHING ONLINE</span>
+        <span class="brand-sub" data-i18n="brand_sub">CICLISMO</span>
+      </div>
+    </a>
+    <div class="header-actions">
+      <div class="lang-selector" id="lang-selector">
+        <button class="lang-btn" id="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Seleziona lingua">
+          <span class="lang-flag-icon" id="lang-current-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="6" height="12" fill="#009246"/><rect x="6" width="6" height="12" fill="#ffffff"/><rect x="12" width="6" height="12" fill="#ce2b37"/></svg></span>
+          <span class="lang-current-code" id="lang-current-code">IT</span>
+          <svg class="lang-arrow" viewBox="0 0 8 5" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <ul class="lang-dropdown" id="lang-dropdown" role="listbox" aria-label="Lingue disponibili">
+          <li role="option" data-lang="it" class="is-selected"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="6" height="12" fill="#009246"/><rect x="6" width="6" height="12" fill="#ffffff"/><rect x="12" width="6" height="12" fill="#ce2b37"/></svg></span> <span class="opt-name">Italiano</span> <span class="opt-code">IT</span></li>
+          <li role="option" data-lang="en"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><clipPath id="uk-flag-clip"><rect width="18" height="12" rx="1.5"/></clipPath><g clip-path="url(#uk-flag-clip)"><rect width="18" height="12" fill="#012169"/><path d="M0,0 L18,12 M18,0 L0,12" stroke="#ffffff" stroke-width="2.6"/><path d="M0,0 L18,12 M18,0 L0,12" stroke="#C8102E" stroke-width="1.3"/><path d="M9,0 V12 M0,6 H18" stroke="#ffffff" stroke-width="4.2"/><path d="M9,0 V12 M0,6 H18" stroke="#C8102E" stroke-width="2.4"/></g></svg></span> <span class="opt-name">English</span> <span class="opt-code">EN</span></li>
+          <li role="option" data-lang="de"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="18" height="4" fill="#000000"/><rect y="4" width="18" height="4" fill="#DD0000"/><rect y="8" width="18" height="4" fill="#FFCE00"/></svg></span> <span class="opt-name">Deutsch</span> <span class="opt-code">DE</span></li>
+          <li role="option" data-lang="fr"><span class="opt-flag"><svg class="flag-svg" viewBox="0 0 18 12" width="18" height="12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="6" height="12" fill="#002395"/><rect x="6" width="6" height="12" fill="#ffffff"/><rect x="12" width="6" height="12" fill="#ED2939"/></svg></span> <span class="opt-name">Français</span> <span class="opt-code">FR</span></li>
+        </ul>
+      </div>
+      <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false">☰</button>
+    </div>
+    <nav class="main-nav" aria-label="Navigazione principale">
+      <a href="index.html" data-i18n="nav_back_home">← Torna alla Home</a>
+      <a href="index.html#servizi" data-i18n="nav_services">Servizi</a>
+      <a href="index.html#calcolatore-ftp" class="nav-highlight" data-i18n="nav_calc">Calcolo Zone FTP</a>
+      <a href="tutti-i-pacchetti.html"><span data-i18n="nav_catalog">Tutti i Corsi</span> <span>✳</span></a>
+      <a href="faq.html" class="active" style="color:var(--orange);" data-i18n="nav_faq">FAQ</a>
+      <a href="index.html#coach" data-i18n="nav_coach">Il coach</a>
+      <a href="area-atleta.html" data-i18n="nav_portal">Area Riservata</a>
+      <a class="nav-cta" href="index.html#calcolatore-ftp"><span data-i18n="nav_free_week">Settimana Gratis</span> <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- FAQ Hero -->
+    <section class="faq-hero">
+      <div class="breadcrumbs">
+        <a href="index.html">HOME</a>
+        <span>/</span>
+        <span style="color:#fff" data-i18n="faq_breadcrumb">DOMANDE FREQUENTI (FAQ)</span>
+      </div>
+      <h1 data-i18n="faq_hero_title">DOMANDE FREQUENTI</h1>
+      <p class="catalog-lead" data-i18n="faq_hero_lead">Alcune delle domande più frequenti</p>
+    </section>
+
+    <!-- FAQ Accordion Content -->
+    <section class="faq-content-section">
+      <div class="faq-container" id="faq-container">
+
+        <div class="faq-category-block" data-category="metodo">
+          <div class="faq-category-header">
+            <span class="faq-category-badge">01 / METODOLOGIA</span>
+            <h2 class="faq-category-title">🚴 METODO & COACHING</h2>
+          </div>
+          <div class="faq-accordion">
+  
+            <article class="faq-item" data-category="metodo" data-search="cos'è coaching online ciclismo e come funziona il supporto a distanza? coaching online ciclismo è il servizio professionale di preparazione atletica per ciclisti ideato e gestito direttamente dal preparatore daniel rocchi.
+            il percorso inizia con un'analisi dettagliata (questionario anamnesi, test ftp o profilo cardio, ore disponibili ed eventuali gare obiettivo). sulla base di questi dati, daniel programma e aggiorna il tuo piano di allenamento personalizzato. comunichi direttamente con il coach via email per qualsiasi adattamento di calendario, sensazione in sella o variazione dei carichi.">
+              <button type="button" class="faq-question" id="faq-metodo-0-btn" aria-expanded="false" aria-controls="faq-metodo-0-ans">
+                <span>Cos'è Coaching Online Ciclismo e come funziona il supporto a distanza?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-metodo-0-ans" role="region" aria-labelledby="faq-metodo-0-btn">
+                <p><strong>Coaching Online Ciclismo</strong> è il servizio professionale di preparazione atletica per ciclisti ideato e gestito direttamente dal preparatore <strong>Daniel Rocchi</strong>.</p>
+            <p>Il percorso inizia con un'analisi dettagliata (questionario anamnesi, test FTP o profilo cardio, ore disponibili ed eventuali gare obiettivo). Sulla base di questi dati, Daniel programma e aggiorna il tuo piano di allenamento personalizzato. Comunichi direttamente con il coach via email per qualsiasi adattamento di calendario, sensazione in sella o variazione dei carichi.</p>
+              </div>
+            </article>
+    
+            <article class="faq-item" data-category="metodo" data-search="serve necessariamente un misuratore di potenza (power meter) o basta la fascia cardio? il misuratore di potenza (power meter) è lo strumento gold standard del ciclismo moderno perché misura i watt oggettivi erogati istantaneamente, eliminando le derive termiche e lo stress emotivo che influenzano i battiti cardiaci.
+            tuttavia, puoi iniziare tranquillamente anche solo con la fascia cardio: calibriamo le tue 5 zone cardiache tramite specifici test di soglia e strutturiamo gli allenamenti su frequenza cardiaca e cadenza, pronti a passare ai watt non appena ti doterai di un potenziometro o di uno smart trainer.">
+              <button type="button" class="faq-question" id="faq-metodo-1-btn" aria-expanded="false" aria-controls="faq-metodo-1-ans">
+                <span>Serve necessariamente un misuratore di potenza (Power Meter) o basta la fascia cardio?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-metodo-1-ans" role="region" aria-labelledby="faq-metodo-1-btn">
+                <p>Il <strong>misuratore di potenza (Power Meter)</strong> è lo strumento gold standard del ciclismo moderno perché misura i Watt oggettivi erogati istantaneamente, eliminando le derive termiche e lo stress emotivo che influenzano i battiti cardiaci.</p>
+            <p><strong>Tuttavia, puoi iniziare tranquillamente anche solo con la fascia cardio:</strong> calibriamo le tue 5 zone cardiache tramite specifici test di soglia e strutturiamo gli allenamenti su frequenza cardiaca e cadenza, pronti a passare ai Watt non appena ti doterai di un potenziometro o di uno smart trainer.</p>
+              </div>
+            </article>
+    
+            <article class="faq-item" data-category="metodo" data-search="su quali piattaforme e ciclo-computer vengono caricati gli allenamenti? i nostri file di allenamento sono compatibili ed esportabili su tutte le principali piattaforme software e device hardware del mercato:
+            
+              piattaforme cloud: trainingpeaks, garmin connect, strava pro.
+              ciclocomputer da manubrio: garmin edge, wahoo elemnt, hammerhead karoo, bryton, stages.
+              simulatori virtuali indoor: zwift, rouvy, bkool, fulgaz, trainerroad.
+            
+            ti basta sincronizzare il tuo account una volta per ritrovarti gli allenamenti giornalieri già pronti sul manubrio con indicazione visiva e sonora degli intervalli.">
+              <button type="button" class="faq-question" id="faq-metodo-2-btn" aria-expanded="false" aria-controls="faq-metodo-2-ans">
+                <span>Su quali piattaforme e ciclo-computer vengono caricati gli allenamenti?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-metodo-2-ans" role="region" aria-labelledby="faq-metodo-2-btn">
+                <p>I nostri file di allenamento sono compatibili ed esportabili su tutte le principali piattaforme software e device hardware del mercato:</p>
+            <ul>
+              <li><strong>Piattaforme Cloud:</strong> TrainingPeaks, Garmin Connect, Strava Pro.</li>
+              <li><strong>Ciclocomputer da manubrio:</strong> Garmin Edge, Wahoo ELEMNT, Hammerhead Karoo, Bryton, Stages.</li>
+              <li><strong>Simulatori Virtuali Indoor:</strong> Zwift, Rouvy, Bkool, FulGaz, TrainerRoad.</li>
+            </ul>
+            <p>Ti basta sincronizzare il tuo account una volta per ritrovarti gli allenamenti giornalieri già pronti sul manubrio con indicazione visiva e sonora degli intervalli.</p>
+              </div>
+            </article>
+    
+            <article class="faq-item" data-category="metodo" data-search="quante ore a settimana devo dedicare alla bici per vedere risultati? non è necessario pedalare 15 o 20 ore a settimana. la stragrande maggioranza dei nostri atleti è time-crunched (lavoratori e genitori) e ottiene miglioramenti sensazionali con 4 – 8 ore settimanali ben distribuite.
+            con il nostro metodo strutturato a intervalli scientifici (z2 fondo, sweetspot ed estensione z4), eliminiamo i chilometri a vuoto: 50 minuti di qualità sui rulli infrasettimanali equivalgono a oltre 1h20' di pedalata disordinata su strada.">
+              <button type="button" class="faq-question" id="faq-metodo-3-btn" aria-expanded="false" aria-controls="faq-metodo-3-ans">
+                <span>Quante ore a settimana devo dedicare alla bici per vedere risultati?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-metodo-3-ans" role="region" aria-labelledby="faq-metodo-3-btn">
+                <p>Non è necessario pedalare 15 o 20 ore a settimana. La stragrande maggioranza dei nostri atleti è <em>time-crunched</em> (lavoratori e genitori) e ottiene miglioramenti sensazionali con <strong>4 – 8 ore settimanali</strong> ben distribuite.</p>
+            <p>Con il nostro metodo strutturato a intervalli scientifici (Z2 fondo, SweetSpot ed estensione Z4), eliminiamo i chilometri a vuoto: 50 minuti di qualità sui rulli infrasettimanali equivalgono a oltre 1h20' di pedalata disordinata su strada.</p>
+              </div>
+            </article>
+    
+          </div>
+        </div>
+  
+        <div class="faq-category-block" data-category="ftp">
+          <div class="faq-category-header">
+            <span class="faq-category-badge">02 / POWER METER</span>
+            <h2 class="faq-category-title">⚡ TEST FTP & WATT</h2>
+          </div>
+          <div class="faq-accordion">
+  
+            <article class="faq-item" data-category="ftp" data-search="come si svolge il test ftp e posso farlo sia indoor che su strada? il test ftp (functional threshold power) valuta la massima potenza media che sei fisiologicamente in grado di sostenere per un'ora in equilibrio tra produzione e smaltimento del lattato.
+            riceverai il nostro protocollo guidato ufficiale:
+            
+              15' riscaldamento progressivo con richiami neuromuscolari;
+              5' intervallo massimale per svuotare le scorte anaerobiche precoci;
+              10' recupero attivo a ritmo molto blando;
+              20' test continuo a tutta al massimo ritmo uniforme e costante sostenibile.
+            
+            puoi eseguirlo sia indoor sui rulli (consigliato per la costanza di pendenza e assenza di traffico) sia outdoor su una salita regolare con pendenza tra il 5% e il 7%.">
+              <button type="button" class="faq-question" id="faq-ftp-0-btn" aria-expanded="false" aria-controls="faq-ftp-0-ans">
+                <span>Come si svolge il Test FTP e posso farlo sia indoor che su strada?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-ftp-0-ans" role="region" aria-labelledby="faq-ftp-0-btn">
+                <p>Il test FTP (Functional Threshold Power) valuta la massima potenza media che sei fisiologicamente in grado di sostenere per un'ora in equilibrio tra produzione e smaltimento del lattato.</p>
+            <p>Riceverai il nostro <strong>protocollo guidato ufficiale</strong>:</p>
+            <ul>
+              <li>15' Riscaldamento progressivo con richiami neuromuscolari;</li>
+              <li>5' Intervallo massimale per svuotare le scorte anaerobiche precoci;</li>
+              <li>10' Recupero attivo a ritmo molto blando;</li>
+              <li><strong>20' Test continuo a tutta</strong> al massimo ritmo uniforme e costante sostenibile.</li>
+            </ul>
+            <p>Puoi eseguirlo sia indoor sui rulli (consigliato per la costanza di pendenza e assenza di traffico) sia outdoor su una salita regolare con pendenza tra il 5% e il 7%.</p>
+              </div>
+            </article>
+    
+            <article class="faq-item" data-category="ftp" data-search="ogni quanto tempo viene ripetuto il test ftp per aggiornare le zone? solitamente il test viene ripetuto ogni 6 – 8 settimane, al termine di un blocco di carico o prima di entrare nella fase specifica pre-gara.
+            inoltre, monitorando costantemente i file delle tue normali sedute, daniel è in grado di rilevare incrementi di efficienza (es. intervalli z4 svolti con frequenza cardiaca anomala verso il basso): in questi casi le zone possono essere ritarate verso l'alto anche senza dover sostenere un test massimale estenuante.">
+              <button type="button" class="faq-question" id="faq-ftp-1-btn" aria-expanded="false" aria-controls="faq-ftp-1-ans">
+                <span>Ogni quanto tempo viene ripetuto il test FTP per aggiornare le zone?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-ftp-1-ans" role="region" aria-labelledby="faq-ftp-1-btn">
+                <p>Solitamente il test viene ripetuto ogni <strong>6 – 8 settimane</strong>, al termine di un blocco di carico o prima di entrare nella fase specifica pre-gara.</p>
+            <p>Inoltre, monitorando costantemente i file delle tue normali sedute, Daniel è in grado di rilevare incrementi di efficienza (es. intervalli Z4 svolti con frequenza cardiaca anomala verso il basso): in questi casi le zone possono essere ritarate verso l'alto anche senza dover sostenere un test massimale estenuante.</p>
+              </div>
+            </article>
+    
+            <article class="faq-item" data-category="ftp" data-search="cosa sono le 7 zone di coggan e a cosa servono? il modello del dr. andrew coggan mappa la fisiologia ciclistica in 7 zone basate sulla percentuale della tua ftp:
+            
+              z1 (  recupero attivo e scarico lattato.
+              z2 (55–75%): fondo lungo aerobico ed efficienza lipidica.
+              z3 (76–90%): ritmo "tempo" ed estensione aerobica media.
+              z4 (91–105%): soglia anaerobica (e fascia sweetspot 88–94%).
+              z5 (106–120%): massimo consumo d'ossigeno (vo2 max).
+              z6 (121–150%): capacità anaerobica e resistenza acida.
+              z7 ( >150%): potenza neuromuscolare pura e scatti brevi.
+            
+            rispettare le zone garantisce di stimolare esattamente i sistemi energetici previsti dal programma giornaliero.">
+              <button type="button" class="faq-question" id="faq-ftp-2-btn" aria-expanded="false" aria-controls="faq-ftp-2-ans">
+                <span>Cosa sono le 7 Zone di Coggan e a cosa servono?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-ftp-2-ans" role="region" aria-labelledby="faq-ftp-2-btn">
+                <p>Il modello del Dr. Andrew Coggan mappa la fisiologia ciclistica in 7 zone basate sulla percentuale della tua FTP:</p>
+            <ul>
+              <li><strong>Z1 ( <55%):</strong> Recupero attivo e scarico lattato.</li>
+              <li><strong>Z2 (55–75%):</strong> Fondo lungo aerobico ed efficienza lipidica.</li>
+              <li><strong>Z3 (76–90%):</strong> Ritmo "Tempo" ed estensione aerobica media.</li>
+              <li><strong>Z4 (91–105%):</strong> Soglia anaerobica (e fascia SweetSpot 88–94%).</li>
+              <li><strong>Z5 (106–120%):</strong> Massimo consumo d'ossigeno (VO2 Max).</li>
+              <li><strong>Z6 (121–150%):</strong> Capacità anaerobica e resistenza acida.</li>
+              <li><strong>Z7 ( >150%):</strong> Potenza neuromuscolare pura e scatti brevi.</li>
+            </ul>
+            <p>Rispettare le zone garantisce di stimolare esattamente i sistemi energetici previsti dal programma giornaliero.</p>
+              </div>
+            </article>
+    
+          </div>
+        </div>
+  
+        <div class="faq-category-block" data-category="indoor">
+          <div class="faq-category-header">
+            <span class="faq-category-badge">03 / SMART TRAINER</span>
+            <h2 class="faq-category-title">🏠 RULLI & INDOOR</h2>
+          </div>
+          <div class="faq-accordion">
+  
+            <article class="faq-item" data-category="indoor" data-search="posso seguire il coaching allenandomi esclusivamente sui rulli in casa? sì, al 100%. molti dei nostri atleti più competitivi si allenano da lunedì a venerdì esclusivamente sui rulli per motivi di orari o meteo, riservando alla strada solo il lungo del weekend o gareggiando la domenica.
+            abbiamo percorsi espressamente studiati per la modalità erg dei rulli smart, dove il rullo varia automaticamente la resistenza imponendoti i watt prescritti: zero distrazioni, massima intensità ed efficacia oraria imbattibile.">
+              <button type="button" class="faq-question" id="faq-indoor-0-btn" aria-expanded="false" aria-controls="faq-indoor-0-ans">
+                <span>Posso seguire il coaching allenandomi esclusivamente sui rulli in casa?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-indoor-0-ans" role="region" aria-labelledby="faq-indoor-0-btn">
+                <p><strong>Sì, al 100%.</strong> Molti dei nostri atleti più competitivi si allenano da lunedì a venerdì esclusivamente sui rulli per motivi di orari o meteo, riservando alla strada solo il lungo del weekend o gareggiando la domenica.</p>
+            <p>Abbiamo percorsi espressamente studiati per la modalità <strong>ERG dei rulli smart</strong>, dove il rullo varia automaticamente la resistenza imponendoti i Watt prescritti: zero distrazioni, massima intensità ed efficacia oraria imbattibile.</p>
+              </div>
+            </article>
+    
+            <article class="faq-item" data-category="indoor" data-search="cosa succede se perdo un allenamento o se piove nel weekend? nessun problema e nessun senso di colpa. la vita quotidiana, il lavoro e gli imprevisti familiari fanno parte del gioco. basta inviare una rapida email a daniel comunicando l'imprevisto.
+            daniel rimodula la settimana riposizionando i lavori chiave e trasformando un'eventuale giornata saltata in riposo strategico, evitando l'errore tipico fai-da-te di accumulare più sedute in un giorno con rischio di sovrallenamento.">
+              <button type="button" class="faq-question" id="faq-indoor-1-btn" aria-expanded="false" aria-controls="faq-indoor-1-ans">
+                <span>Cosa succede se perdo un allenamento o se piove nel weekend?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-indoor-1-ans" role="region" aria-labelledby="faq-indoor-1-btn">
+                <p>Nessun problema e nessun senso di colpa. La vita quotidiana, il lavoro e gli imprevisti familiari fanno parte del gioco. Basta <strong>inviare una rapida email a Daniel</strong> comunicando l'imprevisto.</p>
+            <p>Daniel rimodula la settimana riposizionando i lavori chiave e trasformando un'eventuale giornata saltata in riposo strategico, evitando l'errore tipico fai-da-te di accumulare più sedute in un giorno con rischio di sovrallenamento.</p>
+              </div>
+            </article>
+    
+            <article class="faq-item" data-category="indoor" data-search="quale attrezzatura minima serve per allenarsi con i rulli indoor? per ottenere il massimo dai workout indoor consigliamo:
+            
+              una bicicletta da corsa, gravel o mtb funzionante;
+              un rullo smart a trasmissione diretta (es. wahoo kickr, elite direto/suito, tacx flux/neo, zwift hub);
+              un ventilatore potente puntato su busto e viso (elemento cruciale: il surriscaldamento corporeo al chiuso deprime le prestazioni fino al 15-20% e innalza falsamente la frequenza cardiaca);
+              un asciugamano e una borraccia con sali idroelettrolitici.
+            ">
+              <button type="button" class="faq-question" id="faq-indoor-2-btn" aria-expanded="false" aria-controls="faq-indoor-2-ans">
+                <span>Quale attrezzatura minima serve per allenarsi con i rulli indoor?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-indoor-2-ans" role="region" aria-labelledby="faq-indoor-2-btn">
+                <p>Per ottenere il massimo dai workout indoor consigliamo:</p>
+            <ul>
+              <li>Una bicicletta da corsa, gravel o MTB funzionante;</li>
+              <li>Un rullo smart a trasmissione diretta (es. Wahoo Kickr, Elite Direto/Suito, Tacx Flux/Neo, Zwift Hub);</li>
+              <li><strong>Un ventilatore potente</strong> puntato su busto e viso (elemento cruciale: il surriscaldamento corporeo al chiuso deprime le prestazioni fino al 15-20% e innalza falsamente la frequenza cardiaca);</li>
+              <li>Un asciugamano e una borraccia con sali idroelettrolitici.</li>
+            </ul>
+              </div>
+            </article>
+    
+          </div>
+        </div>
+  
+        <div class="faq-category-block" data-category="functional">
+          <div class="faq-category-header">
+            <span class="faq-category-badge">04 / CORE & STABILITY</span>
+            <h2 class="faq-category-title">🏋️ FUNCTIONAL & FORZA</h2>
+          </div>
+          <div class="faq-accordion">
+  
+            <article class="faq-item" data-category="functional" data-search="perché un ciclista dovrebbe fare functional training e rinforzo del core? la pedalata è un gesto motorio a catena chiusa e unidirezionale: le gambe spingono su un punto d'appoggio instabile. se il tronco (core, addome, lombari, glutei) è debole, il bacino oscilla continuamente sulla sella, disperdendo dal 5% al 12% della forza prodotta ed esponendo l'atleta a infiammazioni lombari, cervicali e al ginocchio.
+            il protocollo functional stabilizza il telaio corporeo: un bacino fermo permette di scaricare più watt sui pedali con minor fatica percepita.">
+              <button type="button" class="faq-question" id="faq-functional-0-btn" aria-expanded="false" aria-controls="faq-functional-0-ans">
+                <span>Perché un ciclista dovrebbe fare Functional Training e rinforzo del Core?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-functional-0-ans" role="region" aria-labelledby="faq-functional-0-btn">
+                <p>La pedalata è un gesto motorio a catena chiusa e unidirezionale: le gambe spingono su un punto d'appoggio instabile. Se il tronco (Core, addome, lombari, glutei) è debole, il bacino oscilla continuamente sulla sella, disperdendo dal 5% al 12% della forza prodotta ed esponendo l'atleta a infiammazioni lombari, cervicali e al ginocchio.</p>
+            <p>Il protocollo Functional stabilizza il telaio corporeo: un bacino fermo permette di scaricare più Watt sui pedali con minor fatica percepita.</p>
+              </div>
+            </article>
+    
+            <article class="faq-item" data-category="functional" data-search="servono attrezzi costosi o l'iscrizione in palestra? no. le schede functional di daniel rocchi sono create appositamente per essere eseguite comodamente nel salotto di casa in 25–35 minuti.
+            l'attrezzatura minima richiesta è semplicemente un tappetino da ginnastica, qualche elastico di resistenza (loop band) e, facoltativamente, un kettlebell (8–16 kg) o due manubri leggeri. vengono sempre fornite alternative a corpo libero per chi è in trasferta o non ha pesi.">
+              <button type="button" class="faq-question" id="faq-functional-1-btn" aria-expanded="false" aria-controls="faq-functional-1-ans">
+                <span>Servono attrezzi costosi o l'iscrizione in palestra?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-functional-1-ans" role="region" aria-labelledby="faq-functional-1-btn">
+                <p><strong>No.</strong> Le schede Functional di Daniel Rocchi sono create appositamente per essere eseguite comodamente nel salotto di casa in <strong>25–35 minuti</strong>.</p>
+            <p>L'attrezzatura minima richiesta è semplicemente un tappetino da ginnastica, qualche elastico di resistenza (loop band) e, facoltativamente, un kettlebell (8–16 kg) o due manubri leggeri. Vengono sempre fornite alternative a corpo libero per chi è in trasferta o non ha pesi.</p>
+              </div>
+            </article>
+    
+            <article class="faq-item" data-category="functional" data-search="in cosa consiste la consulenza biomeccanica video inclusa nei piani avanzati? la consulenza biomeccanica è un check-up posturale della tua interazione con la bicicletta. puoi registrare due brevi video (uno laterale a 90° e uno frontale) mentre pedali a regime costante sui rulli.
+            daniel analizzerà:
+            
+              altezza e arretramento sella per evitare sovraccarichi rotulei o tendinei;
+              inclinazione del bacino e drop sella-manubrio;
+              allineamento anca-ginocchio-caviglia ed eventuale correzione delle tacchette delle scarpe.
+            
+            riceverai un riscontro dettagliato via email con i millimetri esatti di regolazione suggeriti.">
+              <button type="button" class="faq-question" id="faq-functional-2-btn" aria-expanded="false" aria-controls="faq-functional-2-ans">
+                <span>In cosa consiste la consulenza biomeccanica video inclusa nei piani avanzati?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-functional-2-ans" role="region" aria-labelledby="faq-functional-2-btn">
+                <p>La consulenza biomeccanica è un check-up posturale della tua interazione con la bicicletta. Puoi registrare due brevi video (uno laterale a 90° e uno frontale) mentre pedali a regime costante sui rulli.</p>
+            <p>Daniel analizzerà:</p>
+            <ul>
+              <li>Altezza e arretramento sella per evitare sovraccarichi rotulei o tendinei;</li>
+              <li>Inclinazione del bacino e drop sella-manubrio;</li>
+              <li>Allineamento anca-ginocchio-caviglia ed eventuale correzione delle tacchette delle scarpe.</li>
+            </ul>
+            <p>Riceverai un riscontro dettagliato via email con i millimetri esatti di regolazione suggeriti.</p>
+              </div>
+            </article>
+    
+          </div>
+        </div>
+  
+        <div class="faq-category-block" data-category="abbonamenti">
+          <div class="faq-category-header">
+            <span class="faq-category-badge">05 / PERCORSI & ISCRIZIONE</span>
+            <h2 class="faq-category-title">📋 ABBONAMENTI & BOX GARE</h2>
+          </div>
+          <div class="faq-accordion">
+  
+            <article class="faq-item" data-category="abbonamenti" data-search="che differenza c'è tra un 'abbonamento mensile' e una 'box a settimane'? abbonamenti mensili continui (es. cycling coaching pro a 59.90€/mese): è la formula flessibile a lungo termine, ideale per chi cerca una guida continuativa lungo tutta la stagione con aggiornamenti settimanali, analisi dei progressi e periodizzazione annuale.
+            box a settimane a obiettivo (es. road to nove colli 12 settimane, sellaronda hero 16 settimane): è un programma "chiuso" con data di scadenza prefissata, disegnato con picco di forma, tapering e simulazioni specifiche per presentarsi al 100% al via della granfondo o gara selezionata.">
+              <button type="button" class="faq-question" id="faq-abbonamenti-0-btn" aria-expanded="false" aria-controls="faq-abbonamenti-0-ans">
+                <span>Che differenza c'è tra un 'Abbonamento Mensile' e una 'Box a Settimane'?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-abbonamenti-0-ans" role="region" aria-labelledby="faq-abbonamenti-0-btn">
+                <p><strong>Abbonamenti Mensili Continui</strong> (es. <em>Cycling Coaching Pro</em> a 59.90€/mese): è la formula flessibile a lungo termine, ideale per chi cerca una guida continuativa lungo tutta la stagione con aggiornamenti settimanali, analisi dei progressi e periodizzazione annuale.</p>
+            <p><strong>Box a Settimane a Obiettivo</strong> (es. <em>Road to Nove Colli</em> 12 settimane, <em>Sellaronda Hero</em> 16 settimane): è un programma "chiuso" con data di scadenza prefissata, disegnato con picco di forma, tapering e simulazioni specifiche per presentarsi al 100% al via della granfondo o gara selezionata.</p>
+              </div>
+            </article>
+    
+            <article class="faq-item" data-category="abbonamenti" data-search="ci sono vincoli di durata o penali per disdire l'abbonamento mensile? zero vincoli e zero penali. crediamo nella qualità del servizio e nella fiducia reciproca: sei libero di sospendere temporaneamente (es. per infortunio o vacanze) o cancellare l'abbonamento in qualsiasi momento con una semplice email inviata prima della scadenza del rinnovo mensile.">
+              <button type="button" class="faq-question" id="faq-abbonamenti-1-btn" aria-expanded="false" aria-controls="faq-abbonamenti-1-ans">
+                <span>Ci sono vincoli di durata o penali per disdire l'abbonamento mensile?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-abbonamenti-1-ans" role="region" aria-labelledby="faq-abbonamenti-1-btn">
+                <p><strong>Zero vincoli e zero penali.</strong> Crediamo nella qualità del servizio e nella fiducia reciproca: sei libero di sospendere temporaneamente (es. per infortunio o vacanze) o cancellare l'abbonamento in qualsiasi momento con una semplice email inviata prima della scadenza del rinnovo mensile.</p>
+              </div>
+            </article>
+    
+            <article class="faq-item" data-category="abbonamenti" data-search="come posso contattare daniel rocchi per dubbi o supporto? il canale ufficiale ed esclusivo di comunicazione è l'email diretta: info@coachingonlineciclismo.it.
+            questo permette a daniel di analizzare con calma i grafici e la telemetria, rielaborare i file e fornirti risposte tecniche, ponderate e prive di superficialità, garantendo un servizio ordinato e tracciabile nel tempo.">
+              <button type="button" class="faq-question" id="faq-abbonamenti-2-btn" aria-expanded="false" aria-controls="faq-abbonamenti-2-ans">
+                <span>Come posso contattare Daniel Rocchi per dubbi o supporto?</span>
+                <span class="faq-icon-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-abbonamenti-2-ans" role="region" aria-labelledby="faq-abbonamenti-2-btn">
+                <p>Il canale ufficiale ed esclusivo di comunicazione è l'email diretta: <strong>info@coachingonlineciclismo.it</strong>.</p>
+            <p>Questo permette a Daniel di analizzare con calma i grafici e la telemetria, rielaborare i file e fornirti risposte tecniche, ponderate e prive di superficialità, garantendo un servizio ordinato e tracciabile nel tempo.</p>
+              </div>
+            </article>
+    
+          </div>
+        </div>
+  
+      </div>
+
+      <!-- Bottom Direct Email Support Banner -->
+      <div class="faq-contact-box">
+        <div>
+          <span class="calc-badge" style="margin-bottom:8px; display:inline-block;">SUPPORTO DIRETTO VIA EMAIL</span>
+          <h3>HAI ALTRI DUBBI O UNA DOMANDA SPECIFICA?</h3>
+          <p>Scrivimi direttamente via email: ti risponderò illustrandoti come possiamo impostare la preparazione ideale in base alle tue ore settimanali e alle tue ambizioni in bicicletta.</p>
+        </div>
+        <a class="button button-primary" href="mailto:info@coachingonlineciclismo.it?subject=Richiesta%20Informazioni%20-%20Daniel%20Rocchi">
+          SCRIVI A INFO@COACHINGONLINECICLISMO.IT <span>↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html" aria-label="Coaching Online Ciclismo home">
+      <div class="brand-logo-wrap">
+        <img class="brand-dragon-logo" src="image/logo-dragon-mark.png" alt="Logo Coaching Online Ciclismo" width="54" height="54">
+      </div>
+      <div class="brand-text">
+        <span class="brand-title" data-i18n="brand_title">COACHING ONLINE</span>
+        <span class="brand-sub" data-i18n="brand_sub">CICLISMO</span>
+      </div>
+    </a>
+    <p data-i18n="footer_slogan">ALLENATI CON METODO. PEDALA VERSO IL TUO OBIETTIVO.</p>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> COACHING ONLINE CICLISMO · DANIEL ROCCHI</span>
+      <span><a href="faq.html" style="color:#ffffff; text-decoration:none;">DOMANDE FREQUENTI (FAQ)</a></span>
+      <a href="index.html">TORNA ALLA HOME ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    // Accordion Toggle
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+      const btn = item.querySelector('.faq-question');
+      btn.addEventListener('click', () => {
+        const isOpen = item.classList.contains('is-open');
+        // Close others in same category for clean Swiss minimalism
+        const parentBlock = item.closest('.faq-category-block');
+        if (parentBlock) {
+          parentBlock.querySelectorAll('.faq-item.is-open').forEach(opened => {
+            if (opened !== item) {
+              opened.classList.remove('is-open');
+              opened.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+            }
+          });
+        }
+        item.classList.toggle('is-open', !isOpen);
+        btn.setAttribute('aria-expanded', String(!isOpen));
+      });
+    });
+
+    // Mobile nav toggle
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mainNav = document.querySelector('.main-nav');
+    if (menuToggle && mainNav) {
+      menuToggle.addEventListener('click', () => {
+        const isOpen = mainNav.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.textContent = isOpen ? '×' : '☰';
+      });
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Gestione traduzione dinamica FAQ per lingua attiva
+    function updateFaqLanguage(lang) {
+      if (!window.FAQ_DATA_I18N) return;
+      const data = window.FAQ_DATA_I18N;
+      Object.keys(data).forEach(id => {
+        const item = data[id];
+        const trans = item[lang] || item.it;
+        const btn = document.getElementById(id + '-btn');
+        const ans = document.getElementById(id + '-ans');
+        if (btn) {
+          const span = btn.querySelector('span:first-child');
+          if (span) span.textContent = trans.q;
+        }
+        if (ans) {
+          ans.innerHTML = trans.a;
+        }
+      });
+
+      const catHeaders = {
+        metodo: { it: '🚴 METODO & COACHING', en: '🚴 METHOD & COACHING', de: '🚴 METHODE & COACHING', fr: '🚴 MÉTHODE & COACHING' },
+        ftp: { it: '⚡ TEST FTP & WATT', en: '⚡ FTP TEST & WATTS', de: '⚡ FTP-TEST & WATT', fr: '⚡ TEST FTP & WATTS' },
+        indoor: { it: '🏠 RULLI & INDOOR', en: '🏠 SMART TRAINER & INDOOR', de: '🏠 ROLLE & SMART-TRAINER', fr: '🏠 HOME-TRAINER & INDOOR' },
+        functional: { it: '🏋️ FUNCTIONAL & FORZA', en: '🏋️ FUNCTIONAL & STRENGTH', de: '🏋️ FUNCTIONAL & KRAFT', fr: '🏋️ RENFORCEMENT & FORCE' },
+        abbonamenti: { it: '📋 ABBONAMENTI & BOX GARE', en: '📋 SUBSCRIPTIONS & RACE PACKS', de: '📋 ABOS & WETTKAMPF-BOXEN', fr: '📋 ABONNEMENTS & PACKS COURSES' }
+      };
+      Object.keys(catHeaders).forEach(cat => {
+        const block = document.querySelector(`.faq-category-block[data-category="${cat}"] .faq-category-title`);
+        if (block && catHeaders[cat][lang]) {
+          block.textContent = catHeaders[cat][lang];
+        }
+      });
+    }
+
+    window.addEventListener('coc:languageChanged', (e) => {
+      updateFaqLanguage(e.detail.lang);
+    });
+
+    const initLang = window.I18n ? window.I18n.getCurrentLang() : 'it';
+    updateFaqLanguage(initLang);
+  </script>
+</body>
+</html>
