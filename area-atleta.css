@@ -14,6 +14,24 @@ body.portal-page .site-header {
   padding-bottom: 8px;
 }
 
+/* Navbar condizionale: da loggato mostra solo Home + Area Riservata (non cliccabile) */
+body.portal-page .nav-auth-only {
+  display: none;
+}
+
+body.portal-page.portal-logged-in .nav-guest-only {
+  display: none !important;
+}
+
+body.portal-page.portal-logged-in .nav-auth-only {
+  display: inline-flex;
+}
+
+body.portal-page.portal-logged-in #nav-portal-link {
+  pointer-events: none;
+  cursor: default;
+}
+
 .portal-main {
   min-height: calc(100vh - 140px);
   padding: 22px 4.5% 48px;
@@ -638,6 +656,40 @@ body.portal-page .site-header {
   margin-top: 12px;
 }
 
+.plan-cta-stack.plan-cta-subtle {
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.plan-util-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  background: #f8fafc;
+  border: 1px solid #dbe2eb;
+  border-radius: 4px;
+  color: #334155;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: border-color 0.18s ease, color 0.18s ease, background 0.18s ease;
+}
+
+.plan-util-btn svg {
+  color: var(--orange);
+  flex-shrink: 0;
+}
+
+.plan-util-btn:hover {
+  border-color: var(--orange);
+  color: #0f172a;
+  background: #fff7ed;
+}
+
 .plan-cta-stack.plan-cta-stack-vertical {
   flex-direction: column;
 }
@@ -801,6 +853,17 @@ body.portal-page .portal-btn-sm {
 
 .chat-msg.is-model strong {
   color: #ffffff;
+}
+
+.chat-inline-link {
+  color: #ff7a33;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.chat-inline-link:hover {
+  color: #ffa370;
 }
 
 .chat-msg.is-model ul {

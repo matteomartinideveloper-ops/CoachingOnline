@@ -52,11 +52,12 @@
       <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false">☰</button>
     </div>
     <nav class="main-nav" aria-label="Navigazione principale">
-      <a href="index.html" data-i18n="nav_back_home">← Torna alla Home</a>
-      <a href="index.html#servizi" data-i18n="nav_services">Servizi</a>
-      <a href="tutti-i-pacchetti.html"><span data-i18n="nav_catalog">Tutti i Corsi</span> <span>✳</span></a>
-      <a href="faq.html" data-i18n="nav_faq">FAQ</a>
-      <a href="area-atleta.html" class="active" style="color:var(--orange);" data-i18n="nav_portal">Area Riservata</a>
+      <a href="index.html" class="nav-guest-only" data-i18n="nav_back_home">← Torna alla Home</a>
+      <a href="index.html" class="nav-auth-only">Home</a>
+      <a href="index.html#servizi" class="nav-guest-only" data-i18n="nav_services">Servizi</a>
+      <a href="tutti-i-pacchetti.html" class="nav-guest-only"><span data-i18n="nav_catalog">Tutti i Corsi</span> <span>✳</span></a>
+      <a href="faq.html" class="nav-guest-only" data-i18n="nav_faq">FAQ</a>
+      <a href="area-atleta.html" id="nav-portal-link" class="active" style="color:var(--orange);" data-i18n="nav_portal">Area Riservata</a>
     </nav>
   </header>
 
@@ -208,15 +209,15 @@
                   </div>
                 </div>
 
-                <div class="plan-cta-stack">
-                  <a id="plan-external-link" href="https://coachpeaking.com" target="_blank" rel="noopener noreferrer" class="button button-primary portal-btn-sm">
-                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <div class="plan-cta-stack plan-cta-subtle">
+                  <a id="plan-external-link" href="https://coachpeaking.com" target="_blank" rel="noopener noreferrer" class="plan-util-btn">
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                       <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
                     </svg>
                     <span data-i18n="portal_open_plan_btn">CoachPeaking</span>
                   </a>
-                  <a href="mailto:info@coachingonlineciclismo.it?subject=Supporto%20Area%20Atleta" class="button button-ghost portal-btn-sm">
-                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <a href="mailto:info@coachingonlineciclismo.it?subject=Supporto%20Area%20Atleta" class="plan-util-btn">
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                       <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                       <polyline points="22,6 12,13 2,6"></polyline>
                     </svg>

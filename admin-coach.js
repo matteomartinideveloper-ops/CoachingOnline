@@ -14,6 +14,7 @@ const DEFAULT_KB_TEXT = `METODOLOGIA COACHING ONLINE CICLISMO (DANIEL ROCCHI):
 - Pioggia / Rulli Smart: converti la seduta outdoor sui rulli riducendo il volume del 20–30% mantenendo i blocchi di qualità in ERG mode.
 - Sonno / Fatica: mai forzare Z4/Z5 con gambe svuotate; convertire in 45–60 min di Z1/Z2 agile o riposo.
 - Nutrizione >90 min: 60–80g carboidrati/ora fin dalla prima ora.
+- Accesso agli allenamenti: tutti gli allenamenti e il calendario sono su CoachPeaking — fornisci sempre il link [Vai su CoachPeaking](https://coachpeaking.com).
 - Supporto diretto: info@coachingonlineciclismo.it`;
 
 // DOM elements
@@ -484,6 +485,7 @@ async function initAdminLive() {
 
   authMod.onAuthStateChanged(fbAuth, async (user) => {
     if (!user) {
+      document.body.classList.remove('portal-logged-in');
       adminWorkspace.classList.add('hidden');
       adminAuthView.classList.remove('hidden');
       return;
@@ -505,6 +507,7 @@ async function initAdminLive() {
       return;
     }
 
+    document.body.classList.add('portal-logged-in');
     adminAuthView.classList.add('hidden');
     adminWorkspace.classList.remove('hidden');
     adminUserEmail.textContent = `Loggato come: ${user.email}`;
@@ -550,17 +553,20 @@ async function loadLiveAdminData() {
 // ============================================================================
 if (IS_DEMO) {
   demoBanner.classList.remove('hidden');
+  document.body.classList.add('portal-logged-in');
   adminAuthView.classList.add('hidden');
   adminWorkspace.classList.remove('hidden');
   adminUserEmail.textContent = 'Modalità Demo Locale — Coach Daniel Rocchi';
 
   adminLogoutBtn.addEventListener('click', () => {
+    document.body.classList.remove('portal-logged-in');
     adminWorkspace.classList.add('hidden');
     adminAuthView.classList.remove('hidden');
   });
 
   adminAuthForm.addEventListener('submit', (e) => {
     e.preventDefault();
+    document.body.classList.add('portal-logged-in');
     adminAuthView.classList.add('hidden');
     adminWorkspace.classList.remove('hidden');
   });

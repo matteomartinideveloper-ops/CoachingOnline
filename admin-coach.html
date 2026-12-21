@@ -26,9 +26,11 @@
       </div>
     </a>
     <nav class="main-nav" aria-label="Navigazione admin">
-      <a href="index.html">← Sito Vetrina</a>
-      <a href="area-atleta.html">Area Atleta</a>
-      <a href="admin-coach.html" class="active" style="color:var(--orange);">Admin Coach</a>
+      <a href="index.html" class="nav-guest-only">← Sito Vetrina</a>
+      <a href="index.html" class="nav-auth-only">Home</a>
+      <a href="area-atleta.html" class="nav-guest-only">Area Atleta</a>
+      <a href="admin-coach.html" class="nav-guest-only active" style="color:var(--orange);">Admin Coach</a>
+      <a href="admin-coach.html" id="nav-portal-link" class="nav-auth-only active" style="color:var(--orange);">Area Riservata</a>
     </nav>
   </header>
 

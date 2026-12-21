@@ -104,6 +104,13 @@ function escapeHtml(str) {
     .replace(/'/g, '&#39;');
 }
 
+function applyInlineMarkdown(str) {
+  return str
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" class="chat-inline-link">$1</a>')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g, '<em>$1</em>');
+}
+
 function formatAiMarkdown(raw) {
   const safe = escapeHtml(raw);
   const lines = safe.split('\n');
@@ -117,18 +124,13 @@ function formatAiMarkdown(raw) {
         html += '<ul>';
         inList = true;
       }
-      const itemHtml = bulletMatch[1]
-        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-        .replace(/\*(.+?)\*/g, '<em>$1</em>');
-      html += `<li>${itemHtml}</li>`;
+      html += `<li>${applyInlineMarkdown(bulletMatch[1])}</li>`;
     } else {
       if (inList) {
         html += '</ul>';
         inList = false;
       }
-      const formatted = line
-        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-        .replace(/\*(.+?)\*/g, '<em>$1</em>');
+      const formatted = applyInlineMarkdown(line);
       html += formatted ? `<p style="margin:0 0 8px;">${formatted}</p>` : '';
     }
   }
@@ -209,11 +211,22 @@ function generateDemoCoachReply(question, profile) {
   const q = question.toLowerCase();
   const name = (profile && profile.displayName ? profile.displayName.split(' ')[0] : 'Atleta');
   const plan = (profile && profile.planTitle) || 'il tuo percorso attivo';
+  const planLink =
+    profile && profile.planUrl && /^https?:\/\//i.test(profile.planUrl)
+      ? profile.planUrl
+      : 'https://coachpeaking.com';
 
+  if (q.includes('acced') || q.includes('allenament') || q.includes('coachpeaking') || q.includes('sched') || q.includes('dove trovo') || q.includes('workout')) {
+    return `Ciao ${name}! Tutti gli allenamenti del tuo piano **${plan}** sono caricati direttamente sulla piattaforma **CoachPeaking**.\n- Puoi accedere subito da qui: **[Vai su CoachPeaking](${planLink})**\n- Una volta dentro trovi il calendario settimanale, i file strutturati per ciclocomputer/rulli smart e i dettagli di ogni seduta.\n- Se hai problemi di accesso scrivi pure a [info@coachingonlineciclismo.it](mailto:info@coachingonlineciclismo.it).`;
+  }
+
+  if (q.includes('poco tempo') || q.includes('tempo') || q.includes('veloce') || q.includes('short')) {
+    return `Ciao ${name}! Se oggi hai **poco tempo** (es. 45–60 min), **sì, puoi fare una versione compatta delle ripetute**:\n- Fai un riscaldamento rapido ma efficace di **10–12 minuti** con 2–3 progressioni brevi.\n- Taglia il fondo lento prima e dopo, ma **mantieni almeno il 60–70% dei blocchi di qualità** previsti dal piano **${plan}**.\n- Chiudi con 5 minuti di defaticamento agile: meglio 45 minuti fatti bene che saltare completamente lo stimolo!`;
+  }
   if (q.includes('piov') || q.includes('rull') || q.includes('indoor') || q.includes('rain') || q.includes('trainer')) {
     return `Ciao ${name}! Con pioggia o poco tempo, **puoi convertire tranquillamente la seduta sui rulli**:\n- Riduci il volume totale del **20–30%** (sui rulli non hai discese né fasi di ruota libera).\n- Mantieni intatti i blocchi centrali di qualità in **ERG mode**.\n- Assicurati di avere un buon ventilatore frontale e **+1 borraccia con sali**.\n\nPerfetto per restare in linea con **${plan}**!`;
   }
-  if (q.includes('sonno') || q.includes('stanc') || q.includes('pesant') || q.includes('fatic') || q.includes('tired') || q.includes('sleep')) {
+  if (q.includes('non sono in forma') || q.includes('forma') || q.includes('sonno') || q.includes('stanc') || q.includes('pesant') || q.includes('fatic') || q.includes('tired') || q.includes('sleep')) {
     return `Ottima domanda ${name}: **ascoltare il recupero fa parte del metodo**.\n- Se hai dormito male o senti le gambe svuotate, **evita di forzare lavori in Z4/Z5**.\n- Trasforma la seduta in **45–60 min di Z1/Z2 agile (85–90 rpm)** oppure prendi un giorno di riposo completo.\n- Spostiamo la qualità al giorno dopo quando il motore risponde bene.`;
   }
   if (q.includes('dolor') || q.includes('infortun') || q.includes('ginocchi') || q.includes('febb') || q.includes('pain') || q.includes('injury')) {
@@ -250,6 +263,7 @@ function setAuthMode(mode) {
 
 function renderDashboard(profile, isAdmin, messages, usageToday) {
   currentProfile = profile;
+  document.body.classList.add('portal-logged-in');
   authView.classList.add('hidden');
   dashboardView.classList.remove('hidden');
 
@@ -322,12 +336,14 @@ function renderChatMessages(messages, canUseAi) {
     const welcome = document.createElement('div');
     welcome.className = 'chat-msg is-model';
     welcome.innerHTML = `
-      <p style="margin:0 0 8px;">Ciao! Sono l'assistente AI istruito sul metodo di <strong>Daniel Rocchi</strong> e sul tuo percorso attivo. Chiedimi pure dubbi su adattamenti meteo/rulli, gestione della fatica, zone di potenza o alimentazione in sella.</p>
+      <p style="margin:0 0 8px;">Ciao! Sono il tuo assistente AI personale, come posso aiutarti?</p>
       ${
         canUseAi
           ? `<div class="chat-welcome-prompts">
+              <button type="button" class="chat-prompt-chip">Come accedo ai miei allenamenti?</button>
               <button type="button" class="chat-prompt-chip">Oggi piove, come adatto l'uscita sui rulli?</button>
-              <button type="button" class="chat-prompt-chip">Ho dormito male, faccio comunque le ripetute?</button>
+              <button type="button" class="chat-prompt-chip">Oggi non sono in forma, faccio comunque le ripetute?</button>
+              <button type="button" class="chat-prompt-chip">Oggi ho poco tempo, faccio comunque le ripetute?</button>
               <button type="button" class="chat-prompt-chip">Cosa mangio in un'uscita lunga da 3 ore?</button>
             </div>`
           : ''
@@ -389,6 +405,7 @@ async function initFirebaseLive() {
     if (!user) {
       currentUser = null;
       currentProfile = null;
+      document.body.classList.remove('portal-logged-in');
       dashboardView.classList.add('hidden');
       authView.classList.remove('hidden');
       return;
@@ -563,6 +580,7 @@ btnLogout.addEventListener('click', async () => {
     localStorage.removeItem(DEMO_SESSION_KEY);
     currentUser = null;
     currentProfile = null;
+    document.body.classList.remove('portal-logged-in');
     dashboardView.classList.add('hidden');
     authView.classList.remove('hidden');
     return;
@@ -684,6 +702,7 @@ btnClearChat.addEventListener('click', async () => {
 function loadDemoSession() {
   const uid = localStorage.getItem(DEMO_SESSION_KEY);
   if (!uid) {
+    document.body.classList.remove('portal-logged-in');
     dashboardView.classList.add('hidden');
     authView.classList.remove('hidden');
     return;
@@ -692,6 +711,7 @@ function loadDemoSession() {
   const profile = db.users[uid];
   if (!profile) {
     localStorage.removeItem(DEMO_SESSION_KEY);
+    document.body.classList.remove('portal-logged-in');
     dashboardView.classList.add('hidden');
     authView.classList.remove('hidden');
     return;

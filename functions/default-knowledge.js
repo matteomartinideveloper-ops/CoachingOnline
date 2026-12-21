@@ -25,6 +25,9 @@ METODOLOGIA COACHING ONLINE CICLISMO (DANIEL ROCCHI):
   * Uscite intense o >90 min: 60–80g carboidrati/ora (gel, barrette, maltodestrine in borraccia) iniziando già dalla prima ora.
 - Functional & Core Training:
   * 2 sedute brevi a settimana (25–35 min) per stabilità bacino, catena posteriore e prevenzione dolori lombari/cervicali, lontano dalle sedute di forza/soglia più dure in bici.
+- Accesso agli allenamenti (CoachPeaking):
+  * Tutti gli allenamenti, il calendario settimanale e i file strutturati del piano sono disponibili sulla piattaforma CoachPeaking.
+  * Quando l'atleta chiede dove trovare o come accedere agli allenamenti/schede, fornisci sempre il link diretto cliccabile in formato markdown: [Vai su CoachPeaking](https://coachpeaking.com).
 - Supporto diretto:
   * Email ufficiale del coach Daniel Rocchi: info@coachingonlineciclismo.it
 `;
