@@ -294,10 +294,24 @@ function renderDashboard(profile, isAdmin, messages, usageToday) {
   renderChatMessages(messages || [], canUseAi);
 }
 
+function getMessageDateKey(msg) {
+  if (!msg) return '';
+  if (msg.dateKey) return String(msg.dateKey);
+  if (msg.createdAt && typeof msg.createdAt.toDate === 'function') {
+    return msg.createdAt.toDate().toISOString().slice(0, 10);
+  }
+  if (typeof msg.sortOrder === 'number' && msg.sortOrder > 1000000000000) {
+    return new Date(msg.sortOrder).toISOString().slice(0, 10);
+  }
+  return '';
+}
+
 function renderChatMessages(messages, canUseAi) {
   chatMessagesEl.innerHTML = '';
+  const today = todayKey();
+  const todayMessages = (messages || []).filter((m) => getMessageDateKey(m) === today);
 
-  if (!messages.length) {
+  if (!todayMessages.length) {
     const welcome = document.createElement('div');
     welcome.className = 'chat-msg is-model';
     welcome.innerHTML = `
@@ -324,7 +338,7 @@ function renderChatMessages(messages, canUseAi) {
     return;
   }
 
-  messages.forEach((m) => appendMessageBubble(m.role, m.text));
+  todayMessages.forEach((m) => appendMessageBubble(m.role, m.text));
   chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
 }
 
@@ -608,10 +622,11 @@ chatForm.addEventListener('submit', async (e) => {
       }
 
       const reply = generateDemoCoachReply(text, currentProfile);
+      const today = todayKey();
       db.usage[uKey] = used + 1;
       db.messages[uid] = db.messages[uid] || [];
-      db.messages[uid].push({ role: 'user', text, sortOrder: Date.now() });
-      db.messages[uid].push({ role: 'model', text: reply, sortOrder: Date.now() + 1 });
+      db.messages[uid].push({ role: 'user', text, dateKey: today, sortOrder: Date.now() });
+      db.messages[uid].push({ role: 'model', text: reply, dateKey: today, sortOrder: Date.now() + 1 });
       saveDemoDb(db);
 
       typingBubble.remove();

@@ -592,6 +592,15 @@ body.portal-page .site-header {
   margin-top: 12px;
 }
 
+.plan-cta-stack.plan-cta-stack-vertical {
+  flex-direction: column;
+}
+
+.plan-cta-stack.plan-cta-stack-vertical .button {
+  width: 100% !important;
+  flex: none;
+}
+
 .plan-cta-stack .button,
 body.portal-page .portal-btn-sm {
   flex: 1;

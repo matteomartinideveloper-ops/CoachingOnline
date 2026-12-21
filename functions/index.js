@@ -161,17 +161,25 @@ exports.coachChat = onCall(
       );
     });
 
-    // 4. Carica ultimi messaggi di storico per continuità conversazionale
+    // 4. Carica ultimi messaggi DI OGGI per continuità conversazionale a basso consumo di token
+    // (ogni giorno la chat riparte pulita per l'atleta, mentre l'intero storico resta salvato per il Coach Admin)
     const historySnap = await userRef
       .collection('messages')
-      .orderBy('createdAt', 'desc')
+      .orderBy('sortOrder', 'desc')
       .limit(HISTORY_LIMIT)
       .get();
 
     const historyContents = historySnap.docs
       .reverse()
-      .map((doc) => {
-        const d = doc.data();
+      .map((doc) => doc.data())
+      .filter((d) => {
+        if (d.dateKey) return d.dateKey === dateKey;
+        if (d.createdAt && typeof d.createdAt.toDate === 'function') {
+          return d.createdAt.toDate().toISOString().slice(0, 10) === dateKey;
+        }
+        return false;
+      })
+      .map((d) => {
         const role = d.role === 'model' ? 'model' : 'user';
         return {
           role,
@@ -229,12 +237,14 @@ exports.coachChat = onCall(
     batch.set(userMsgRef, {
       role: 'user',
       text: rawMessage,
+      dateKey,
       createdAt: FieldValue.serverTimestamp(),
       sortOrder: nowMs
     });
     batch.set(botMsgRef, {
       role: 'model',
       text: replyText,
+      dateKey,
       createdAt: FieldValue.serverTimestamp(),
       sortOrder: nowMs + 1
     });
