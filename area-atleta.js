@@ -142,7 +142,13 @@ function getDemoDb() {
   const raw = localStorage.getItem(DEMO_STORAGE_KEY);
   if (raw) {
     try {
-      return JSON.parse(raw);
+      const parsed = JSON.parse(raw);
+      // Migrazione automatica vecchio link demo trainingpeaks -> coachpeaking.com
+      if (parsed && parsed.users && parsed.users['demo-active'] && parsed.users['demo-active'].planUrl === 'https://www.trainingpeaks.com') {
+        parsed.users['demo-active'].planUrl = 'https://coachpeaking.com';
+        localStorage.setItem(DEMO_STORAGE_KEY, JSON.stringify(parsed));
+      }
+      return parsed;
     } catch (_) {}
   }
   const initial = {

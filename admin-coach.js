@@ -108,7 +108,7 @@ function getDemoDb() {
         planStartDate: '2026-03-01',
         planEndDate: '2026-12-31',
         goal: 'Nove Colli 200 km — Sotto le 7h 30m',
-        planUrl: 'https://www.trainingpeaks.com',
+        planUrl: 'https://coachpeaking.com',
         coachNotes: 'Focus su estensione Sweetspot Z4 e gestione salite lunghe.',
         dailyMessageLimit: 30
       },
