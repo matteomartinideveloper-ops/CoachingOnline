@@ -116,13 +116,18 @@ function formatAiMarkdown(raw) {
         html += '<ul>';
         inList = true;
       }
-      html += `<li>${bulletMatch[1].replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')}</li>`;
+      const itemHtml = bulletMatch[1]
+        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.+?)\*/g, '<em>$1</em>');
+      html += `<li>${itemHtml}</li>`;
     } else {
       if (inList) {
         html += '</ul>';
         inList = false;
       }
-      const formatted = line.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+      const formatted = line
+        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.+?)\*/g, '<em>$1</em>');
       html += formatted ? `<p style="margin:0 0 8px;">${formatted}</p>` : '';
     }
   }
@@ -153,7 +158,7 @@ function getDemoDb() {
         planStartDate: '2026-03-01',
         planEndDate: '2026-12-31',
         goal: 'Nove Colli 200 km — Sotto le 7h 30m',
-        planUrl: 'https://www.trainingpeaks.com',
+        planUrl: 'https://coachpeaking.com',
         coachNotes: 'Focus su estensione Sweetspot Z4 e gestione salite lunghe a cadenza 75-80 rpm. 2 sedute Core a settimana.',
         dailyMessageLimit: 30
       },
@@ -268,12 +273,11 @@ function renderDashboard(profile, isAdmin, messages, usageToday) {
       planBadgeId.classList.add('hidden');
     }
 
-    if (profile.planUrl && /^https?:\/\//i.test(profile.planUrl)) {
-      planExternalLink.href = profile.planUrl;
-      planExternalLink.classList.remove('hidden');
-    } else {
-      planExternalLink.classList.add('hidden');
-    }
+    planExternalLink.href =
+      profile.planUrl && /^https?:\/\//i.test(profile.planUrl)
+        ? profile.planUrl
+        : 'https://coachpeaking.com';
+    planExternalLink.classList.remove('hidden');
   } else {
     athleteStatusPill.className = `status-pill ${expired ? 'is-expired' : 'is-inactive'}`;
     athleteStatusPill.textContent = expired ? 'PIANO SCADUTO' : 'NESSUN PIANO ATTIVO';
@@ -552,6 +556,15 @@ btnLogout.addEventListener('click', async () => {
   }
 });
 
+function updateChatComposerState() {
+  const hasText = chatInput.value.trim().length > 0;
+  chatSendBtn.classList.toggle('is-visible', hasText);
+  chatInput.style.height = 'auto';
+  chatInput.style.height = Math.min(chatInput.scrollHeight, 110) + 'px';
+}
+
+chatInput.addEventListener('input', updateChatComposerState);
+
 chatInput.addEventListener('keydown', (e) => {
   if (e.key === 'Enter' && !e.shiftKey) {
     e.preventDefault();
@@ -569,6 +582,7 @@ chatForm.addEventListener('submit', async (e) => {
   isSendingChat = true;
   chatSendBtn.disabled = true;
   chatInput.value = '';
+  updateChatComposerState();
 
   // Remove welcome prompt card if it's the first message
   if (chatMessagesEl.querySelector('.chat-welcome-prompts')) {
@@ -693,3 +707,107 @@ if (IS_DEMO) {
 window.addEventListener('coc:languageChanged', () => {
   setAuthMode(authMode);
 });
+
+// ============================================================================
+// MOBILE VIEW SWITCHER (Il tuo Piano <-> Coach AI)
+// ============================================================================
+const mobileViewTabs = document.querySelectorAll('.mobile-view-tab');
+const panelPlan = document.getElementById('panel-plan');
+const panelChat = document.getElementById('panel-chat');
+
+mobileViewTabs.forEach((tab) => {
+  tab.addEventListener('click', () => {
+    const target = tab.dataset.panel;
+    mobileViewTabs.forEach((t) => {
+      const active = t === tab;
+      t.classList.toggle('active', active);
+      t.setAttribute('aria-selected', String(active));
+    });
+    if (panelPlan && panelChat) {
+      panelPlan.classList.toggle('is-mobile-active', target === 'plan');
+      panelChat.classList.toggle('is-mobile-active', target === 'chat');
+      if (target === 'chat') {
+        chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
+      }
+    }
+  });
+});
+
+// ============================================================================
+// PWA INSTALL BUTTON & SERVICE WORKER
+// ============================================================================
+let deferredInstallPrompt = null;
+const installBtns = document.querySelectorAll('.js-install-app');
+const installModal = document.getElementById('install-modal');
+const installModalClose = document.getElementById('install-modal-close');
+const installModalOk = document.getElementById('install-modal-ok');
+
+const isStandalone =
+  window.matchMedia('(display-mode: standalone)').matches ||
+  window.navigator.standalone === true;
+
+if (isStandalone) {
+  installBtns.forEach((b) => b.classList.add('hidden'));
+}
+
+// Registra Service Worker solo su HTTPS o localhost (non su file://)
+if (
+  'serviceWorker' in navigator &&
+  (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')
+) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+  installBtns.forEach((b) => b.classList.remove('hidden'));
+});
+
+window.addEventListener('appinstalled', () => {
+  deferredInstallPrompt = null;
+  installBtns.forEach((b) => b.classList.add('hidden'));
+});
+
+function openInstallModal() {
+  if (!installModal) return;
+  const ua = navigator.userAgent || '';
+  const isIos = /iPhone|iPad|iPod/i.test(ua);
+  const iosBox = document.getElementById('install-guide-ios');
+  const androidBox = document.getElementById('install-guide-android');
+  if (iosBox && androidBox) {
+    iosBox.classList.toggle('is-highlighted', isIos);
+    androidBox.classList.toggle('is-highlighted', !isIos);
+  }
+  installModal.classList.remove('hidden');
+}
+
+function closeInstallModal() {
+  if (installModal) installModal.classList.add('hidden');
+}
+
+installBtns.forEach((btn) => {
+  btn.addEventListener('click', async () => {
+    if (deferredInstallPrompt) {
+      deferredInstallPrompt.prompt();
+      try {
+        const choice = await deferredInstallPrompt.userChoice;
+        if (choice && choice.outcome === 'accepted') {
+          deferredInstallPrompt = null;
+          installBtns.forEach((b) => b.classList.add('hidden'));
+        }
+      } catch (_) {}
+      return;
+    }
+    openInstallModal();
+  });
+});
+
+if (installModalClose) installModalClose.addEventListener('click', closeInstallModal);
+if (installModalOk) installModalOk.addEventListener('click', closeInstallModal);
+if (installModal) {
+  installModal.addEventListener('click', (e) => {
+    if (e.target === installModal) closeInstallModal();
+  });
+}
+

@@ -2,10 +2,15 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0c0f16">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="COC Atleta">
   <meta name="description" content="Area Riservata Atleta — Coaching Online Ciclismo con Daniel Rocchi: consulta il tuo piano attivo e chatta con il Coach AI basato sul metodo Daniel Rocchi.">
   <title>Area Riservata Atleta | Coaching Online Ciclismo — Daniel Rocchi</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="image/app-icon-192.png">
   <link rel="icon" type="image/png" href="image/logo-dragon-mark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +20,7 @@
   <script src="i18n.js"></script>
   <script src="firebase-config.js"></script>
 </head>
-<body>
+<body class="portal-page">
   <!-- Site Header -->
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Coaching Online Ciclismo home">
@@ -109,6 +114,11 @@
           <div class="auth-footer-links" id="reset-pwd-wrap">
             <button type="button" class="auth-link-btn" id="btn-reset-pwd" data-i18n="portal_forgot_pwd">Password dimenticata?</button>
           </div>
+          <div class="auth-install-wrap">
+            <button type="button" class="install-app-btn js-install-app" id="btn-install-app-auth">
+              <span>📲</span> <span data-i18n="portal_install_btn">Installa App sul telefono</span>
+            </button>
+          </div>
         </div>
       </section>
 
@@ -122,14 +132,27 @@
           </div>
           <div class="dashboard-actions">
             <span id="athlete-status-pill" class="status-pill is-inactive">NESSUN PIANO ATTIVO</span>
-            <a href="admin-coach.html" id="btn-go-admin" class="button button-ghost hidden" style="padding:9px 14px; font-size:12px;">🛠️ Admin Coach</a>
-            <button type="button" id="btn-logout" class="button button-ghost" style="padding:9px 14px; font-size:12px;" data-i18n="portal_btn_logout">ESCI</button>
+            <button type="button" class="install-app-btn js-install-app" id="btn-install-app">
+              <span>📲</span> <span data-i18n="portal_install_btn">Installa App</span>
+            </button>
+            <a href="admin-coach.html" id="btn-go-admin" class="button button-ghost hidden" style="padding:8px 12px; font-size:11.5px;">🛠️ Admin</a>
+            <button type="button" id="btn-logout" class="button button-ghost" style="padding:8px 12px; font-size:11.5px;" data-i18n="portal_btn_logout">ESCI</button>
           </div>
+        </div>
+
+        <!-- Mobile Switcher (solo smartphone <= 768px) -->
+        <div class="mobile-view-tabs" role="tablist" aria-label="Vista mobile">
+          <button type="button" class="mobile-view-tab active" data-panel="plan" role="tab" aria-selected="true">
+            📋 <span data-i18n="portal_mobile_plan">Il tuo Piano</span>
+          </button>
+          <button type="button" class="mobile-view-tab" data-panel="chat" role="tab" aria-selected="false">
+            💬 <span data-i18n="portal_mobile_chat">Coach AI</span>
+          </button>
         </div>
 
         <div class="dashboard-grid">
           <!-- LEFT COLUMN: ACTIVE PLAN -->
-          <div class="portal-card">
+          <div class="portal-card is-mobile-active" id="panel-plan">
             <div class="portal-card-head">
               <h2 data-i18n="portal_plan_heading">IL TUO PIANO</h2>
               <span id="plan-badge-id" class="chat-quota-badge hidden"></span>
@@ -158,11 +181,18 @@
                 </div>
 
                 <div class="plan-cta-stack">
-                  <a id="plan-external-link" href="#" target="_blank" rel="noopener noreferrer" class="button button-primary hidden">
-                    <span data-i18n="portal_open_plan_btn">APRI PIANO / TRAININGPEAKS</span> <span>↗</span>
+                  <a id="plan-external-link" href="https://coachpeaking.com" target="_blank" rel="noopener noreferrer" class="button button-primary portal-btn-sm">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                    </svg>
+                    <span data-i18n="portal_open_plan_btn">CoachPeaking</span>
                   </a>
-                  <a href="mailto:info@coachingonlineciclismo.it?subject=Supporto%20Area%20Atleta" class="button button-ghost">
-                    <span data-i18n="portal_email_coach_btn">SCRIVI AL COACH VIA EMAIL</span> <span>↗</span>
+                  <a href="mailto:info@coachingonlineciclismo.it?subject=Supporto%20Area%20Atleta" class="button button-ghost portal-btn-sm">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <span data-i18n="portal_email_coach_btn">Contattami</span>
                   </a>
                 </div>
               </div>
@@ -184,12 +214,9 @@
           </div>
 
           <!-- RIGHT COLUMN: COACH AI CHAT -->
-          <div class="portal-card chat-card">
+          <div class="portal-card chat-card" id="panel-chat">
             <div class="portal-card-head">
-              <div>
-                <h2 data-i18n="portal_ai_heading">COACH AI · METODO DANIEL ROCCHI</h2>
-                <p class="chat-subtitle" data-i18n="portal_ai_sub">Assistente AI istruito sulla metodologia di Daniel e sul tuo piano attivo</p>
-              </div>
+              <h2 data-i18n="portal_ai_heading">COACH AI · METODO DANIEL ROCCHI</h2>
               <div class="chat-head-meta">
                 <span id="chat-quota-badge" class="chat-quota-badge">0 / 30 oggi</span>
                 <button type="button" id="btn-clear-chat" class="chat-clear-btn" data-i18n="portal_ai_clear">Pulisci chat</button>
@@ -209,12 +236,18 @@
             <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
 
             <form id="chat-form" class="chat-input-bar">
-              <textarea id="chat-input" class="chat-input" rows="1" placeholder="Scrivi una domanda al Coach AI (es. adattamento rulli, fatica, nutrizione)..." maxlength="2000"></textarea>
-              <button type="submit" id="chat-send-btn" class="button button-primary chat-send-btn" data-i18n="portal_ai_send">INVIA ↗</button>
+              <div class="chat-composer">
+                <textarea id="chat-input" class="chat-input" rows="1" placeholder="Scrivi al Coach AI..." maxlength="2000"></textarea>
+                <button type="submit" id="chat-send-btn" class="chat-send-btn" aria-label="Invia messaggio" title="Invia">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="12" y1="19" x2="12" y2="5"></line>
+                    <polyline points="5 12 12 5 19 12"></polyline>
+                  </svg>
+                </button>
+              </div>
             </form>
             <div class="chat-disclaimer">
-              <span data-i18n="portal_ai_disclaimer">Assistente AI basato sul metodo Daniel Rocchi. Non sostituisce pareri medici. Per infortuni o cambi calendario scrivi a</span>
-              <a href="mailto:info@coachingonlineciclismo.it">info@coachingonlineciclismo.it</a>.
+              <span data-i18n="portal_ai_disclaimer">Assistente AI basato sul metodo Daniel Rocchi. Non sostituisce pareri medici.</span>
             </div>
           </div>
         </div>
@@ -240,6 +273,38 @@
       <a href="index.html" data-i18n="nav_back_home">← Torna alla Home</a>
     </div>
   </footer>
+
+  <!-- Install PWA Modal (iOS / istruzioni manuali) -->
+  <div id="install-modal" class="install-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="install-modal-title">
+    <div class="install-modal-card">
+      <div class="install-modal-head">
+        <h3 id="install-modal-title" data-i18n="portal_install_title">INSTALLA L'APP SUL TELEFONO</h3>
+        <button type="button" id="install-modal-close" class="install-modal-close" aria-label="Chiudi">×</button>
+      </div>
+      <div class="install-modal-body">
+        <p class="install-modal-intro" data-i18n="portal_install_intro">Aggiungi l'Area Atleta alla schermata Home per aprirla a schermo intero come un'app nativa, senza passare dal browser.</p>
+
+        <div class="install-step-box" id="install-guide-ios">
+          <strong>🍎 iPhone / iPad (Safari)</strong>
+          <ol>
+            <li data-i18n="portal_install_ios_1">Tocca il pulsante <strong>Condividi</strong> (icona quadrato con freccia verso l'alto) nella barra in basso.</li>
+            <li data-i18n="portal_install_ios_2">Scorri e seleziona <strong>"Aggiungi alla schermata Home"</strong>, poi tocca <strong>Aggiungi</strong>.</li>
+          </ol>
+        </div>
+
+        <div class="install-step-box" id="install-guide-android">
+          <strong>🤖 Android (Chrome / Edge)</strong>
+          <ol>
+            <li data-i18n="portal_install_android_1">Tocca il menu <strong>⋮</strong> in alto a destra nel browser.</li>
+            <li data-i18n="portal_install_android_2">Seleziona <strong>"Installa app"</strong> oppure <strong>"Aggiungi a schermata Home"</strong>.</li>
+          </ol>
+        </div>
+      </div>
+      <div class="install-modal-foot">
+        <button type="button" id="install-modal-ok" class="button button-primary" style="width:100%; justify-content:center;" data-i18n="portal_install_close">HO CAPITO</button>
+      </div>
+    </div>
+  </div>
 
   <script src="area-atleta.js"></script>
 </body>

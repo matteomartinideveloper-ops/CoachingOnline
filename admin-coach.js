@@ -63,7 +63,16 @@ const aiTone = document.getElementById('ai-tone');
 const aiKb = document.getElementById('ai-kb');
 const aiSaveBtn = document.getElementById('ai-save-btn');
 
+const athleteDetailWrap = document.getElementById('athlete-detail-wrap');
+const subtabButtons = document.querySelectorAll('.athlete-subtab-btn');
+const subtabProfile = document.getElementById('subtab-profile');
+const subtabChat = document.getElementById('subtab-chat');
+const adminChatCount = document.getElementById('admin-chat-count');
+const adminChatRefresh = document.getElementById('admin-chat-refresh');
+const adminChatMessages = document.getElementById('admin-chat-messages');
+
 let allAthletes = [];
+let messageCounts = {};
 let selectedUid = null;
 let fbAuth = null;
 let fbDb = null;
@@ -147,7 +156,7 @@ function renderAthleteList() {
   athleteListEl.innerHTML = '';
 
   if (!filtered.length) {
-    athleteListEl.innerHTML = '<p style="color:var(--text-dim); font-size:13px; margin:8px 0;">Nessun atleta trovato.</p>';
+    athleteListEl.innerHTML = '<p style="color:var(--text-dim); font-size:12.5px; margin:6px 0;">Nessun atleta trovato.</p>';
     return;
   }
 
@@ -159,6 +168,8 @@ function renderAthleteList() {
     const st = athlete.planStatus || 'inactive';
     const pillClass = st === 'active' ? 'is-active' : st === 'expired' ? 'is-expired' : 'is-inactive';
     const pillText = st === 'active' ? 'ATTIVO' : st === 'expired' ? 'SCADUTO' : 'INATTIVO';
+    const msgCount = Number(messageCounts[athlete.uid] || 0);
+    const chatBadgeHtml = msgCount > 0 ? `<span class="athlete-chat-badge" title="Messaggi in chat Coach AI">💬 ${msgCount}</span>` : '';
 
     btn.innerHTML = `
       <div class="athlete-row-top">
@@ -166,7 +177,14 @@ function renderAthleteList() {
         <span class="status-pill ${pillClass}" style="padding:3px 8px; font-size:9.5px;">${pillText}</span>
       </div>
       <span class="athlete-row-email">${escapeHtml(athlete.email || '')}</span>
-      ${athlete.planTitle ? `<span class="athlete-row-plan">📋 ${escapeHtml(athlete.planTitle)}</span>` : ''}
+      ${
+        athlete.planTitle || chatBadgeHtml
+          ? `<div class="athlete-row-meta">
+               <span class="athlete-row-plan" style="margin-top:0;">${athlete.planTitle ? '📋 ' + escapeHtml(athlete.planTitle) : ''}</span>
+               ${chatBadgeHtml}
+             </div>`
+          : ''
+      }
     `;
 
     btn.addEventListener('click', () => selectAthlete(athlete.uid));
@@ -182,6 +200,103 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
+function formatChatMarkdown(raw) {
+  const safe = escapeHtml(raw);
+  const lines = safe.split('\n');
+  let html = '';
+  let inList = false;
+  for (const line of lines) {
+    const bulletMatch = line.match(/^\s*[-*•]\s+(.*)$/);
+    if (bulletMatch) {
+      if (!inList) {
+        html += '<ul>';
+        inList = true;
+      }
+      const itemHtml = bulletMatch[1]
+        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.+?)\*/g, '<em>$1</em>');
+      html += `<li>${itemHtml}</li>`;
+    } else {
+      if (inList) {
+        html += '</ul>';
+        inList = false;
+      }
+      const formatted = line
+        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.+?)\*/g, '<em>$1</em>');
+      html += formatted ? `<p style="margin:0 0 6px;">${formatted}</p>` : '';
+    }
+  }
+  if (inList) html += '</ul>';
+  return html || '<p style="margin:0;"></p>';
+}
+
+function formatMsgTimestamp(msg) {
+  let d = null;
+  if (msg.createdAt && typeof msg.createdAt.toDate === 'function') {
+    d = msg.createdAt.toDate();
+  } else if (typeof msg.sortOrder === 'number' && msg.sortOrder > 1000000000000) {
+    d = new Date(msg.sortOrder);
+  }
+  if (!d || isNaN(d.getTime())) return '';
+  return d.toLocaleString('it-IT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+}
+
+function renderAdminChatHistory(messages) {
+  const list = messages || [];
+  adminChatCount.textContent = String(list.length);
+  adminChatMessages.innerHTML = '';
+
+  if (!list.length) {
+    adminChatMessages.innerHTML = '<p class="admin-chat-empty">Nessuna domanda inviata al Coach AI da questo atleta.</p>';
+    return;
+  }
+
+  list.forEach((m) => {
+    const div = document.createElement('div');
+    const isUser = m.role === 'user';
+    div.className = `chat-msg ${isUser ? 'is-user' : 'is-model'}`;
+    const roleLabel = isUser ? 'ATLETA' : 'COACH AI';
+    const timeStr = formatMsgTimestamp(m);
+    const timeHtml = timeStr ? `<span class="admin-chat-time">· ${escapeHtml(timeStr)}</span>` : '';
+    const bodyHtml = isUser
+      ? `<p style="margin:0; white-space:pre-wrap;">${escapeHtml(m.text)}</p>`
+      : formatChatMarkdown(m.text);
+    div.innerHTML = `<span class="chat-msg-role">${roleLabel}${timeHtml}</span>${bodyHtml}`;
+    adminChatMessages.appendChild(div);
+  });
+
+  adminChatMessages.scrollTop = adminChatMessages.scrollHeight;
+}
+
+async function loadAthleteChatHistory(uid) {
+  if (IS_DEMO) {
+    const db = getDemoDb();
+    const msgs = (db.messages && db.messages[uid]) ? db.messages[uid] : [];
+    messageCounts[uid] = msgs.length;
+    renderAdminChatHistory(msgs);
+    renderAthleteList();
+    return;
+  }
+
+  adminChatMessages.innerHTML = '<p class="admin-chat-empty">Caricamento cronologia chat...</p>';
+  try {
+    const { fsMod } = fbMods;
+    const msgQuery = fsMod.query(
+      fsMod.collection(fbDb, 'users', uid, 'messages'),
+      fsMod.orderBy('sortOrder', 'asc'),
+      fsMod.limit(100)
+    );
+    const snap = await fsMod.getDocs(msgQuery);
+    const msgs = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+    messageCounts[uid] = msgs.length;
+    renderAdminChatHistory(msgs);
+    renderAthleteList();
+  } catch (err) {
+    adminChatMessages.innerHTML = `<p class="admin-chat-empty">Errore caricamento chat: ${escapeHtml(err.message || err)}</p>`;
+  }
+}
+
 function selectAthlete(uid) {
   selectedUid = uid;
   clearBoxAlert(editorAlert);
@@ -189,7 +304,7 @@ function selectAthlete(uid) {
   if (!athlete) return;
 
   editorEmpty.classList.add('hidden');
-  editorForm.classList.remove('hidden');
+  athleteDetailWrap.classList.remove('hidden');
   editorHeading.textContent = athlete.displayName || athlete.email || 'ATLETA';
 
   const st = athlete.planStatus || 'inactive';
@@ -211,7 +326,28 @@ function selectAthlete(uid) {
   edNotes.value = athlete.coachNotes || '';
 
   renderAthleteList();
+  loadAthleteChatHistory(uid);
 }
+
+adminChatRefresh.addEventListener('click', () => {
+  if (selectedUid) loadAthleteChatHistory(selectedUid);
+});
+
+subtabButtons.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const target = btn.dataset.subtab;
+    subtabButtons.forEach((b) => {
+      const isAct = b === btn;
+      b.classList.toggle('active', isAct);
+      b.setAttribute('aria-selected', String(isAct));
+    });
+    subtabProfile.classList.toggle('hidden', target !== 'profile');
+    subtabChat.classList.toggle('hidden', target !== 'chat');
+    if (target === 'chat') {
+      adminChatMessages.scrollTop = adminChatMessages.scrollHeight;
+    }
+  });
+});
 
 edPlanPreset.addEventListener('change', () => {
   const val = edPlanPreset.value;
@@ -383,6 +519,19 @@ async function loadLiveAdminData() {
   const usersSnap = await fsMod.getDocs(fsMod.collection(fbDb, 'users'));
   allAthletes = usersSnap.docs.map((d) => ({ uid: d.id, ...d.data() }));
   allAthletes.sort((a, b) => (a.displayName || a.email || '').localeCompare(b.displayName || b.email || ''));
+
+  // Carica i conteggi messaggi per ogni atleta (leggero con getCountFromServer)
+  if (typeof fsMod.getCountFromServer === 'function') {
+    await Promise.all(
+      allAthletes.map(async (a) => {
+        try {
+          const countSnap = await fsMod.getCountFromServer(fsMod.collection(fbDb, 'users', a.uid, 'messages'));
+          messageCounts[a.uid] = countSnap.data().count || 0;
+        } catch (_) {}
+      })
+    );
+  }
+
   renderAthleteList();
   if (allAthletes.length > 0 && !selectedUid) {
     selectAthlete(allAthletes[0].uid);
@@ -408,6 +557,9 @@ if (IS_DEMO) {
 
   const db = getDemoDb();
   allAthletes = Object.values(db.users);
+  allAthletes.forEach((a) => {
+    messageCounts[a.uid] = (db.messages && db.messages[a.uid]) ? db.messages[a.uid].length : 0;
+  });
   renderAthleteList();
   if (allAthletes.length > 0) selectAthlete(allAthletes[0].uid);
 

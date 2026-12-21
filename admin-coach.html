@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="area-atleta.css">
   <script src="firebase-config.js"></script>
 </head>
-<body>
+<body class="portal-page">
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Coaching Online Ciclismo home">
       <div class="brand-logo-wrap">
@@ -103,98 +103,122 @@
             </div>
           </div>
 
-          <!-- Right: Athlete Editor -->
+          <!-- Right: Athlete Editor + Chat History (Tabbed) -->
           <div class="portal-card">
             <div class="portal-card-head">
               <h2 id="editor-heading">SELEZIONA UN ATLETA</h2>
               <span id="editor-status-pill" class="status-pill is-inactive hidden">INATTIVO</span>
             </div>
             <div class="portal-card-body">
-              <div id="editor-empty" style="color:var(--text-dim); font-size:14px; padding:24px 0;">
-                Seleziona un atleta dalla lista a sinistra per attivare il suo piano, impostare scadenze, link TrainingPeaks/PDF e note personali per il Coach AI.
+              <div id="editor-empty" style="color:var(--text-dim); font-size:13px; padding:18px 0;">
+                Seleziona un atleta dalla lista a sinistra per attivare il suo piano, impostare scadenze, link TrainingPeaks/PDF e consultare lo storico chat con il Coach AI.
               </div>
 
-              <form id="athlete-editor-form" class="hidden">
-                <div id="editor-alert" class="portal-alert" role="alert"></div>
-
-                <div class="admin-form-grid">
-                  <div class="portal-form-group">
-                    <label for="ed-name">Nome Atleta</label>
-                    <input type="text" id="ed-name" class="portal-input" required>
-                  </div>
-                  <div class="portal-form-group">
-                    <label for="ed-email">Email</label>
-                    <input type="email" id="ed-email" class="portal-input" disabled style="opacity:0.7;">
-                  </div>
-
-                  <div class="portal-form-group">
-                    <label for="ed-status">Stato Piano</label>
-                    <select id="ed-status" class="portal-select">
-                      <option value="active">✅ ATTIVO (sblocca piano + Coach AI)</option>
-                      <option value="inactive">⏸️ INATTIVO (in attesa)</option>
-                      <option value="expired">⛔ SCADUTO</option>
-                    </select>
-                  </div>
-                  <div class="portal-form-group">
-                    <label for="ed-limit">Limite Messaggi AI / Giorno</label>
-                    <input type="number" id="ed-limit" class="portal-input" min="1" max="200" value="30">
-                  </div>
-
-                  <div class="portal-form-group">
-                    <label for="ed-plan-preset">Scegli Pacchetto dal Catalogo</label>
-                    <select id="ed-plan-preset" class="portal-select">
-                      <option value="">— Personalizzato / Seleziona —</option>
-                      <option value="SUB-CYC-PRO|Cycling Coaching Pro (Mensile)">SUB-CYC-PRO · Cycling Coaching Pro</option>
-                      <option value="SUB-CYC-ELITE|Elite 1:1 VIP Coaching">SUB-CYC-ELITE · Elite 1:1 VIP Coaching</option>
-                      <option value="SUB-FTP-1|Test FTP & Power Monitoring">SUB-FTP-1 · Test FTP & Power Monitoring</option>
-                      <option value="SUB-STR-CORE|Strength & Core Conditioning">SUB-STR-CORE · Strength & Core</option>
-                      <option value="BX-STR-01|Nove Colli (Box 12 Settimane)">BX-STR-01 · Nove Colli</option>
-                      <option value="BX-STR-02|Sportful Dolomiti Race (Box 12 Sett.)">BX-STR-02 · Sportful Dolomiti Race</option>
-                      <option value="BX-STR-03|Sölden Ötztaler Radmarathon (Box 16 Sett.)">BX-STR-03 · Ötztaler Radmarathon</option>
-                      <option value="BX-MTB-01|Sellaronda Hero Extreme (Box 16 Sett.)">BX-MTB-01 · Sellaronda Hero</option>
-                      <option value="BDL-TOTAL-ATHLETE|Combo Total Athlete Mensile">BDL-TOTAL-ATHLETE · Combo Total Athlete</option>
-                      <option value="BDL-ANNUAL-VIP|Full Season All-Inclusive 365">BDL-ANNUAL-VIP · Full Season 365</option>
-                    </select>
-                  </div>
-                  <div class="portal-form-group">
-                    <label for="ed-plan-id">Codice ID Pacchetto</label>
-                    <input type="text" id="ed-plan-id" class="portal-input" placeholder="Es. SUB-CYC-PRO">
-                  </div>
-
-                  <div class="portal-form-group is-full">
-                    <label for="ed-plan-title">Titolo Piano visibile all'atleta</label>
-                    <input type="text" id="ed-plan-title" class="portal-input" placeholder="Es. Cycling Coaching Pro — Stagione 2026">
-                  </div>
-
-                  <div class="portal-form-group">
-                    <label for="ed-start">Data Inizio</label>
-                    <input type="date" id="ed-start" class="portal-input">
-                  </div>
-                  <div class="portal-form-group">
-                    <label for="ed-end">Data Scadenza / Rinnovo (opzionale)</label>
-                    <input type="date" id="ed-end" class="portal-input">
-                  </div>
-
-                  <div class="portal-form-group is-full">
-                    <label for="ed-goal">Obiettivo / Gara dell'atleta</label>
-                    <input type="text" id="ed-goal" class="portal-input" placeholder="Es. Nove Colli 200 km — Obiettivo sotto 7h30">
-                  </div>
-
-                  <div class="portal-form-group is-full">
-                    <label for="ed-url">Link Esterno Piano (TrainingPeaks / PDF / Google Drive)</label>
-                    <input type="url" id="ed-url" class="portal-input" placeholder="https://www.trainingpeaks.com/...">
-                  </div>
-
-                  <div class="portal-form-group is-full">
-                    <label for="ed-notes">Note del Coach (visibili all'atleta e lette dal Coach AI)</label>
-                    <textarea id="ed-notes" class="portal-textarea" placeholder="Es. FTP attuale 265W (3.8 W/kg). Focus su salite lunghe e cadenza. Attenzione al ginocchio sinistro su rapporti duri."></textarea>
-                  </div>
+              <div id="athlete-detail-wrap" class="hidden">
+                <!-- Sub-Tab Control -->
+                <div class="athlete-subtabs" role="tablist">
+                  <button type="button" class="athlete-subtab-btn active" data-subtab="profile" role="tab" aria-selected="true">
+                    📋 Scheda Cliente & Piano
+                  </button>
+                  <button type="button" class="athlete-subtab-btn" data-subtab="chat" role="tab" aria-selected="false">
+                    💬 Chat AI <span id="admin-chat-count" class="subtab-count">0</span>
+                  </button>
                 </div>
 
-                <button type="submit" id="ed-save-btn" class="button button-primary" style="margin-top:8px;">
-                  SALVA MODIFICHE ATLETA ✓
-                </button>
-              </form>
+                <!-- SUB-TAB 1: Scheda Cliente -->
+                <div id="subtab-profile">
+                  <form id="athlete-editor-form">
+                    <div id="editor-alert" class="portal-alert" role="alert"></div>
+
+                    <div class="admin-form-grid">
+                      <div class="portal-form-group">
+                        <label for="ed-name">Nome Atleta</label>
+                        <input type="text" id="ed-name" class="portal-input" required>
+                      </div>
+                      <div class="portal-form-group">
+                        <label for="ed-email">Email</label>
+                        <input type="email" id="ed-email" class="portal-input" disabled style="opacity:0.7;">
+                      </div>
+
+                      <div class="portal-form-group">
+                        <label for="ed-status">Stato Piano</label>
+                        <select id="ed-status" class="portal-select">
+                          <option value="active">✅ ATTIVO (sblocca piano + Coach AI)</option>
+                          <option value="inactive">⏸️ INATTIVO (in attesa)</option>
+                          <option value="expired">⛔ SCADUTO</option>
+                        </select>
+                      </div>
+                      <div class="portal-form-group">
+                        <label for="ed-limit">Limite Messaggi AI / Giorno</label>
+                        <input type="number" id="ed-limit" class="portal-input" min="1" max="200" value="30">
+                      </div>
+
+                      <div class="portal-form-group">
+                        <label for="ed-plan-preset">Scegli Pacchetto dal Catalogo</label>
+                        <select id="ed-plan-preset" class="portal-select">
+                          <option value="">— Personalizzato / Seleziona —</option>
+                          <option value="SUB-CYC-PRO|Cycling Coaching Pro (Mensile)">SUB-CYC-PRO · Cycling Coaching Pro</option>
+                          <option value="SUB-CYC-ELITE|Elite 1:1 VIP Coaching">SUB-CYC-ELITE · Elite 1:1 VIP Coaching</option>
+                          <option value="SUB-FTP-1|Test FTP & Power Monitoring">SUB-FTP-1 · Test FTP & Power Monitoring</option>
+                          <option value="SUB-STR-CORE|Strength & Core Conditioning">SUB-STR-CORE · Strength & Core</option>
+                          <option value="BX-STR-01|Nove Colli (Box 12 Settimane)">BX-STR-01 · Nove Colli</option>
+                          <option value="BX-STR-02|Sportful Dolomiti Race (Box 12 Sett.)">BX-STR-02 · Sportful Dolomiti Race</option>
+                          <option value="BX-STR-03|Sölden Ötztaler Radmarathon (Box 16 Sett.)">BX-STR-03 · Ötztaler Radmarathon</option>
+                          <option value="BX-MTB-01|Sellaronda Hero Extreme (Box 16 Sett.)">BX-MTB-01 · Sellaronda Hero</option>
+                          <option value="BDL-TOTAL-ATHLETE|Combo Total Athlete Mensile">BDL-TOTAL-ATHLETE · Combo Total Athlete</option>
+                          <option value="BDL-ANNUAL-VIP|Full Season All-Inclusive 365">BDL-ANNUAL-VIP · Full Season 365</option>
+                        </select>
+                      </div>
+                      <div class="portal-form-group">
+                        <label for="ed-plan-id">Codice ID Pacchetto</label>
+                        <input type="text" id="ed-plan-id" class="portal-input" placeholder="Es. SUB-CYC-PRO">
+                      </div>
+
+                      <div class="portal-form-group is-full">
+                        <label for="ed-plan-title">Titolo Piano visibile all'atleta</label>
+                        <input type="text" id="ed-plan-title" class="portal-input" placeholder="Es. Cycling Coaching Pro — Stagione 2026">
+                      </div>
+
+                      <div class="portal-form-group">
+                        <label for="ed-start">Data Inizio</label>
+                        <input type="date" id="ed-start" class="portal-input">
+                      </div>
+                      <div class="portal-form-group">
+                        <label for="ed-end">Data Scadenza / Rinnovo (opzionale)</label>
+                        <input type="date" id="ed-end" class="portal-input">
+                      </div>
+
+                      <div class="portal-form-group is-full">
+                        <label for="ed-goal">Obiettivo / Gara dell'atleta</label>
+                        <input type="text" id="ed-goal" class="portal-input" placeholder="Es. Nove Colli 200 km — Obiettivo sotto 7h30">
+                      </div>
+
+                      <div class="portal-form-group is-full">
+                        <label for="ed-url">Link Esterno Piano (TrainingPeaks / PDF / Google Drive)</label>
+                        <input type="url" id="ed-url" class="portal-input" placeholder="https://www.trainingpeaks.com/...">
+                      </div>
+
+                      <div class="portal-form-group is-full">
+                        <label for="ed-notes">Note del Coach (visibili all'atleta e lette dal Coach AI)</label>
+                        <textarea id="ed-notes" class="portal-textarea" placeholder="Es. FTP attuale 265W (3.8 W/kg). Focus su salite lunghe e cadenza. Attenzione al ginocchio sinistro su rapporti duri."></textarea>
+                      </div>
+                    </div>
+
+                    <button type="submit" id="ed-save-btn" class="button button-primary" style="margin-top:8px;">
+                      SALVA MODIFICHE ATLETA ✓
+                    </button>
+                  </form>
+                </div>
+
+                <!-- SUB-TAB 2: Storico Chat AI -->
+                <div id="subtab-chat" class="hidden">
+                  <div class="admin-chat-toolbar">
+                    <span class="chat-subtitle" style="margin:0;">Domande fatte dall'atleta e risposte del Coach AI (sola lettura)</span>
+                    <button type="button" id="admin-chat-refresh" class="chat-clear-btn">↻ Aggiorna</button>
+                  </div>
+                  <div id="admin-chat-messages" class="admin-chat-list"></div>
+                </div>
+              </div>
             </div>
           </div>
         </div>

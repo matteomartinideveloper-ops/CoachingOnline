@@ -1,0 +1,30 @@
+{
+  "name": "Coaching Online Ciclismo — Area Atleta",
+  "short_name": "COC Atleta",
+  "description": "Area Riservata Atleti: consulta il tuo piano attivo e chatta con il Coach AI basato sul metodo Daniel Rocchi.",
+  "start_url": "./area-atleta.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0c0f16",
+  "theme_color": "#0c0f16",
+  "icons": [
+    {
+      "src": "image/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "image/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "image/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
