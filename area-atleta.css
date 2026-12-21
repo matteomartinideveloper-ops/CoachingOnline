@@ -1172,9 +1172,16 @@ body.portal-page .portal-btn-sm {
   flex-shrink: 0;
 }
 
-body.portal-page .site-footer {
-  padding-top: 24px;
-  padding-bottom: 20px;
+body.portal-page .site-footer.portal-footer {
+  padding: 12px 4.5% !important;
+  min-height: auto;
+}
+
+body.portal-page .site-footer.portal-footer .footer-bottom {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  border-top: none !important;
+  font-size: 11px;
 }
 
 .hidden {
