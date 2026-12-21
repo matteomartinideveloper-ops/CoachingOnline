@@ -731,6 +731,66 @@ body.portal-page .portal-btn-sm {
   border-color: var(--orange);
 }
 
+.chat-expand-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 26px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 3px;
+  color: var(--text-dim);
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.chat-expand-btn:hover {
+  color: #ffffff;
+  border-color: var(--orange);
+  background: rgba(255, 85, 0, 0.14);
+}
+
+.chat-expand-btn .icon-collapse {
+  display: none;
+}
+
+.chat-card.is-fullscreen .chat-expand-btn .icon-expand {
+  display: none;
+}
+
+.chat-card.is-fullscreen .chat-expand-btn .icon-collapse {
+  display: block;
+}
+
+body.chat-fullscreen-open {
+  overflow: hidden;
+}
+
+.chat-card.is-fullscreen {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2200 !important;
+  width: 100vw !important;
+  height: 100dvh !important;
+  min-height: 100dvh !important;
+  max-height: 100dvh !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.chat-card.is-fullscreen .portal-card-head {
+  padding-top: calc(12px + env(safe-area-inset-top, 0px));
+}
+
+.chat-card.is-fullscreen .chat-disclaimer {
+  padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+}
+
 .chat-messages {
   flex: 1;
   overflow-y: auto;

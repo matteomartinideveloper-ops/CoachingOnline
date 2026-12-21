@@ -58,6 +58,7 @@ const planExternalLink = document.getElementById('plan-external-link');
 
 const chatQuotaBadge = document.getElementById('chat-quota-badge');
 const btnClearChat = document.getElementById('btn-clear-chat');
+const btnExpandChat = document.getElementById('btn-expand-chat');
 const chatLockedOverlay = document.getElementById('chat-locked-overlay');
 const chatMessagesEl = document.getElementById('chat-messages');
 const chatForm = document.getElementById('chat-form');
@@ -752,6 +753,28 @@ mobileViewTabs.forEach((tab) => {
       }
     }
   });
+});
+
+// Fullscreen toggle per la chat AI
+function setChatFullscreen(enabled) {
+  if (!panelChat || !btnExpandChat) return;
+  panelChat.classList.toggle('is-fullscreen', enabled);
+  document.body.classList.toggle('chat-fullscreen-open', enabled);
+  btnExpandChat.setAttribute('aria-label', enabled ? 'Riduci chat' : 'Espandi a schermo intero');
+  btnExpandChat.title = enabled ? 'Riduci schermo' : 'Schermo intero';
+  chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
+}
+
+if (btnExpandChat && panelChat) {
+  btnExpandChat.addEventListener('click', () => {
+    setChatFullscreen(!panelChat.classList.contains('is-fullscreen'));
+  });
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && panelChat && panelChat.classList.contains('is-fullscreen')) {
+    setChatFullscreen(false);
+  }
 });
 
 // ============================================================================
