@@ -322,7 +322,6 @@ function renderChatMessages(messages, canUseAi) {
     const welcome = document.createElement('div');
     welcome.className = 'chat-msg is-model';
     welcome.innerHTML = `
-      <span class="chat-msg-role">COACH AI · METODO DANIEL ROCCHI</span>
       <p style="margin:0 0 8px;">Ciao! Sono l'assistente AI istruito sul metodo di <strong>Daniel Rocchi</strong> e sul tuo percorso attivo. Chiedimi pure dubbi su adattamenti meteo/rulli, gestione della fatica, zone di potenza o alimentazione in sella.</p>
       ${
         canUseAi
@@ -352,9 +351,8 @@ function renderChatMessages(messages, canUseAi) {
 function appendMessageBubble(role, text) {
   const div = document.createElement('div');
   div.className = `chat-msg ${role === 'user' ? 'is-user' : 'is-model'}`;
-  const roleLabel = role === 'user' ? 'TU' : 'COACH AI · METODO DANIEL ROCCHI';
   const contentHtml = role === 'user' ? `<p style="margin:0; white-space:pre-wrap;">${escapeHtml(text)}</p>` : formatAiMarkdown(text);
-  div.innerHTML = `<span class="chat-msg-role">${roleLabel}</span>${contentHtml}`;
+  div.innerHTML = contentHtml;
   chatMessagesEl.appendChild(div);
   chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
   return div;
@@ -364,10 +362,7 @@ function appendTypingBubble() {
   const div = document.createElement('div');
   div.className = 'chat-msg is-model';
   div.id = 'chat-typing-bubble';
-  div.innerHTML = `
-    <span class="chat-msg-role">COACH AI · METODO DANIEL ROCCHI</span>
-    <div class="chat-typing"><span></span><span></span><span></span></div>
-  `;
+  div.innerHTML = `<div class="chat-typing"><span></span><span></span><span></span></div>`;
   chatMessagesEl.appendChild(div);
   chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
   return div;
@@ -759,9 +754,11 @@ mobileViewTabs.forEach((tab) => {
 function setChatFullscreen(enabled) {
   if (!panelChat || !btnExpandChat) return;
   panelChat.classList.toggle('is-fullscreen', enabled);
+  document.documentElement.classList.toggle('chat-fullscreen-open', enabled);
   document.body.classList.toggle('chat-fullscreen-open', enabled);
   btnExpandChat.setAttribute('aria-label', enabled ? 'Riduci chat' : 'Espandi a schermo intero');
   btnExpandChat.title = enabled ? 'Riduci schermo' : 'Schermo intero';
+  if (enabled) window.scrollTo(0, 0);
   chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
 }
 

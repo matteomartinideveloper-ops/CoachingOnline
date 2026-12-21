@@ -735,14 +735,15 @@ body.portal-page .portal-btn-sm {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 26px;
+  width: 32px;
+  height: 30px;
   padding: 0;
   background: transparent;
   border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: 3px;
+  border-radius: 4px;
   color: var(--text-dim);
   cursor: pointer;
+  touch-action: manipulation;
   transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
 }
 
@@ -762,33 +763,6 @@ body.portal-page .portal-btn-sm {
 
 .chat-card.is-fullscreen .chat-expand-btn .icon-collapse {
   display: block;
-}
-
-body.chat-fullscreen-open {
-  overflow: hidden;
-}
-
-.chat-card.is-fullscreen {
-  position: fixed !important;
-  inset: 0 !important;
-  z-index: 2200 !important;
-  width: 100vw !important;
-  height: 100dvh !important;
-  min-height: 100dvh !important;
-  max-height: 100dvh !important;
-  margin: 0 !important;
-  border-radius: 0 !important;
-  border: none !important;
-  display: flex !important;
-  flex-direction: column !important;
-}
-
-.chat-card.is-fullscreen .portal-card-head {
-  padding-top: calc(12px + env(safe-area-inset-top, 0px));
-}
-
-.chat-card.is-fullscreen .chat-disclaimer {
-  padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px));
 }
 
 .chat-messages {
@@ -1568,4 +1542,51 @@ body.portal-page .site-footer.portal-footer .footer-bottom {
   body.portal-page .site-footer {
     padding: 18px 4% 20px;
   }
+
+  .chat-expand-btn {
+    width: 36px;
+    height: 32px;
+  }
+}
+
+/* Fullscreen Chat Overlay — definito in fondo per vincere sempre anche su mobile */
+html.chat-fullscreen-open,
+body.chat-fullscreen-open {
+  overflow: hidden !important;
+  height: 100% !important;
+}
+
+body.chat-fullscreen-open .site-header,
+body.chat-fullscreen-open .site-footer,
+body.chat-fullscreen-open .demo-banner,
+body.chat-fullscreen-open .dashboard-topbar,
+body.chat-fullscreen-open .mobile-view-tabs {
+  display: none !important;
+}
+
+#panel-chat.chat-card.is-fullscreen {
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  z-index: 9999 !important;
+  width: 100% !important;
+  height: 100% !important;
+  height: 100dvh !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+#panel-chat.chat-card.is-fullscreen .portal-card-head {
+  padding-top: calc(12px + env(safe-area-inset-top, 0px));
+}
+
+#panel-chat.chat-card.is-fullscreen .chat-disclaimer {
+  padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px));
 }

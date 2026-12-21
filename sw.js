@@ -4,7 +4,7 @@
  * Le chiamate Firebase / Google APIs passano sempre dirette in rete.
  */
 
-const CACHE_NAME = 'coc-portal-v1';
+const CACHE_NAME = 'coc-portal-v2';
 const STATIC_ASSETS = [
   './area-atleta.html',
   './area-atleta.css',
