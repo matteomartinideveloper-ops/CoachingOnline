@@ -132,11 +132,38 @@
           </div>
           <div class="dashboard-actions">
             <span id="athlete-status-pill" class="status-pill is-inactive">NESSUN PIANO ATTIVO</span>
-            <button type="button" class="install-app-btn js-install-app" id="btn-install-app">
-              <span>📲</span> <span data-i18n="portal_install_btn">Installa App</span>
-            </button>
-            <a href="admin-coach.html" id="btn-go-admin" class="button button-ghost hidden" style="padding:8px 12px; font-size:11.5px;">🛠️ Admin</a>
-            <button type="button" id="btn-logout" class="button button-ghost" style="padding:8px 12px; font-size:11.5px;" data-i18n="portal_btn_logout">ESCI</button>
+            <span class="portal-nav-divider" aria-hidden="true"></span>
+            <div class="portal-nav-group">
+              <button type="button" class="portal-nav-action js-install-app" id="btn-install-app">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                  <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                </svg>
+                <span data-i18n="portal_install_btn">Installa App</span>
+              </button>
+              <a href="admin-coach.html" id="btn-go-admin" class="portal-nav-action hidden">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="4" y1="21" x2="4" y2="14"></line>
+                  <line x1="4" y1="10" x2="4" y2="3"></line>
+                  <line x1="12" y1="21" x2="12" y2="12"></line>
+                  <line x1="12" y1="8" x2="12" y2="3"></line>
+                  <line x1="20" y1="21" x2="20" y2="16"></line>
+                  <line x1="20" y1="12" x2="20" y2="3"></line>
+                  <line x1="1" y1="14" x2="7" y2="14"></line>
+                  <line x1="9" y1="8" x2="15" y2="8"></line>
+                  <line x1="17" y1="16" x2="23" y2="16"></line>
+                </svg>
+                <span>Admin</span>
+              </a>
+              <button type="button" id="btn-logout" class="portal-nav-action">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                  <polyline points="16 17 21 12 16 7"></polyline>
+                  <line x1="21" y1="12" x2="9" y2="12"></line>
+                </svg>
+                <span data-i18n="portal_btn_logout">Esci</span>
+              </button>
+            </div>
           </div>
         </div>
 

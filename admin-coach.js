@@ -553,7 +553,34 @@ if (IS_DEMO) {
   adminAuthView.classList.add('hidden');
   adminWorkspace.classList.remove('hidden');
   adminUserEmail.textContent = 'Modalità Demo Locale — Coach Daniel Rocchi';
-  adminLogoutBtn.classList.add('hidden');
+
+  adminLogoutBtn.addEventListener('click', () => {
+    adminWorkspace.classList.add('hidden');
+    adminAuthView.classList.remove('hidden');
+  });
+
+  adminAuthForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    adminAuthView.classList.add('hidden');
+    adminWorkspace.classList.remove('hidden');
+  });
+
+  const btnGoActive = document.getElementById('admin-demo-go-active');
+  const btnGoInactive = document.getElementById('admin-demo-go-inactive');
+  if (btnGoActive) {
+    btnGoActive.addEventListener('click', () => {
+      getDemoDb();
+      localStorage.setItem('coc_demo_session_uid', 'demo-active');
+      window.location.href = 'area-atleta.html';
+    });
+  }
+  if (btnGoInactive) {
+    btnGoInactive.addEventListener('click', () => {
+      getDemoDb();
+      localStorage.setItem('coc_demo_session_uid', 'demo-inactive');
+      window.location.href = 'area-atleta.html';
+    });
+  }
 
   const db = getDemoDb();
   allAthletes = Object.values(db.users);

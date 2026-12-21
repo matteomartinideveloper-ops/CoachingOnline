@@ -38,10 +38,12 @@
       <!-- Demo Mode Banner -->
       <div id="admin-demo-banner" class="demo-banner hidden">
         <div>
-          <strong>MODALITÀ DEMO LOCALE</strong> — Le modifiche salvate qui aggiornano subito gli atleti Demo in <code>area-atleta.html</code> (localStorage).
+          <strong>MODALITÀ DEMO LOCALE</strong> — Firebase non è ancora configurato in <code>firebase-config.js</code>. Puoi testare subito tutti gli stati qui sotto.
         </div>
         <div class="demo-banner-actions">
-          <a href="area-atleta.html" class="demo-chip-btn">👤 Apri Area Atleta Demo</a>
+          <button type="button" class="demo-chip-btn" id="admin-demo-go-active">⚡ Entra: Piano Attivo</button>
+          <button type="button" class="demo-chip-btn" id="admin-demo-go-inactive">🔒 Entra: Senza Piano</button>
+          <a href="admin-coach.html" class="demo-chip-btn">🛠️ Pannello Admin Coach</a>
         </div>
       </div>
 
@@ -77,8 +79,16 @@
             <p id="admin-user-email">Accesso amministratore attivo</p>
           </div>
           <div class="dashboard-actions">
-            <a href="area-atleta.html" class="button button-ghost" style="padding:9px 14px; font-size:12px;">Vista Atleta ↗</a>
-            <button type="button" id="admin-logout-btn" class="button button-ghost" style="padding:9px 14px; font-size:12px;">ESCI</button>
+            <div class="portal-nav-group">
+              <button type="button" id="admin-logout-btn" class="portal-nav-action">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                  <polyline points="16 17 21 12 16 7"></polyline>
+                  <line x1="21" y1="12" x2="9" y2="12"></line>
+                </svg>
+                <span>Esci</span>
+              </button>
+            </div>
           </div>
         </div>
 

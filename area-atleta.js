@@ -248,7 +248,7 @@ function renderDashboard(profile, isAdmin, messages, usageToday) {
 
   athleteNameDisplay.textContent = profile.displayName || profile.email || 'ATLETA';
   athleteEmailDisplay.textContent = profile.email || '';
-  btnGoAdmin.classList.toggle('hidden', !isAdmin && !IS_DEMO);
+  btnGoAdmin.classList.toggle('hidden', !isAdmin);
 
   const expired = profile.planStatus === 'active' && isPlanExpired(profile.planEndDate);
   const isActive = profile.planStatus === 'active' && !expired;
